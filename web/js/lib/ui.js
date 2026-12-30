@@ -165,8 +165,25 @@ export function readHash() { const o = {}; new URLSearchParams(location.hash.sli
 export function writeHash(o) { try { history.replaceState(null, '', '#' + new URLSearchParams(o).toString()); } catch (e) { /* file:// */ } }
 // ---- Boucle d'animation ----
 export function loop(fn) { let last = performance.now(), id = 0, on = true; const tick = (t) => { if (!on) return; fn(Math.min(0.1, (t - last) / 1000), t); last = t; id = requestAnimationFrame(tick); }; id = requestAnimationFrame(tick); return { stop() { on = false; cancelAnimationFrame(id); }, start() { if (!on) { on = true; last = performance.now(); id = requestAnimationFrame(tick); } } }; }
+// ---- Favicon commun aux applications ----
+function setFavicon() {
+  let favicon = document.querySelector('link[rel="icon"]');
+
+  if (!favicon) {
+    favicon = document.createElement('link');
+    favicon.rel = 'icon';
+    document.head.appendChild(favicon);
+  }
+
+  favicon.type = 'image/svg+xml';
+  favicon.href = '../assets/favicon.svg';
+}
+
+
 // ---- Gabarit commun des pages d'application ----
 export function appShell({ titre, eyebrow, badge = 'sim', badgeText, aspect = 0.62 }) {
+  setFavicon();
+
   const embed = new URLSearchParams(location.search).get('embed') === '1';
   document.body.classList.add('app'); if (embed) document.body.classList.add('embed');
   const labels = { sim: 'simulation statistique', illu: 'animation illustrative', concept: 'représentation conceptuelle' };
