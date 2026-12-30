@@ -1,0 +1,184 @@
+id: s04
+numero: 4
+titre: L’atome et ses niveaux d’énergie
+question: Pourquoi les énergies de l’atome d’hydrogène sont-elles discrètes, alors que l’atome « classique » devrait s’effondrer ?
+duree: 60
+prerequis: électrons, noyau, photon $E = hf$
+apps: [schrodinger, hydrogene]
+videos: []
+atelier:
+  fichier: atelier_04
+  consigne: Les raies de l’hydrogène qui arrivent sur le niveau n = 2 : retrouve le rouge, le cyan, le bleu et le violet.
+objectifs:
+  - expliquer pourquoi le modèle planétaire classique est instable
+  - décrire les raies spectrales et le modèle de Bohr, avec ses limites
+  - comprendre intuitivement pourquoi la quantification vient de conditions imposées à une onde
+etapes:
+  - type: question
+    texte: |
+      Un atome est un noyau chargé $+$ entouré d’électrons chargés $-$. Si les électrons « tournent » comme des planètes, **que prédit la physique classique** ? Et pourquoi l’hydrogène n’émet-il que quelques couleurs bien précises ? Note ce qui te semble le plus étrange.
+  - type: experience
+    titre: Spectres de raies et expérience de Rutherford
+    texte: |
+      **Rutherford (1911)** : en envoyant des particules $\alpha$ sur une feuille d’or, il montre que la charge positive et presque toute la masse sont concentrées dans un **noyau minuscule**, d’où le modèle planétaire.
+
+      **Spectroscopie (XIXᵉ siècle)** : un gaz d’hydrogène chauffé n’émet pas un arc-en-ciel continu mais des **raies** à des longueurs d’onde précises. Balmer (1885) trouve une formule simple pour les raies visibles ; Rydberg la généralise.
+
+      **Franck et Hertz (1914)** : des électrons traversent de la vapeur de mercure ; ils ne perdent de l’énergie que par paquets de 4,9 eV. Les atomes ne peuvent absorber que des énergies bien définies.
+  - type: classique
+    texte: |
+      Un électron en orbite autour du noyau est **accéléré** (il change de direction en permanence). D’après l’électromagnétisme classique (Maxwell, Larmor), une charge accélérée **rayonne** de l’énergie. L’électron devrait donc perdre de l’énergie, spiraler vers le noyau et s’y écraser en **environ $10^{-11}$ s**, en émettant un spectre **continu**.
+    math:
+      - niveau: 3
+        titre: Ordre de grandeur de l’effondrement
+        texte: |
+          La puissance rayonnée par une charge $e$ d’accélération $a$ est $P = \dfrac{e^2 a^2}{6\pi\varepsilon_0 c^3}$. Avec $a = \dfrac{e^2}{4\pi\varepsilon_0 m r^2}$ et $r = a_0 = 0{,}53\ \text{Å}$, on trouve un temps de chute de quelques $10^{-11}$ s.
+  - type: observation
+    texte: |
+      Les atomes sont **stables** (les électrons ne tombent pas), tous les atomes d’hydrogène sont **identiques**, et leur lumière est faite de raies discrètes. Les longueurs d’onde de la série de Balmer (656, 486, 434, 410 nm…) obéissent à
+
+      $$\frac{1}{\lambda} = R_H\left(\frac{1}{2^2} - \frac{1}{n^2}\right), \qquad n = 3, 4, 5, \dots$$
+  - type: probleme
+    texte: |
+      Trois contradictions avec le modèle classique : l’atome devrait être instable, il devrait émettre un spectre continu, et la taille d’un atome ne devrait pas être une valeur universelle (elle dépendrait de l’énergie initiale) alors que tous les atomes d’un même élément ont **la même taille**.
+  - type: idee
+    titre: Bohr (1913)
+    texte: |
+      Niels Bohr postule que l’électron ne peut occuper que certains **états stationnaires**, dans lesquels il ne rayonne pas, et qu’il n’émet ou n’absorbe de la lumière qu’en **sautant** d’un état à un autre, avec $hf = E_i - E_f$. Les énergies sont $E_n = -13{,}6\ \text{eV}/n^2$, ce qui redonne exactement les raies de l’hydrogène.
+
+      **Limites du modèle de Bohr** : il repose sur des postulats arbitraires ; il ne marche que pour les systèmes à un électron (hydrogène, ions hydrogénoïdes) ; il prédit un mauvais moment cinétique ($L = n\hbar$ alors que l’état fondamental a $L = 0$) ; il ne donne ni l’intensité des raies, ni leur structure fine, ni l’effet du spin. Il reste un **pas historique**, pas la théorie finale.
+    math:
+      - niveau: 2
+        titre: Énergie et photon
+        texte: |
+          $E_n = -\dfrac{13{,}6\ \text{eV}}{n^2}$. La transition $3 \to 2$ libère $E_3 - E_2 = -1{,}51 + 3{,}40 = 1{,}89\ \text{eV}$, soit $\lambda = \dfrac{1240\ \text{eV·nm}}{1{,}89\ \text{eV}} \approx 656\ \text{nm}$ : la raie rouge $H_\alpha$.
+  - type: histoire
+    titre: Pourquoi les énergies sont-elles discrètes ? (l’explication pas à pas)
+    texte: |
+      **Étape 1 — Une corde de guitare.** Pince une corde attachée aux deux bouts : elle ne vibre que selon des **modes** (une, deux, trois « bosses »…), de fréquences $f_1, 2f_1, 3f_1,\dots$. Si tu imposes de l’extérieur une fréquence quelconque, la corde bouge très peu ; si tu tombes **sur** un mode, elle s’emballe (**résonance**). Pourquoi ? L’onde qui part d’un bout est réfléchie à l’autre et revient : si elle revient **en phase** avec celle qui part, elles s’additionnent ; sinon, à chaque aller-retour elles se **détruisent**. Condition : un **nombre entier** de demi-longueurs d’onde tient dans la corde.
+
+      **Étape 2 — L’électron aussi est décrit par une onde** (de Broglie 1924, confirmée par Davisson–Germer). Mais elle n’est pas « excitée de l’extérieur » : elle doit **exister par elle-même**, localisée autour du noyau. Elle doit donc être **raccordée** : ne pas exploser loin du noyau (une particule ne peut pas être « infiniment présente ») et rester finie partout. C’est une **condition aux limites**, comme les bouts fixes de la corde.
+
+      **Étape 3 — Ce que dit l’équation.** L’équation de Schrödinger relie la **courbure** de l’onde à l’**énergie** $E$. Pour une énergie quelconque, on peut partir de la gauche, mais la solution se met à **grandir sans limite** : inacceptable. **Seules certaines énergies** donnent une onde qui se raccorde : ce sont les énergies permises. L’application te le fait vérifier : tu choisis $E$, tu intègres l’équation, tu regardes la valeur au bord.
+
+      **Étape 4 — Où s’arrête l’analogie.** La corde a des fréquences $\propto n$ ; l’hydrogène a des énergies $\propto -1/n^2$ : la « tension » de l’électron est le **potentiel de Coulomb**. Et l’électron n’est pas une corde matérielle : on calcule des **amplitudes** dont le carré donne des probabilités.
+    math:
+      - niveau: 3
+        titre: Équation de Schrödinger stationnaire
+        texte: |
+          $$\left[-\frac{\hbar^2}{2m}\nabla^2 - \frac{e^2}{4\pi\varepsilon_0 r}\right]\psi = E\,\psi.$$
+          C’est un **problème aux valeurs propres** : on cherche les couples $(E, \psi)$ avec $\psi$ normalisable. Pour l’hydrogène : $E_n = -13{,}6/n^2$ eV.
+      - niveau: 4
+        titre: Pourquoi seulement certaines énergies ?
+        texte: |
+          Loin du noyau, $u'' \approx \kappa^2 u$ avec $\kappa^2 = -2mE/\hbar^2 > 0$ pour un état lié : solutions $e^{+\kappa r}$ et $e^{-\kappa r}$. Partant de $u(0) = 0$, la solution contient en général du $e^{+\kappa r}$, qui diverge. On ne peut l’annuler qu’en ajustant $E$ : cette annulation sélectionne les valeurs propres.
+  - type: attention
+    texte: |
+      L’anneau de de Broglie et la boîte (dans l’application) illustrent **comment** une quantification peut apparaître quand une onde est contrainte. Ils ne **démontrent pas** la formule $-13{,}6/n^2$ ; celle-ci vient de l’équation de Schrödinger avec le potentiel de Coulomb. Et l’électron n’est pas une petite bille qui tourne le long de l’anneau.
+  - type: texte
+    figure:
+      tex: tex/figures/niveaux_bohr
+      png: spectre_hydrogene.png
+      legende: niveaux d’énergie de l’hydrogène et raies de la série de Balmer
+  - type: app
+    app:
+      id: schrodinger
+      hash: tab=corde
+      titre: La corde de guitare et la résonance
+      consigne: |
+        1) Fais varier la fréquence imposée : pour quelles valeurs la corde « s’emballe » ? 2) Que se passe-t-il entre deux résonances ?
+  - type: app
+    app:
+      id: schrodinger
+      hash: tab=tir&pot=coulomb
+      titre: Chercher les énergies permises (équation de Schrödinger)
+      consigne: |
+        1) Choisis le puits infini, change $E$ : que devient $\psi$ au bord ? 2) Clique « Trouver les énergies permises » : combien en trouves-tu ? 3) Passe à l’atome d’hydrogène : retrouves-tu $-0{,}5$ et $-0{,}125$ (unités atomiques : $-13{,}6/n^2$ eV) ?
+  - type: app
+    app:
+      id: hydrogene
+      hash: tab=niveaux
+      titre: Atome d’hydrogène — niveaux et raies
+      consigne: |
+        1) Choisis $n=3 \to m=2$, puis $4 \to 2$ : retrouves-tu les couleurs de Balmer ? 2) Passe à $n \to 1$ : dans quel domaine sont les raies de Lyman ?
+  - type: comparaison
+    tableau:
+      entetes: [Question, Atome planétaire classique, Atome quantique]
+      lignes:
+        - [Stabilité, "instable (≈ $10^{-11}$ s)", "état fondamental stable"]
+        - [Spectre, "continu", "raies discrètes"]
+        - [Taille, "dépend des conditions initiales", "fixée ($a_0 = 0{,}53$ Å)"]
+        - [Énergies, "toutes valeurs possibles", "$E_n = -13{,}6/n^2$ eV"]
+qcm:
+  - niveau: decouverte
+    type: prediction
+    justification: true
+    enonce: Selon la physique classique, que doit faire un électron en orbite autour d’un noyau ?
+    choix:
+      - 'Rester indéfiniment en orbite'
+      - 'Perdre de l’énergie par rayonnement et tomber sur le noyau'
+      - 'Sortir de l’atome'
+      - 'Changer de masse'
+    bonne: 1
+    explications:
+      - 'Cela contredit l’électromagnétisme classique pour une charge accélérée.'
+      - 'Une charge accélérée rayonne ; l’orbite se réduit en spirale.'
+      - 'Il serait au contraire attiré davantage.'
+      - 'La masse n’intervient pas.'
+  - niveau: decouverte
+    type: qcm
+    enonce: Pourquoi l’hydrogène chauffé émet-il des raies ?
+    choix:
+      - 'Ses atomes tombent en morceaux'
+      - 'Les électrons ne changent d’énergie que par sauts entre niveaux discrets'
+      - 'Le gaz est trop froid'
+      - 'Le spectre est dû au verre du tube'
+    bonne: 1
+    explications:
+      - 'Les atomes restent intacts.'
+      - 'Chaque saut libère un photon d’énergie $E_i - E_f$ : une raie.'
+      - 'La température n’explique pas la structure en raies.'
+      - 'Cela n’explique pas les longueurs d’onde de l’hydrogène.'
+  - niveau: comprehension
+    type: qcm
+    enonce: Photon émis lors de la transition $n = 4 \to n = 2$ de l’hydrogène (E₄ = −0,85 eV, E₂ = −3,40 eV).
+    choix:
+      - '2,55 eV'
+      - '4,25 eV'
+      - '0,85 eV'
+      - '3,40 eV'
+    bonne: 0
+    explications:
+      - '$E = -0{,}85 - (-3{,}40) = 2{,}55$ eV, soit $\lambda \approx 486$ nm.'
+      - 'On a additionné les valeurs absolues.'
+      - 'C’est l’énergie de départ.'
+      - 'C’est l’énergie d’arrivée.'
+  - niveau: comprehension
+    type: piege
+    enonce: L’anneau de de Broglie explique-t-il complètement les niveaux de l’hydrogène ?
+    choix:
+      - 'Oui, il les démontre'
+      - 'Non, il illustre seulement l’idée de quantification par raccordement'
+      - 'Oui, mais seulement pour $n = 1$'
+      - 'Il n’a aucun lien'
+    bonne: 1
+    explications:
+      - 'Il ne fournit pas le bon moment cinétique ni la bonne structure en 3D.'
+      - 'C’est une analogie utile mais incomplète ; la preuve vient de l’équation de Schrödinger.'
+      - 'Même pour $n=1$, l’état fondamental a $L = 0$.'
+      - 'Il en est historiquement une des sources.'
+  - niveau: approfondissement
+    type: ouverte
+    enonce: Pourquoi dit-on que les énergies sont des « valeurs propres » ?
+    corrige: L’équation $\hat H \psi = E\psi$ n’a de solution acceptable (normalisable, finie partout) que pour certaines valeurs de $E$ ; ces valeurs sont les valeurs propres de l’opérateur $\hat H$ (énergie), et les $\psi$ correspondantes sont les états propres. C’est le même type de problème que les modes propres d’une corde vibrante.
+maison:
+  - titre: Les modes d’une corde
+    texte: |
+      Avec une corde ou un ressort long attaché à un mur, trouve les fréquences pour lesquelles l’onde s’établit proprement. Compte les nœuds et compare avec les modes $n = 1, 2, 3$ de la boîte.
+synthese:
+  - le modèle planétaire classique prédit un effondrement ; l’expérience montre des atomes stables aux raies discrètes
+  - Bohr retrouve les raies avec des états stationnaires mais reste un modèle limité
+  - la quantification résulte de conditions imposées à une fonction d’onde : ce sont des valeurs propres
+  - $E_n = -13{,}6/n^2$ eV (Schrödinger, potentiel de Coulomb)
+notes_enseignant: |
+  Répond à la question d’Arthur « pourquoi des niveaux discrets ? » : insister sur le mécanisme (conditions aux limites sur une onde) et sur les limites de l’analogie. Ne pas dire que « l’électron tourne en nombre entier de longueurs d’onde » comme si c’était la réalité de l’atome.

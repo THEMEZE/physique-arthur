@@ -1,0 +1,128 @@
+\seance{26}{Les interactions fondamentales et les diagrammes de Feynman}{Comment des particules s’influencent-elles — et que signifient ces dessins de Feynman ?}
+
+\begin{objectifs}
+\item distinguer les quatre interactions, leurs porteurs et leurs portées
+\item lire un diagramme de Feynman (lignes, vertex, lois de conservation)
+\item comprendre l’idée « une force est un échange de quanta » (Yukawa, 1935)
+\end{objectifs}
+
+\etape{La question}{question}
+
+Deux électrons se repoussent à distance, un neutron se transforme en proton en émettant un électron, les quarks restent collés dans un proton. \textbf{Trois types de forces très différentes}, avec trois portées différentes. \textbf{Comment la physique quantique les décrit-elle avec un même langage ?} Écris une idée.
+
+\etape{L’expérience}{experience}
+\textbf{Trois découvertes}\par
+
+\textbf{1935, Yukawa} : la force nucléaire n’agit qu’à $\approx$ 1,4 fm. Si elle est due à l’échange d’une particule, celle-ci est massive : $mc^2 \approx \hbar c/r = 197\ \text{MeV·fm}/1{,}4\ \text{fm} \approx 140$ MeV. \textbf{1947} : on découvre le \textbf{pion} ($\approx$ 140 MeV) dans les rayons cosmiques. \textbf{1957, Wu} : la désintégration bêta viole la \textbf{parité} ; \textbf{1983, CERN} : découverte des bosons \textbf{W} et \textbf{Z} ($\approx$ 80 et 91 GeV). \textbf{1979, DESY} : événements à trois jets : la signature des \textbf{gluons}.
+
+\etape{Ce que prédit la physique classique}{classique}
+
+En physique classique, une force est un \textbf{champ} qui existe en chaque point et agit \textbf{sur} une particule. Rien n’explique pourquoi une force a une \textbf{portée} (courte pour le noyau, infinie pour l’électricité) ni pourquoi elle peut \textbf{transformer} une particule en une autre (neutron en proton).
+
+\etape{Ce qu’on observe}{observation}
+
+Les \textbf{quatre interactions} : \textbf{électromagnétique} (portée infinie, photon, $\alpha \approx 1/137$) ; \textbf{faible} ($\approx$ $10^{-18}$ m, W$\pm$ et Z, change la saveur, fait fonctionner le Soleil) ; \textbf{forte} ($\approx$ $10^{-15}$ m, gluons, colle les quarks ; \textbf{confinement} : on n’a jamais isolé un quark) ; \textbf{gravitation} (infinie, hors du modèle standard). Le moment magnétique de l’électron est $g/2 = 1{,}00115965\ldots$ au lieu de 1 : un écart prédit par la théorie.
+
+\etape{Pourquoi c’est un problème}{probleme}
+
+Comment calculer, de façon \textbf{unifiée}, la probabilité d’une collision ou d’une désintégration quand les particules interagissent, apparaissent, disparaissent ? Les équations sont difficiles et les séries infinies.
+
+\etape{La nouvelle idée}{idee}
+\textbf{Une force = un échange de quanta ; un dessin = un terme du calcul}\par
+
+Dans la théorie quantique des champs, deux électrons « s’influencent » en \textbf{échangeant un photon} (virtuel) ; le \textbf{neutron} devient \textbf{proton} en émettant un \textbf{W$^{-}$} (virtuel) qui devient un \textbf{électron et un antineutrino} ; deux \textbf{quarks} échangent un \textbf{gluon}. \textbf{Feynman (1948)} représente chacun de ces processus par un \textbf{dessin} : le temps va de gauche à droite, une \textbf{ligne} = une particule (ondulée pour photon et W, en ressort pour le gluon), un \textbf{point} (vertex) = une interaction élémentaire où les \textbf{lois de conservation} (charge, nombres baryonique et leptonique) sont respectées. Chaque diagramme est un \textbf{terme} de la probabilité ; en additionnant les plus simples, on calcule avec une précision remarquable (le $g-2$ de l’électron est calculé à 12 chiffres).
+
+\begin{maths}{2}{Portée et masse du porteur}
+Un échange d’une particule de masse $M$ ne peut durer qu’un temps $\Delta t \sim \hbar/(Mc^2)$ (relation d’incertitude énergie–temps) ; elle parcourt au plus $r \sim \hbar c/(Mc^2)$. Photon ($M = 0$) : portée infinie ; $W$ (80 GeV) : $r \approx 2\times10^{-18}$ m ; pion (140 MeV) : $r \approx 1{,}4$ fm.
+\end{maths}
+
+\begin{maths}{3}{Premier terme du moment magnétique anormal}
+Schwinger (1948) calcule la première correction due à l’interaction de l’électron avec son propre champ (un photon virtuel émis et réabsorbé) : $a_e = \dfrac{g-2}{2} = \dfrac{\alpha}{2\pi} \approx 0{,}00116$. Valeur mesurée : $0{,}00115965218\ldots$ ; les corrections suivantes (diagrammes à plusieurs boucles) expliquent la suite.
+\end{maths}
+
+\etape{Attention aux raccourcis}{attention}
+\textbf{Ce que n’est pas un diagramme de Feynman}\par
+
+Un diagramme n’est \textbf{pas} un film de ce qui se passe : les particules « \textbf{virtuelles} » (lignes internes) ne sont pas observées, ce sont des outils de calcul. Il n’y a \textbf{pas} de trajectoire. Le même processus est représenté par \textbf{tous} les diagrammes possibles, additionnés. Pour la question « \textbf{que contient un électron ?} » : à notre connaissance, \textbf{rien} : il est élémentaire, mais il interagit avec son propre champ, ce que ces calculs décrivent comme un nuage de photons virtuels.
+
+\etape{À toi de jouer}{app}
+
+\begin{labo}{Diagrammes et lois de conservation}{apps/feynman.html\#tab=diag}
+1) Examine la désintégration bêta : quel quark change ? Quelle particule porte l’interaction ? 2) Dans « Ce processus est-il permis ? » teste : n $\to$ p e$^{-}$ $\nu$̄\textsubscript{e} ; p $\to$ e$^{+}$ $\gamma$ ; $\mu$ $\to$ e $\gamma$ ; e$^{-}$ e$^{+}$ $\to$ $\gamma$ $\gamma$. 3) Quelle interaction est à l’œuvre à chaque fois ?
+
+\end{labo}
+
+\etape{Classique et quantique}{comparaison}
+
+\begin{center}\small\renewcommand{\arraystretch}{1.35}\begin{tabularx}{\textwidth}{XXXX}\toprule
+\textbf{Interaction} & \textbf{Porteur(s)} & \textbf{Portée} & \textbf{Intensité relative}\\\midrule
+Forte & 8 gluons & $\approx$ $10^{-15}$ m & 1\\
+Électromagnétique & photon & infinie & $\approx$ 1/137\\
+Faible & W$^{+}$, W$^{-}$, Z & $\approx$ $10^{-18}$ m & $\approx$ $10^{-6}$ (basse énergie)\\
+Gravitation & (graviton hypothétique) & infinie & $\approx$ $10^{-38}$\\\bottomrule\end{tabularx}\end{center}
+
+\etape{Pour vérifier ta compréhension}{texte}
+
+\begin{qpdf}{1}{Découverte}{Prédiction}
+Un neutron libre se désintègre. Quels sont les produits ?
+\begin{enumerate}[label=\Alph*.,nosep,leftmargin=*]
+\item Un proton, un électron et un antineutrino électronique
+\item Un proton et un photon
+\item Deux protons
+\item Un électron et un positron
+\end{enumerate}
+\end{qpdf}
+
+\corrige{Réponse A — Charge : 0 $\to$ +1 $-$ 1 + 0 ; nombres baryonique et leptonique conservés : interaction faible.}
+
+\begin{qpdf}{2}{Compréhension}{QCM}
+Pourquoi l’interaction faible a-t-elle une portée si courte ?
+\begin{enumerate}[label=\Alph*.,nosep,leftmargin=*]
+\item Parce que ses porteurs (W et Z) sont très massifs ($\approx$ 80–91 GeV)
+\item Parce que le photon est trop léger
+\item Parce qu’elle est trop faible pour porter loin
+\item Parce que les neutrinos sont lents
+\end{enumerate}
+\end{qpdf}
+
+\corrige{Réponse A — La portée est $\hbar c/(Mc^2)$ : grande masse, courte portée.}
+
+\begin{qpdf}{3}{Compréhension}{Question piège}
+« Dans un diagramme de Feynman, on voit la trajectoire des particules. » ?
+\begin{enumerate}[label=\Alph*.,nosep,leftmargin=*]
+\item Oui, c’est un dessin de trajectoires
+\item Non : c’est un outil de calcul ; les lignes internes (virtuelles) ne sont pas observables
+\item Oui, mais seulement les lignes ondulées
+\item Non, il ne représente aucun processus physique
+\end{enumerate}
+\end{qpdf}
+
+\corrige{Réponse B — Chaque diagramme représente un terme dans la probabilité d’un processus.}
+
+\begin{qpdf}{4}{Approfondissement}{Question ouverte}
+Pourquoi p $\to$ e$^{+}$ + $\gamma$ est-il interdit même s’il conserve la charge ?
+\vspace{2.2em}
+\end{qpdf}
+
+\corrige{Le proton a un nombre baryonique $B = 1$ alors que le positron et le photon ont $B = 0$ : le nombre baryonique ne serait pas conservé (et le nombre leptonique passerait de 0 à $-$1). La désintégration du proton n’a jamais été observée (durée de vie > $10^{34}$ ans).}
+
+\etape{À faire à la maison}{texte}
+
+\textbf{Dessine un diagramme}\par
+Dessine à la main le diagramme de l’annihilation e$^{-}$ + e$^{+}$ $\to$ $\gamma$ + $\gamma$, puis celui de la désintégration du muon ($\mu$$^{-}$ $\to$ $\nu$\_$\mu$ + e$^{-}$ + $\nu$̄\textsubscript{e}). Vérifie la conservation de la charge et des nombres leptoniques à chaque vertex.
+
+\begin{synthese}
+\item quatre interactions : forte (gluons), électromagnétique (photon), faible (W, Z), gravitation
+\item une force est un échange de quanta ; la portée est $\hbar c/(Mc^2)$
+\item un diagramme de Feynman est un dessin de calcul : lignes = particules, vertex = interactions, conservation à chaque vertex
+\item l’électron n’a pas de constituants, mais il interagit avec son propre champ (g $-$ 2)
+\end{synthese}
+
+\etape{Pour aller plus loin (facultatif)}{texte}
+\begin{itemize}
+\item \textbf{La découverte de l’interaction nucléaire forte (problème de Yang–Mills 1/2)} — Scientia Egregia. \emph{à rechercher sur la chaîne}
+\end{itemize}
+
+\begin{notprof}
+« Interactions dans l’électron » : l’électron est élémentaire (aucune structure connue jusqu’à $\approx$ $10^{-18}$ m) ; ce sont ses \textbf{interactions avec les champs} (photons virtuels, Higgs) qui expliquent les corrections (g $-$ 2, Lamb) et sa masse (séance 27). L’application vérifie les nombres quantiques (charge, B, L\textsubscript{e}, L\_$\mu$) et l’énergie des désintégrations.
+\end{notprof}

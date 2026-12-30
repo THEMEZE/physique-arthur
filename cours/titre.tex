@@ -1,0 +1,18 @@
+\thispagestyle{empty}
+\begin{tikzpicture}[remember picture,overlay]
+  \fill[navy] (current page.south west) rectangle (current page.north east);
+  \foreach \i in {1,...,90} {
+    \pgfmathsetmacro{\px}{mod(\i*37,100)/100*21}
+    \pgfmathsetmacro{\py}{mod(\i*61,100)/100*29.7}
+    \fill[white,opacity=0.35] ($(current page.south west)+(\px cm,\py cm)$) circle (0.4pt+0.008*\i pt);}
+  \node[goldl,font=\sffamily\scshape\small\bfseries] at ($(current page.center)+(0,6)$) {Pour Arthur};
+  \node[white,align=center,font=\fontsize{34}{38}\selectfont] at ($(current page.center)+(0,2.5)$) {Voyage au cœur\\de la physique moderne};
+  \node[goldl,font=\Large\itshape] at ($(current page.center)+(0,-1)$) {Une enquête scientifique en quinze séances};
+  \node[white,align=center,font=\sffamily\small] at ($(current page.center)+(0,-5)$) {Quantique \ · \ Relativité \ · \ Physique nucléaire};
+\end{tikzpicture}
+\clearpage
+{\sffamily\scshape\small\bfseries\color{gold}Comment utiliser ce livret}\par\medskip
+Chaque séance part d'une \textbf{question}, puis d'une \textbf{expérience} : on regarde ce que la physique classique prédisait, ce qu'on a réellement observé, pourquoi cela posait problème, et quelle idée nouvelle il a fallu inventer. Les encadrés pointillés (\emph{Niveau 2, 3, 4}) donnent les mathématiques : on les lit quand on est prêt.
+
+Les \textbf{laboratoires} sont des applications à lancer sur l'ordinateur : \texttt{python3 -m http.server 8000} dans le dossier \texttt{web}, puis \texttt{http://localhost:8000}. Le livret se lit aussi seul, sur papier.
+\clearpage

@@ -1,0 +1,90 @@
+\seance{1}{L'infiniment petit}{De quoi le monde est-il fait ?}
+
+\bloc{1. On coupe, on coupe, on coupe\ldots}
+\begin{experience}[Expérience : jusqu'où peut-on couper ?]
+Prends une feuille de papier. Coupe-la en deux, puis garde un morceau et recoupe-le en deux, encore et encore.
+\begin{itemize}
+  \item Combien de coupes peux-tu faire avec tes ciseaux ?
+  \item Et si tu avais des ciseaux « aussi fins que tu veux » : est-ce que tu pourrais couper pour toujours ?
+\end{itemize}
+\end{experience}
+Les philosophes grecs se posaient déjà cette question. Démocrite pensait qu'on finirait par tomber sur un grain impossible à couper : l'\emph{atome}, qui veut dire « qu'on ne peut pas couper ». Il avait raison\ldots{} presque : on sait aujourd'hui que l'atome \emph{peut} se couper, et qu'il a une structure à l'intérieur.
+
+\bloc{2. Les puissances de dix : une règle pour l'infiniment petit}
+Pour parler de choses très petites, les physiciens utilisent les \textbf{puissances de dix}. $10^{-2}$ m, c'est un centimètre ; $10^{-3}$ m, un millimètre ; $10^{-6}$ m, un micromètre\ldots{} À chaque pas vers la droite, on divise par dix.
+\begin{center}
+\input{tex/figures/echelles}
+\end{center}
+\begin{question}[À toi de jouer]
+Un atome mesure environ $10^{-10}$ m et une fourmi environ $3\times10^{-3}$ m. Combien d'atomes peut-on aligner sur la longueur d'une fourmi ? \emph{(Indice : compte les pas de dix entre les deux.)}
+\end{question}
+
+\bloc{3. À l'intérieur de l'atome}
+Un atome est fait de trois sortes de « briques » :
+\begin{center}\renewcommand{\arraystretch}{1.4}
+\begin{tabular}{lccl}
+\hline
+\textbf{Particule} & \textbf{Charge électrique} & \textbf{Masse (relative)} & \textbf{Où ?}\\ \hline
+\textcolor{rouge}{\textbf{proton}} & $+1$ & 1 & dans le noyau\\
+\textcolor{gris}{\textbf{neutron}} & $0$ & 1 (un tout petit peu plus) & dans le noyau\\
+\textcolor{bleu}{\textbf{électron}} & $-1$ & $\approx 1/1836$ & autour du noyau\\ \hline
+\end{tabular}
+\end{center}
+Le nombre de protons s'appelle le \textbf{numéro atomique} $Z$ : il décide de l'élément. Un atome avec 1 proton, c'est de l'hydrogène ; avec 6 protons, du carbone ; avec 79, de l'or. Un atome est neutre : il a autant d'électrons que de protons.
+
+\begin{center}\input{tex/figures/atome_stade}\end{center}
+
+\begin{attention}
+On voit souvent des dessins où les électrons tournent autour du noyau comme des planètes autour du Soleil. \textbf{C'est faux !} Nous verrons à la séance~4 comment les électrons se comportent vraiment. Pour l'instant, retiens : l'atome est presque entièrement fait de \emph{vide}.
+\end{attention}
+
+\begin{retenir}
+\begin{itemize}
+  \item La matière est faite d'atomes ; un atome mesure environ $10^{-10}$ m.
+  \item Le noyau (protons + neutrons) est $100\,000$ fois plus petit que l'atome, mais il contient presque toute sa masse.
+  \item Le nombre de protons détermine l'élément chimique.
+\end{itemize}
+\end{retenir}
+
+\begin{savoir}
+Une goutte d'eau contient plus de $10^{21}$ molécules : c'est plus que le nombre de grains de sable de toutes les plages de la Terre (à peu près $10^{18}$ à $10^{19}$). Pourtant, on a réussi à \emph{voir} des atomes un par un avec des microscopes très spéciaux (microscope à effet tunnel, années 1980).
+\end{savoir}
+
+\begin{question}[Question à emporter]
+Si je descends encore plus loin dans le noyau\ldots{} est-ce que je trouve encore quelque chose de plus petit ? \emph{(On répondra à la séance~10.)}
+\end{question}
+
+
+\bloc{Pour réviser : le vocabulaire}
+atome, noyau, proton, neutron, électron, charge électrique, numéro atomique $Z$, puissance de dix.
+
+\bloc{Exercices}
+\begin{enumerate}
+  \item Écris en puissances de dix : $0{,}001$ m et $0{,}000\,001$ m.
+  \item Le noyau mesure $10^{-15}$ m et l'atome $10^{-10}$ m. Combien de fois le noyau est-il plus petit ? Si l'atome était un stade de $100$ m, quelle serait la taille du noyau ?
+  \item Un atome de carbone ($Z=6$) est neutre. Combien a-t-il de protons ? d'électrons ?
+  \item \emph{Défi.} On aligne un milliard ($10^{9}$) d'atomes. Quelle longueur obtient-on ? Compare avec ton pouce.
+\end{enumerate}
+
+\bloc{Vrai ou faux ?}
+\begin{itemize}[label={},leftmargin=0pt]
+  \vf{L'atome est presque entièrement vide.}
+  \vf{Les électrons tournent autour du noyau comme des planètes.}
+  \vf{Presque toute la masse de l'atome est dans le noyau.}
+  \vf{Tous les atomes d'un même élément ont le même nombre de protons.}
+\end{itemize}
+
+\bloc{Atelier Python}
+\begin{atelier}
+Lance le programme \texttt{python/ateliers/atelier\_01.py} :
+\lstinputlisting{python/ateliers/atelier_01.py}
+\textbf{À toi :} Lance ce programme, puis ajoute à la liste un grain de sable ($10^{-3}$ m) et une bactérie ($2\times10^{-6}$ m). Dans quel ordre se rangent-ils ?
+\end{atelier}
+
+\prof{%
+\textbf{Durée conseillée :} 10 min discussion libre (qu'est-ce qui l'intéresse ? qu'a-t-il vu sur YouTube ?), 15 min échelles, 25 min atome, 15 min questions.\par
+\textbf{Évaluer le niveau réel d'Arthur} : a-t-il des notions de puissances de dix ? Sait-il ce qu'est une charge ? Adapter le rythme.\par
+\textbf{Idées fausses à anticiper :} atome = système solaire ; le noyau « touche » les électrons ; « atome = plus petit élément ».}
+\profreponses{%
+Fourmi : $3\times10^{-3}/10^{-10}=3\times10^{7}$, soit environ \textbf{30 millions d'atomes}. Pour la feuille : une dizaine de coupes à la main ; avec des ciseaux idéaux, on s'arrête à l'échelle de l'atome (puis le noyau\ldots).}
+\profreponses{\textbf{Exercices.} 1) $10^{-3}$ m et $10^{-6}$ m. 2) $10^{5}=100\,000$ fois ; le noyau ferait $1$ mm. 3) 6 protons, 6 électrons. 4) $10^{9}\times10^{-10}=0{,}1$ m, soit $10$ cm. \textbf{V/F :} V, F, V, V.\par Déroulé conseillé d'une séance d'une heure : cours ($\approx40$ min), exercices et vrai/faux ($\approx10$ min), atelier Python ($\approx10$ min).}

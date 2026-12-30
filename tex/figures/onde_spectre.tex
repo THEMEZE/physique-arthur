@@ -1,0 +1,20 @@
+% Spectre électromagnétique
+\begin{tikzpicture}[x=1cm]
+  \def\w{15}
+  \shade[left color=bleu!30!white,right color=gris!20!white] (0,0) rectangle (3,0.9);
+  \node[etiquette] at (1.5,0.45) {radio};
+  \shade[left color=gris!20!white,right color=orange!25] (3,0) rectangle (5,0.9);
+  \node[etiquette] at (4,0.45) {micro-ondes};
+  \shade[left color=orange!25,right color=rouge!35] (5,0) rectangle (7,0.9);
+  \node[etiquette] at (6,0.45) {infrarouge};
+  \shade[left color=red,middle color=yellow,right color=blue!70!violet] (7,0) rectangle (9,0.9);
+  \node[etiquette,white,font=\footnotesize\bfseries] at (8,0.45) {visible};
+  \shade[left color=violet!35,right color=violet!60] (9,0) rectangle (11,0.9);
+  \node[etiquette] at (10,0.45) {ultraviolet};
+  \shade[left color=violet!60,right color=bleu!70] (11,0) rectangle (13,0.9);
+  \node[etiquette,white] at (12,0.45) {rayons X};
+  \shade[left color=bleu!70,right color=black!80] (13,0) rectangle (15,0.9);
+  \node[etiquette,white] at (14,0.45) {rayons $\gamma$};
+  \draw[-{Stealth},thick] (0,-0.3)--(15,-0.3) node[below left,font=\footnotesize] {fréquence et énergie des photons $\longrightarrow$};
+  \draw[-{Stealth},thick] (15,1.25)--(0,1.25) node[above right,font=\footnotesize] {$\longleftarrow$ longueur d'onde};
+\end{tikzpicture}

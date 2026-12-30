@@ -1,0 +1,117 @@
+id: s18
+numero: 18
+titre: Davisson–Germer et les ondes de matière
+question: Un électron, qui est une particule, peut-il être diffracté comme une onde ?
+duree: 60
+prerequis: séance 1 (Young avec des photons), longueur d’onde, diffraction
+apps: [davisson]
+objectifs:
+  - énoncer l’hypothèse de de Broglie $\lambda = h/p$ et calculer $\lambda$ d’un électron
+  - décrire l’expérience de Davisson et Germer (1927) et la loi de réseau
+  - comprendre pourquoi les objets de la vie courante ne diffractent pas
+etapes:
+  - type: question
+    texte: |
+      Louis de Broglie propose en 1924 que **toute particule** a une onde associée, de longueur d’onde $\lambda = h/p$. Pour un électron de 54 V, quelle serait cette longueur d’onde ? **Que doit-on observer quand on envoie des électrons sur un cristal** (un réseau d’atomes régulièrement espacés) ? Écris ta prédiction.
+  - type: experience
+    titre: Davisson et Germer, Bell Labs, 1927
+    texte: |
+      Clinton Davisson et Lester Germer étudient la réflexion d’électrons sur une plaque de **nickel**. Un accident de laboratoire (la cible chauffe, s’oxyde puis est recuite, ce qui la transforme en quelques grands cristaux) les conduit à voir quelque chose de nouveau : pour des électrons de **54 V**, un **pic net** à environ **50°**. G. P. Thomson observe la même année des anneaux de diffraction avec des films métalliques minces.
+  - type: classique
+    texte: |
+      Pour des **billes** qui rebondissent sur un solide, la distribution angulaire est **lisse**. On ne s’attend à aucun angle privilégié, ni à une dépendance avec l’énergie du faisceau.
+  - type: observation
+    texte: |
+      À 54 V, un pic à 50° ; à une autre tension, le pic se déplace : c’est le comportement de la **diffraction des rayons X** par un cristal. Les positions des pics suivent la loi des réseaux $D\sin\varphi = n\lambda$, avec $\lambda$ **égale à la longueur d’onde de de Broglie** calculée à partir de la tension.
+  - type: probleme
+    texte: |
+      Un électron est détecté comme **un point** (une particule) et pourtant il **diffracte** : sa distribution d’arrivée a la forme d’une figure d’ondes. Les deux images s’appliquent à la **même** entité.
+  - type: idee
+    titre: Une onde de longueur $\lambda = h/p$
+    texte: |
+      À toute particule de quantité de mouvement $p$ on associe une onde de longueur $\lambda = h/p$. Pour un électron accéléré sous $V$ : $\lambda = h/\sqrt{2m_eeV} \approx 1{,}226/\sqrt V$ nm. À 54 V : $\lambda \approx 0{,}167$ nm, comparable à l’espacement des atomes d’un cristal (0,2 nm) : **c’est pour cela que la diffraction est visible**. Pour un objet macroscopique ($m = 0{,}1$ kg, $v = 10$ m/s), $\lambda \approx 7\times10^{-34}$ m : aucun réseau ne peut le diffracter.
+    math:
+      - niveau: 2
+        titre: Longueur d’onde d’un électron
+        texte: |
+          $\lambda = \dfrac{1{,}226\ \text{nm}}{\sqrt{V\ (\text{volts})}}$. À 100 V : $0{,}123$ nm ; à 54 V : $0{,}167$ nm.
+      - niveau: 3
+        titre: Loi des réseaux
+        texte: |
+          Pour un réseau de pas $D$ en incidence normale, les maxima sont dans les directions $D\sin\varphi = n\lambda$. Pour le nickel (111), $D = 0{,}215$ nm : avec $\lambda = 0{,}167$ nm, $\sin\varphi = 0{,}777$ et $\varphi \approx 50{,}9^\circ$ : le pic de Davisson et Germer.
+  - type: attention
+    texte: |
+      L’onde de de Broglie n’« étale » pas l’électron : chaque électron est détecté **en un point**, et la **figure** se construit avec beaucoup d’électrons (comme pour les fentes de Young). Et la longueur d’onde dépend de la **quantité de mouvement** $p$ : un objet plus lourd ou plus rapide a une longueur d’onde plus courte.
+  - type: app
+    app:
+      id: davisson
+      hash:
+      titre: Diffraction d’électrons
+      consigne: |
+        1) Mets 54 V : où est le premier pic ? 2) Augmente la tension : le pic se déplace-t-il vers les petits ou les grands angles ? Pourquoi ? 3) Compare avec les « particules classiques » (pointillés).
+  - type: comparaison
+    tableau:
+      entetes: ["Électrons sur un cristal", "Billes classiques", "Ondes (de Broglie)"]
+      lignes:
+        - ["Distribution angulaire", "lisse", "pics (diffraction)"]
+        - ["Effet de la tension", "aucun", "le pic se déplace ($\\lambda \\propto 1/\\sqrt V$)"]
+        - ["Détection", "point", "point (puis figure statistique)"]
+qcm:
+  - niveau: decouverte
+    type: prediction
+    justification: true
+    enonce: Si l’on double la tension d’accélération d’un faisceau d’électrons, la longueur d’onde de de Broglie…
+    choix:
+      - 'double'
+      - 'est divisée par $\sqrt2$'
+      - 'ne change pas'
+      - 'est divisée par 2'
+    bonne: 1
+    explications:
+      - 'Elle diminue quand $p$ augmente.'
+      - '$\lambda \propto 1/\sqrt V$ : doubler $V$ divise $\lambda$ par $\sqrt2$.'
+      - 'Elle dépend de la vitesse de l’électron.'
+      - 'Il faudrait quadrupler $V$ pour diviser par 2.'
+  - niveau: comprehension
+    type: qcm
+    enonce: Pourquoi un ballon de football ne diffracte-t-il pas sur un portillon ?
+    choix:
+      - 'Son énergie est trop faible'
+      - 'Sa longueur d’onde de de Broglie est incomparablement plus petite que le portillon'
+      - 'Le ballon n’a pas de quantité de mouvement'
+      - 'La diffraction n’existe que pour les électrons'
+    bonne: 1
+    explications:
+      - 'L’énergie n’est pas le critère.'
+      - '$\lambda = h/(mv) \sim 10^{-34}$ m : il faudrait des ouvertures de cet ordre.'
+      - 'Il en a, mais $p$ est grand.'
+      - 'Des atomes et molécules diffractent aussi.'
+  - niveau: comprehension
+    type: piege
+    enonce: « L’électron est une onde étalée et non une particule. » Que dire ?
+    choix:
+      - 'C’est exact'
+      - 'Faux : on détecte toujours un point ; l’onde décrit la distribution de probabilité d’arrivée'
+      - 'Exact seulement pour les électrons rapides'
+      - 'Faux : un électron n’a pas de longueur d’onde'
+    bonne: 1
+    explications:
+      - 'Chaque détection est ponctuelle.'
+      - 'La figure de diffraction se construit avec de nombreux impacts.'
+      - 'Aucune dépendance de ce type.'
+      - 'Il en a une, mesurée.'
+  - niveau: approfondissement
+    type: ouverte
+    enonce: Calcule la longueur d’onde de de Broglie d’un électron de 150 V et dis si la diffraction sur un cristal à 0,2 nm est observable.
+    corrige: $\lambda = 1{,}226/\sqrt{150}$ nm $= 0{,}100$ nm, même ordre de grandeur que le pas du cristal : la diffraction est observable (premier pic vers $\arcsin(0{,}1/0{,}2) = 30^\circ$).
+maison:
+  - titre: La longueur d’onde d’une balle
+    texte: |
+      Calcule $\lambda = h/(mv)$ pour une balle de tennis (58 g à 40 m/s) et pour un électron de 100 V. Compare avec la taille d’un atome.
+synthese:
+  - de Broglie : à une particule d’impulsion $p$ est associée une onde $\lambda = h/p$
+  - Davisson–Germer observent la diffraction d’électrons par un cristal de nickel (54 V, ≈ 50°)
+  - loi de réseau $D\sin\varphi = n\lambda$ ; chaque détection reste un point
+  - les objets macroscopiques ont une longueur d’onde négligeable
+notes_enseignant: |
+  Prix Nobel 1937 (Davisson et G. P. Thomson). La figure d’intensité de l’application est schématique (pics gaussiens à positions exactes) ; les positions suivent la loi de réseau avec $D = 0{,}215$ nm.

@@ -1,0 +1,149 @@
+id: s13
+numero: 13
+titre: Le noyau et la radioactivité
+question: Pourquoi un noyau se désintègre-t-il « au hasard », sans jamais vieillir ?
+duree: 60
+prerequis: atomes, protons et neutrons
+apps: [radioactivite]
+videos: [egregia_yangmills1]
+atelier:
+  fichier: atelier_07
+  consigne: Le rapport neutrons/protons de quelques noyaux : repère l’évolution de N/Z avec A.
+objectifs:
+  - décrire la loi de décroissance radioactive et la demi-vie
+  - expliquer pourquoi la désintégration est aléatoire et sans mémoire
+  - comprendre l’intérêt de l’effet tunnel pour la désintégration alpha
+etapes:
+  - type: question
+    texte: |
+      Un noyau radioactif se désintègre un jour. **Quand ?** Peut-on le prévoir si on connaît très bien le noyau ? Et si l’on chauffe l’échantillon, change-t-on son rythme ? Écris ta prédiction.
+  - type: experience
+    titre: Becquerel (1896), les Curie, Rutherford
+    texte: |
+      Becquerel remarque que des sels d’uranium impressionnent des plaques photographiques ; Pierre et Marie Curie isolent le polonium et le radium ; Rutherford et Soddy établissent que la radioactivité est une **transformation de noyaux** avec une **loi de décroissance exponentielle**. On compte les désintégrations pendant des intervalles successifs avec un compteur Geiger.
+  - type: classique
+    texte: |
+      Un système classique est déterministe : l’instant de désintégration devrait être fixé par l’état interne précis du noyau. Si c’est un « mécanisme », on peut imaginer le **ralentir** ou l’**accélérer** (température, pression, réaction chimique).
+  - type: observation
+    texte: |
+      Le nombre de noyaux suit $N(t) = N_0\,2^{-t/T}$, où $T$ est la **demi-vie**. Chaque noyau a la **même probabilité** de se désintégrer par unité de temps, quel que soit son « âge » : **pas de mémoire**. Pour un grand nombre de noyaux la courbe est très régulière ; pour un seul noyau, l’instant est **imprévisible**. La demi-vie est, à très bonne approximation, indépendante de la température, de la pression et de l’état chimique.
+  - type: probleme
+    texte: |
+      Aucun paramètre « interne » connu ne permet de prévoir l’instant. Un noyau d’uranium 238 survit en moyenne **4,5 milliards d’années**, puis disparaît sans avertissement : ce n’est pas un mécanisme d’horlogerie.
+
+      Et **Gamow (1928)** relève un autre problème pour la radioactivité alpha : la particule alpha n’a pas assez d’énergie pour franchir la barrière du noyau (physique classique : elle devrait rester piégée).
+  - type: idee
+    titre: Probabilité intrinsèque et effet tunnel
+    texte: |
+      La mécanique quantique décrit une désintégration comme un **événement probabiliste fondamental** : la probabilité par unité de temps $\lambda$ est une constante du noyau. Pour l’alpha, la fonction d’onde « fuit » à travers la barrière : c’est l’**effet tunnel**. Une petite variation de l’énergie fait varier énormément la probabilité, d’où des demi-vies de $10^{-7}$ s à $10^{10}$ ans (loi de Geiger–Nuttall).
+
+      **Les trois radioactivités** : alpha (noyau d’hélium, interaction forte + tunnel), bêta (neutron ↔ proton, interaction **faible**, avec un neutrino), gamma (photon émis par un noyau excité).
+    math:
+      - niveau: 2
+        titre: Demi-vie et constante de décroissance
+        texte: |
+          $N(t) = N_0\,e^{-\lambda t} = N_0\,2^{-t/T}$ avec $T = \dfrac{\ln 2}{\lambda}$. Pour le carbone 14 ($T = 5730$ ans), un os qui contient $1/8$ du carbone 14 initial a $3T \approx 17\,000$ ans.
+      - niveau: 3
+        titre: Fluctuations
+        texte: |
+          Le nombre de désintégrations dans un intervalle suit une **loi de Poisson** de moyenne $\mu$ et d’écart-type $\sqrt\mu$. L’incertitude relative sur $N$ est donc de l’ordre de $1/\sqrt N$ : plus $N$ est grand, plus la courbe est régulière.
+  - type: attention
+    texte: |
+      « Le noyau vieillit » est faux : un noyau qui a survécu 10 milliards d’années a exactement la même probabilité de se désintégrer dans la prochaine seconde qu’un noyau tout neuf. Et le hasard quantique n’est pas un défaut de connaissance : aucune variable cachée locale ne le reproduit (séance 9).
+  - type: animation
+    animation:
+      dossier: radioactivite
+      n: 33
+      fps: 6
+      legende: 400 noyaux : lesquels se désintègrent est aléatoire, la courbe suit la loi exponentielle
+  - type: texte
+    figure:
+      tex: tex/figures/rayonnements
+      legende: pouvoir de pénétration des rayonnements alpha, bêta, gamma
+  - type: app
+    app:
+      id: radioactivite
+      hash:
+      titre: Désintégration d’un ensemble de noyaux
+      consigne: |
+        1) 400 noyaux : lance, observe la courbe et l’écart avec la prévision. 2) Augmente $N_0$ à 10 000 : l’écart relatif diminue-t-il comme $1/\sqrt N$ ? 3) « Nouveau tirage » : les courbes sont-elles identiques ? 4) Regarde l’histogramme : ressemble-t-il à une loi de Poisson ?
+  - type: comparaison
+    tableau:
+      entetes: [Question, Prédiction classique, Observation]
+      lignes:
+        - [Instant de désintégration d’un noyau, "déterminé par l’état interne", "aléatoire, sans mémoire"]
+        - [Influence de la température, "attendue", "négligeable"]
+        - [Désintégration alpha, "barrière infranchissable", "effet tunnel"]
+qcm:
+  - niveau: decouverte
+    type: prediction
+    justification: true
+    enonce: Un échantillon de 1000 noyaux a une demi-vie de 5 s. Combien en reste-t-il en moyenne après 10 s ?
+    choix:
+      - '500'
+      - '250'
+      - '0'
+      - '100'
+    bonne: 1
+    explications:
+      - 'Ce serait après une seule demi-vie.'
+      - 'Deux demi-vies : $1000/4 = 250$.'
+      - 'La décroissance est exponentielle et ne s’annule jamais.'
+      - 'Valeur sans rapport.'
+  - niveau: decouverte
+    type: qcm
+    enonce: Quel est le rapport entre les radioactivités alpha, bêta et gamma ?
+    choix:
+      - 'Noyau d’hélium, électron, photon'
+      - 'Photon, électron, noyau d’hélium'
+      - 'Proton, neutron, électron'
+      - 'Neutron, proton, photon'
+    bonne: 0
+    explications:
+      - 'Dans cet ordre : alpha = ${}^4$He, bêta moins = électron, gamma = photon.'
+      - 'L’ordre est inversé.'
+      - 'Aucun n’est un rayonnement.'
+      - 'Non.'
+  - niveau: comprehension
+    type: qcm
+    enonce: Un noyau a survécu longtemps. Sa probabilité de se désintégrer dans la prochaine seconde est…
+    choix:
+      - 'Plus grande, car il est « vieux »'
+      - 'Plus petite, car il a « tenu »'
+      - 'La même qu’au début'
+      - 'Nulle'
+    bonne: 2
+    explications:
+      - 'Les noyaux n’ont pas de mémoire.'
+      - 'L’histoire du noyau n’intervient pas.'
+      - 'La loi exponentielle implique une probabilité constante par unité de temps.'
+      - 'Il peut toujours se désintégrer.'
+  - niveau: comprehension
+    type: piege
+    enonce: « Prédire le moment où un noyau précis se désintégrera est seulement difficile. » ?
+    choix:
+      - 'Oui, avec assez de précision on le pourrait'
+      - 'Non : à notre connaissance c’est fondamentalement aléatoire'
+      - 'Oui, grâce à son âge'
+      - 'Oui, grâce à sa température'
+    bonne: 1
+    explications:
+      - 'Aucun paramètre n’a été trouvé.'
+      - 'La mécanique quantique donne seulement une probabilité par unité de temps.'
+      - 'Il n’a pas d’âge au sens où l’entend la question.'
+      - 'La température n’agit presque pas.'
+  - niveau: approfondissement
+    type: ouverte
+    enonce: Pourquoi l’effet tunnel explique-t-il la forte dépendance de la demi-vie à l’énergie de l’alpha ?
+    corrige: La probabilité de traverser la barrière décroît exponentiellement avec l’épaisseur de la barrière (exponentielle de l’intégrale de $\sqrt{2m(V-E)}/\hbar$). Une petite variation de l’énergie de l’alpha change cet exposant et donc la demi-vie sur de très nombreux ordres de grandeur (loi de Geiger–Nuttall).
+maison:
+  - titre: La désintégration avec 100 pièces
+    texte: |
+      Lance 100 pièces, retire les « piles », relance les autres : compte à chaque tour. Compare avec $N_0\,(1/2)^n$ et observe les fluctuations.
+synthese:
+  - la désintégration d’un noyau est aléatoire, sans mémoire
+  - $N(t) = N_0\,2^{-t/T}$ ; $T = \ln 2/\lambda$
+  - alpha : tunnel ; bêta : interaction faible ; gamma : photon
+  - la loi de décroissance est une loi statistique
+notes_enseignant: |
+  Comparer avec l’intrication : le hasard quantique n’est pas un défaut de connaissance. L’application tire des événements indépendants avec probabilité $1 - 2^{-\Delta t/T}$ par pas ; les fluctuations suivent bien $\sqrt N$.

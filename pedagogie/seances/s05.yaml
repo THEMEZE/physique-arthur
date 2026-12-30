@@ -1,0 +1,152 @@
+id: s05
+numero: 5
+titre: Pourquoi les électrons ne tournent-ils pas comme des planètes ?
+question: Si l’électron n’a pas d’orbite, que dessinent les « nuages » des orbitales ?
+duree: 60
+prerequis: séance 4 (niveaux d’énergie)
+apps: [hydrogene]
+objectifs:
+  - distinguer trajectoire classique et état quantique
+  - interpréter $|\psi|^2$ comme densité de probabilité de présence
+  - reconnaître les orbitales s, p et d et comprendre pourquoi les orbites circulaires sont trompeuses
+etapes:
+  - type: question
+    texte: |
+      C’est la question que tu avais posée : **pourquoi dessine-t-on des orbites circulaires alors qu’on parle de nuages ?** Une réponse en trois idées t’attend. Avant de la lire, essaie d’expliquer ce que tu crois que représente un « nuage d’électron ».
+  - type: experience
+    titre: Que mesure-t-on exactement ?
+    texte: |
+      On ne « voit » pas un électron tourner. Ce qu’on peut faire, c’est **mesurer sa position** : on place des détecteurs ou on diffuse des rayons X ou des électrons sur un grand nombre d’atomes identiques et on regroupe tous les résultats. Chaque mesure donne **un point** ; l’ensemble des points forme une distribution.
+
+      Le même résultat sort de mesures répétées sur le même atome préparé de la même façon : les points ne se répètent pas, mais leur **répartition** est toujours la même.
+  - type: classique
+    texte: |
+      Pour la physique classique, un électron a à chaque instant une position et une vitesse bien définies ; il suit une **trajectoire**. Si les atomes sont tous préparés pareils, ils devraient donner des trajectoires identiques, donc des mesures de position **identiques** à un instant donné.
+
+      Pour un électron lié à un noyau, cela prédit un cercle ou une ellipse, de rayon dépendant de l’énergie.
+  - type: observation
+    texte: |
+      Les mesures de position donnent des **résultats différents** d’un atome à l’autre, avec une répartition très précise : par exemple, dans l’état fondamental, la probabilité est maximale près du noyau (densité), mais la probabilité d’être à la distance $r$ présente un maximum à $r = a_0$. L’atome d’hydrogène a une **forme** : sphérique dans l’état 1s, avec des **lobes** pour les états p, etc.
+  - type: probleme
+    texte: |
+      Un cercle ne peut pas rendre compte de cette distribution : les résultats ne sont pas identiques ; la répartition n’est pas circulaire ; et dans l’état fondamental le moment cinétique est **nul** ($l = 0$), alors qu’un électron qui tourne en a un. Il faut abandonner l’idée de trajectoire.
+  - type: idee
+    texte: |
+      L’électron est décrit par une **fonction d’onde** $\psi(\vec r)$, solution de l’équation de Schrödinger. La **règle de Born** donne la **densité de probabilité** de le trouver autour du point $\vec r$ : $|\psi(\vec r)|^2$. Un état est caractérisé par trois nombres entiers $(n, l, m)$ :
+
+      - $n$ fixe l’énergie ;
+      - $l = 0, 1, 2, \dots$ fixe la forme ($s, p, d, \dots$) ;
+      - $m$ fixe l’orientation.
+
+      Les « nuages » que l’on dessine représentent $|\psi|^2$. Ce n’est **pas** un nuage matériel : c’est une carte de probabilités, qui n’a de sens qu’en regard d’une **mesure**.
+    math:
+      - niveau: 3
+        titre: Fonction d’onde de l’état fondamental
+        texte: |
+          $$\psi_{100}(r) = \frac{1}{\sqrt{\pi a_0^3}}\,e^{-r/a_0}, \qquad |\psi|^2 = \frac{1}{\pi a_0^3}\,e^{-2r/a_0}.$$
+          La probabilité de trouver l’électron entre $r$ et $r + dr$ est $P(r)\,dr = 4\pi r^2|\psi|^2\,dr$ : elle présente un maximum à $r = a_0$.
+      - niveau: 4
+        titre: Pourquoi l’atome a-t-il cette taille ? (argument d’incertitude)
+        texte: |
+          Si l’on confine l’électron dans une région de taille $a$, l’incertitude sur sa quantité de mouvement vaut au moins $\hbar/a$, donc son énergie cinétique est de l’ordre de $\hbar^2/(2ma^2)$. L’énergie totale $E(a) \approx \dfrac{\hbar^2}{2ma^2} - \dfrac{e^2}{4\pi\varepsilon_0 a}$ est minimale pour $a = a_0$ avec $E_{\min} = -13{,}6\ \text{eV}$. L’atome ne s’effondre pas car **resserrer l’électron coûte de l’énergie cinétique**.
+  - type: attention
+    texte: |
+      **Pourquoi des orbites circulaires dans les manuels ?** C’est le modèle de Bohr (1913) qui a popularisé cette image ; elle est utile pour **ranger les énergies** mais fausse pour la position. L’orbitale 1s est sphérique avec un moment cinétique nul ; l’électron n’est pas « sur » une sphère, et le « nuage » n’est pas fait de matière étalée : chaque mesure donne **un point**.
+  - type: animation
+    animation:
+      dossier: orbitale_2p
+      n: 22
+      fps: 4
+      legende: mesures successives de la position de l’électron (orbitale 2p) : la forme apparaît point par point
+  - type: texte
+    figure:
+      png: orbitales.png
+      legende: coupes des orbitales 1s, 2s, 2p, 3d
+  - type: app
+    app:
+      id: hydrogene
+      hash: tab=orb&n=2&orb=2pz
+      titre: Orbitales de l’hydrogène en 3D
+      consigne: |
+        1) Choisis $n=2$, orbitale 2pz : combien de lobes ? Que remarques-tu sur leur signe (orange/bleu) ? 2) Diminue le nombre de mesures à 200 puis augmente-le : à quel moment la forme apparaît-elle ? 3) Règle « X % » à 50 % : que représente la région restante ? 4) Compare la 1s à la 2s : y a-t-il une sphère vide à l’intérieur ? 5) Regarde la courbe du bas : où est le rayon de Bohr ?
+  - type: comparaison
+    tableau:
+      entetes: [Notion, Trajectoire classique, État quantique]
+      lignes:
+        - [Position, "définie à chaque instant", "distribution $|\\psi|^2$ ; un résultat par mesure"]
+        - [Image, "orbite circulaire ou elliptique", "orbitale ($s$, $p$, $d$…)"]
+        - [Moment cinétique de l’état fondamental, "non nul", "$l = 0$"]
+        - [Stabilité, "instable", "stable (état de plus basse énergie)"]
+qcm:
+  - niveau: decouverte
+    type: prediction
+    justification: true
+    enonce: On mesure la position de l’électron d’un atome d’hydrogène dans l’état 1s, 1000 fois (atomes identiques). Que trouve-t-on ?
+    choix:
+      - 'Toujours le même point'
+      - 'Des points différents qui dessinent une boule dense près du noyau'
+      - 'Un cercle parfait'
+      - 'Uniquement le noyau'
+    bonne: 1
+    explications:
+      - 'Les résultats ne se répètent pas.'
+      - 'Chaque mesure donne un point au hasard ; la répartition est la boule décrite par $|\psi|^2$.'
+      - 'Il n’y a pas d’orbite circulaire pour la 1s.'
+      - 'L’électron n’est jamais mesuré au noyau avec certitude ; la densité y est maximale mais le volume est faible.'
+  - niveau: decouverte
+    type: qcm
+    enonce: Que représente un « nuage d’électron » ?
+    choix:
+      - 'Une matière étalée'
+      - 'La densité de probabilité de présence $|\psi|^2$'
+      - 'Une trajectoire rapide'
+      - 'Un champ électrique'
+    bonne: 1
+    explications:
+      - 'L’électron est détecté comme un point, pas comme une matière étalée.'
+      - 'Le nuage est une carte de probabilité de mesure.'
+      - 'L’électron n’a pas de trajectoire dans l’état stationnaire.'
+      - 'Ce n’est pas un champ.'
+  - niveau: comprehension
+    type: qcm
+    enonce: Combien de lobes a une orbitale $2p_z$ ?
+    choix:
+      - '1'
+      - '2'
+      - '3'
+      - '4'
+    bonne: 1
+    explications:
+      - 'Cela serait une orbitale s.'
+      - 'Deux lobes de signes opposés séparés par un plan nodal (z = 0).'
+      - '3 est le nombre d’orbitales 2p, pas de lobes.'
+      - 'Cela évoque les orbitales d.'
+  - niveau: comprehension
+    type: piege
+    enonce: Dans l’état fondamental de l’hydrogène, le moment cinétique orbital vaut…
+    choix:
+      - '$\hbar$'
+      - '$0$'
+      - '$2\hbar$'
+      - 'Cela n’a pas de sens'
+    bonne: 1
+    explications:
+      - 'C’est la prédiction (fausse) de Bohr pour $n = 1$.'
+      - 'La 1s est une orbitale $s$ ($l = 0$) : symétrie sphérique, moment cinétique nul. Cela contredit l’image d’un électron qui tourne.'
+      - 'Valeur incorrecte.'
+      - 'Cela a un sens précis en mécanique quantique.'
+  - niveau: approfondissement
+    type: ouverte
+    enonce: Explique pourquoi l’argument d’incertitude empêche l’électron de tomber sur le noyau.
+    corrige: Confiner l’électron dans un rayon $a$ impose une incertitude sur sa quantité de mouvement $\Delta p \gtrsim \hbar/a$ et donc une énergie cinétique $\sim \hbar^2/(2ma^2)$ qui augmente quand $a$ diminue. L’énergie potentielle coulombienne, en $-1/a$, diminue. La somme est minimale pour $a \approx a_0$ ; en dessous, l’énergie cinétique domine.
+maison:
+  - titre: Mesure de position avec des dés
+    texte: |
+      Prépare une cible circulaire et un jeu de fléchettes (ou des dés pour tirer $x$ et $y$) : place 200 points selon une loi donnée (plus de points au centre). Compare ensuite avec la boule de points de l’application.
+synthese:
+  - un état quantique n’est pas une trajectoire ; il donne des probabilités de résultats de mesure
+  - $|\psi|^2$ est la densité de probabilité de présence
+  - les orbitales s, p, d ont des formes caractéristiques ; l’état fondamental a $l = 0$
+  - les orbites circulaires de Bohr servent à classer les énergies mais ne décrivent pas la position
+notes_enseignant: |
+  Réponse à la question d’Arthur : insister sur « une mesure → un point » et sur la différence entre carte de probabilité et objet matériel. Éviter de dire que l’électron est « partout à la fois ». Signes de $\psi$ : phase, utile pour les liaisons chimiques ; en 3D, la couleur du signe n’a pas de conséquence mesurable pour une seule orbitale isolée.

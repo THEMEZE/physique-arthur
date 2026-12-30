@@ -1,0 +1,120 @@
+% ============================================================
+%  Préambule commun — « Physique avec Arthur »
+%  Moteur : XeLaTeX. Compiler depuis la racine du projet (voir build.sh).
+%  Mode professeur : \def\profmode{} avant \input{tex/preambule}
+% ============================================================
+\usepackage{fontspec}
+\usepackage{polyglossia}
+\setmainlanguage{french}
+\setmainfont{Latin Modern Roman}
+\setsansfont{Latin Modern Sans}
+\usepackage[a4paper,margin=2.2cm,headheight=14pt]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{siunitx}
+\sisetup{locale=FR,detect-all}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{microtype}
+\usepackage{enumitem}
+\setlist{itemsep=2pt,topsep=3pt}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc,positioning,decorations.pathmorphing,shapes.geometric,shadings,patterns,fadings}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.17}
+\usepackage[most]{tcolorbox}
+\usepackage{fancyhdr}
+\usepackage{hyperref}
+\usepackage{listings}
+\usepackage{animate}
+
+% --- Police sans empattement (plus agréable à lire pour un enfant) ---
+\renewcommand{\familydefault}{\sfdefault}
+
+% --- Palette ---
+\definecolor{bleu}{RGB}{31,78,156}
+\definecolor{orange}{RGB}{232,113,10}
+\definecolor{vert}{RGB}{46,139,87}
+\definecolor{violet}{RGB}{110,60,160}
+\definecolor{rouge}{RGB}{192,57,43}
+\definecolor{grisc}{RGB}{243,244,246}
+\definecolor{gris}{RGB}{107,114,128}
+\hypersetup{colorlinks=true,linkcolor=bleu,urlcolor=bleu,pdftitle={Physique avec Arthur},pdfauthor={Guillaume}}
+
+% --- Styles TikZ réutilisables ---
+\tikzset{
+  proton/.style={circle,draw=white,fill=rouge,minimum size=5mm,inner sep=0pt},
+  neutron/.style={circle,draw=white,fill=gris!80!black,minimum size=5mm,inner sep=0pt},
+  electron/.style={circle,draw=white,fill=bleu,minimum size=2.6mm,inner sep=0pt},
+  etiquette/.style={font=\footnotesize,align=center},
+}
+
+% --- En-têtes ---
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\color{gris}\rightmark}
+\fancyhead[R]{\small\color{gris}Physique avec Arthur}
+\fancyfoot[C]{\small\color{gris}\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+
+% --- Boîtes pédagogiques ---
+\newtcolorbox{retenir}{enhanced,breakable,colback=bleu!6,colframe=bleu,fonttitle=\bfseries,
+  title={À retenir},left=3mm,right=3mm,top=1mm,bottom=1mm}
+\newtcolorbox{experience}[1][Expérience]{enhanced,breakable,colback=orange!7,colframe=orange,
+  fonttitle=\bfseries,title={#1},left=3mm,right=3mm,top=1mm,bottom=1mm}
+\newtcolorbox{question}[1][Question]{enhanced,breakable,colback=violet!6,colframe=violet,
+  fonttitle=\bfseries,title={#1},left=3mm,right=3mm,top=1mm,bottom=1mm}
+\newtcolorbox{attention}{enhanced,breakable,colback=rouge!6,colframe=rouge,fonttitle=\bfseries,
+  title={Attention !},left=3mm,right=3mm,top=1mm,bottom=1mm}
+\newtcolorbox{savoir}{enhanced,breakable,colback=vert!7,colframe=vert,fonttitle=\bfseries,
+  title={Pour aller plus loin},left=3mm,right=3mm,top=1mm,bottom=1mm}
+\newtcolorbox{notprof}[1][Note du professeur]{enhanced,breakable,colback=grisc,colframe=gris,
+  fonttitle=\bfseries,title={#1},left=3mm,right=3mm,top=1mm,bottom=1mm,
+  sharp corners}
+
+% --- Contenu réservé au professeur : \prof{...} ---
+\ifdefined\profmode
+  \newcommand{\prof}[1]{\begin{notprof}#1\end{notprof}}
+  \newcommand{\profreponses}[1]{\begin{notprof}[Réponses]#1\end{notprof}}
+\else
+  \newcommand{\prof}[1]{}
+  \newcommand{\profreponses}[1]{}
+\fi
+
+% --- Bannière de séance ---
+\newcounter{seance}
+\newcommand{\seance}[3]{% numéro, titre, question centrale
+  \clearpage
+  \setcounter{seance}{#1}
+  \markright{Séance #1 — #2}
+  \phantomsection\addcontentsline{toc}{section}{Séance #1 : #2}
+  \begin{tikzpicture}
+    \node[inner sep=0] (b) {\begin{tcolorbox}[enhanced,width=\textwidth,colback=bleu,colframe=bleu,
+        arc=3mm,boxrule=0pt,left=5mm,right=5mm,top=3mm,bottom=3mm,
+        interior style={left color=bleu!90!black,right color=violet!85}]
+        {\color{white}\small\bfseries\MakeUppercase{Séance #1}}\par
+        {\color{white}\Huge\bfseries #2}\par\smallskip
+        {\color{white}\itshape Question du jour : #3}
+      \end{tcolorbox}};
+  \end{tikzpicture}\par\medskip
+}
+\newcommand{\bloc}[1]{\par\medskip{\Large\bfseries\color{bleu}#1}\par\nopagebreak\smallskip}
+
+% --- Animation : \animation{dossier}{dernière image}{images/s}{largeur}{image de secours}
+\newcommand{\animation}[5]{%
+  \begin{center}\parbox{\textwidth}{\centering
+  \animategraphics[loop,autoplay,controls,poster=#5,width=#4]{#3}{python/exports/#1/frame_}{0}{#2}\par\vspace{1mm}
+  {\footnotesize\color{gris}Animation (Acrobat Reader ou Okular) ; sinon image fixe, ou fichier \texttt{\detokenize{python/exports/#1.gif}}.}}
+  \end{center}}
+% --- Figure statique Python : \figpy{fichier}{largeur}
+\newcommand{\figpy}[2]{\begin{center}\includegraphics[width=#2]{python/exports/#1}\end{center}}
+
+% --- Code Python et boîtes d'activités ---
+\lstset{language=Python,basicstyle=\ttfamily\footnotesize,keywordstyle=\color{bleu}\bfseries,
+  commentstyle=\color{vert},stringstyle=\color{orange},showstringspaces=false,
+  breaklines=true,columns=fullflexible,keepspaces=true,backgroundcolor=\color{white},
+  frame=single,rulecolor=\color{gris!40},xleftmargin=2pt,xrightmargin=2pt,aboveskip=4pt,belowskip=2pt}
+\newtcolorbox{atelier}{enhanced,breakable,colback=grisc,colframe=violet!70!black,fonttitle=\bfseries,
+  title={Atelier Python},left=3mm,right=3mm,top=1mm,bottom=1mm}
+\newcommand{\vf}[1]{\item #1 \hfill V\,$\square$\quad F\,$\square$}

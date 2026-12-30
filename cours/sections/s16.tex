@@ -1,0 +1,115 @@
+\seance{4}{L’effet Compton}{Un photon peut-il pousser un électron comme une bille, en lui donnant de la quantité de mouvement ?}
+
+\begin{objectifs}
+\item décrire l’expérience de Compton (1923) et la prédiction classique de Thomson
+\item utiliser la conservation de l’énergie et de la quantité de mouvement pour un photon
+\item calculer le décalage $\Delta\lambda = \dfrac{h}{m_e c}(1-\cos\theta)$
+\end{objectifs}
+
+\etape{La question}{question}
+
+Tu sais que la lumière échange son énergie par paquets $E = hf$. Mais un paquet d’énergie a-t-il aussi une \textbf{quantité de mouvement} ? \textbf{Un rayon X qui frappe un électron fait-il comme une boule de billard ?} Que devient alors sa longueur d’onde ? Écris ta prédiction.
+
+\etape{L’expérience}{experience}
+\textbf{Compton, Washington University, 1923}\par
+
+Arthur Compton envoie un faisceau de \textbf{rayons X} de longueur d’onde connue ($\lambda \approx 71$ pm) sur un bloc de \textbf{graphite} et mesure la longueur d’onde de la lumière \textbf{diffusée} dans différentes directions avec un spectromètre à cristal.
+
+\etape{Ce que prédit la physique classique}{classique}
+\textbf{Ce que prédit l’onde électromagnétique classique}\par
+
+Pour Thomson : une onde de fréquence $f$ fait \textbf{osciller} un électron libre à la \textbf{même fréquence} $f$, et l’électron \textbf{rayonne} à $f$ dans toutes les directions. La lumière diffusée a donc \textbf{exactement la même longueur d’onde}, quel que soit l’angle ($\Delta\lambda = 0$).
+
+\etape{Ce qu’on observe}{observation}
+
+Compton observe deux raies dans la lumière diffusée : l’une à la \textbf{longueur d’onde incidente}, l’autre \textbf{plus grande}. L’écart $\Delta\lambda$ \textbf{dépend de l’angle} $\theta$ (nul vers l’avant, maximal vers l’arrière) et \textbf{pas} de la longueur d’onde incidente ni de l’intensité. Pour $\theta = 90^\circ$ : $\Delta\lambda \approx 2{,}43$ pm.
+
+\etape{Pourquoi c’est un problème}{probleme}
+
+Une onde classique ne peut pas expliquer un changement de fréquence qui dépend de l’\textbf{angle}. Et il faut comprendre pourquoi l’électron \textbf{recule} : il a reçu de l’énergie et de la quantité de mouvement.
+
+\etape{La nouvelle idée}{idee}
+\textbf{Le photon a une quantité de mouvement $p = h/\lambda$}\par
+
+Compton traite la diffusion comme un \textbf{choc entre deux particules} : un photon (énergie $hf$, quantité de mouvement $p = h/\lambda$) et un électron au repos. Il écrit la conservation de l’\textbf{énergie} et de la \textbf{quantité de mouvement} (vectorielle, comme au billard). Le photon cède de l’énergie : sa longueur d’onde \textbf{augmente}. Le calcul redonne exactement le décalage observé. \textbf{Les photons portent de l’énergie \emph{et} de la quantité de mouvement.}
+
+\begin{maths}{2}{Le résultat}
+$$\Delta\lambda = \lambda' - \lambda = \frac{h}{m_e c}\,(1-\cos\theta),\qquad \frac{h}{m_e c} = 2{,}426\ \text{pm}.$$
+$\theta = 0$ : $0$ ; $\theta = 90^\circ$ : $2{,}43$ pm ; $\theta = 180^\circ$ : $4{,}85$ pm.
+\end{maths}
+
+\begin{maths}{3}{Démonstration}
+Énergie : $\dfrac{hc}{\lambda} + m_ec^2 = \dfrac{hc}{\lambda'} + E_e$, avec $E_e = \sqrt{p_e^2c^2 + m_e^2c^4}$. Quantité de mouvement : $\vec p_\gamma = \vec p'_\gamma + \vec p_e$, donc $p_e^2 = p_\gamma^2 + p_\gamma'^2 - 2p_\gamma p'_\gamma\cos\theta$. En éliminant $\vec p_e$ et $E_e$ : $\dfrac{1}{E'} - \dfrac{1}{E} = \dfrac{1-\cos\theta}{m_ec^2}$, soit $\Delta\lambda = \dfrac{h}{m_ec}(1-\cos\theta)$.
+\end{maths}
+
+\etape{Attention aux raccourcis}{attention}
+
+La raie \textbf{non décalée} vient des photons diffusés sur des électrons \textbf{fortement liés} : le choc est avec l’\textbf{atome entier}, bien plus lourd ($m \to M$, $\Delta\lambda \to 0$). Et l’effet est \textbf{imperceptible pour la lumière visible} : à 500 nm, $\Delta\lambda/\lambda \approx 5\times10^{-6}$ (il faut des rayons X ou $\gamma$).
+
+\etape{À toi de jouer}{app}
+
+\begin{labo}{Choc photon-électron}{apps/compton.html}
+1) Mets $\theta = 90^\circ$ : $\Delta\lambda$ ? 2) Change la longueur d’onde incidente : $\Delta\lambda$ change-t-il ? 3) « Mesures simulées » : vers quelle courbe tendent-elles ? Que prédit la théorie classique ?
+
+\end{labo}
+
+\etape{Classique et quantique}{comparaison}
+
+\begin{center}\small\renewcommand{\arraystretch}{1.35}\begin{tabularx}{\textwidth}{XXX}\toprule
+\textbf{Observation} & \textbf{Onde classique (Thomson)} & \textbf{Photon (Compton)}\\\midrule
+Longueur d’onde diffusée & identique à l’incidente & plus grande : $\lambda' = \lambda + \Delta\lambda$\\
+Dépendance en $\theta$ & aucune & $\Delta\lambda \propto 1 - \cos\theta$\\
+Électron & oscille & recule avec énergie et quantité de mouvement\\\bottomrule\end{tabularx}\end{center}
+
+\etape{Pour vérifier ta compréhension}{texte}
+
+\begin{qpdf}{1}{Découverte}{Prédiction}
+Un rayon X est rétrodiffusé à 180° sur un électron au repos. La longueur d’onde diffusée est\ldots{}
+\begin{enumerate}[label=\Alph*.,nosep,leftmargin=*]
+\item Plus petite que l’incidente
+\item Égale à l’incidente
+\item Plus grande d’environ 4,85 pm
+\item Infinie
+\end{enumerate}
+\end{qpdf}
+
+\begin{qpdf}{2}{Compréhension}{QCM}
+Pourquoi l’effet Compton est-il invisible avec de la lumière visible ?
+\begin{enumerate}[label=\Alph*.,nosep,leftmargin=*]
+\item Les électrons n’interagissent pas avec la lumière visible
+\item Le décalage est fixe (2,43 pm) et négligeable devant 500 nm
+\item La lumière visible n’est pas faite de photons
+\item Il n’existe que pour les neutrons
+\end{enumerate}
+\end{qpdf}
+
+\begin{qpdf}{3}{Compréhension}{Question piège}
+Pourquoi la raie non décalée existe-t-elle aussi dans le spectre de Compton ?
+\begin{enumerate}[label=\Alph*.,nosep,leftmargin=*]
+\item Parce que le photon n’a parfois pas de quantité de mouvement
+\item Parce que certains photons diffusent sur des électrons fortement liés : le choc est avec l’atome entier, beaucoup plus lourd
+\item Parce que la conservation de l’énergie est violée
+\item C’est une erreur de mesure
+\end{enumerate}
+\end{qpdf}
+
+\begin{qpdf}{4}{Approfondissement}{Question ouverte}
+Pourquoi la conservation de la quantité de mouvement (et pas seulement de l’énergie) est-elle indispensable pour trouver la formule de Compton ?
+\vspace{2.2em}
+\end{qpdf}
+
+\etape{Atelier Python}{texte}
+Fréquence et énergie d’un photon selon sa couleur. Calcule l’énergie d’un photon X de 7,1 pm (avec $\lambda = hc/E$) et compare avec l’énergie de liaison d’un électron de valence.
+\lstinputlisting{python/ateliers/atelier_02.py}
+
+\etape{À faire à la maison}{texte}
+
+\textbf{Un choc à deux billes}\par
+Avec deux billes de billard (une cible au repos), mesure l’angle de diffusion de la bille incidente et compare avec la conservation de l’énergie et de la quantité de mouvement. Quelle analogie avec le choc photon-électron ?
+
+\begin{synthese}
+\item l’onde classique prévoit une diffusion sans changement de longueur d’onde
+\item Compton mesure $\Delta\lambda = (h/m_ec)(1-\cos\theta)$ : le photon a une quantité de mouvement $p = h/\lambda$
+\item le choc photon-électron conserve énergie et quantité de mouvement
+\item effet visible seulement pour des rayons X ou $\gamma$
+\end{synthese}

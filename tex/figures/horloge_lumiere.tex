@@ -1,0 +1,18 @@
+\begin{tikzpicture}[x=1cm,y=1cm]
+  % horloge au repos
+  \begin{scope}
+    \draw[very thick] (-0.8,0)--(0.8,0); \draw[very thick] (-0.8,3)--(0.8,3);
+    \draw[-{Stealth},orange,thick] (0,0.1)--(0,2.9);
+    \node[etiquette] at (0,-1.5) {vue par Léa\\ (dans le vaisseau)};
+  \end{scope}
+  % horloge en mouvement
+  \begin{scope}[shift={(5.5,0)}]
+    \draw[very thick] (-0.8,0)--(0.8,0); \draw[very thick] (-0.8,3)--(0.8,3);
+    \draw[-{Stealth},orange,thick] (0,0.1)--(3.2,2.9);
+    \draw[very thick] (2.4,0)--(4.0,0); \draw[very thick] (2.4,3)--(4.0,3);
+    \draw[dashed,gris] (0,0.1)--(0,3); \draw[dashed,gris] (0,0.1)--(3.2,0.1);
+    \draw[-{Stealth},gris] (0.2,-0.3)--(3.2,-0.3) node[midway,below=1pt,font=\footnotesize] {vitesse $v$};
+    \node[etiquette] at (2,-1.5) {vue par Tom\\ (qui regarde passer le vaisseau)};
+    \node[font=\footnotesize,orange,anchor=west] at (1.9,1.0) {chemin plus long};
+  \end{scope}
+\end{tikzpicture}

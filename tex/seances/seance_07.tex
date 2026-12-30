@@ -1,0 +1,67 @@
+\seance{7}{Le noyau atomique}{Qu'est-ce qui tient le noyau ensemble ?}
+
+\bloc{1. Un casse-tête}
+Le noyau contient des protons, tous chargés $+$. Or des charges de même signe se \emph{repoussent}, et à $10^{-15}$ m la répulsion est énorme ! Pourquoi le noyau n'explose-t-il pas ?
+
+Parce qu'il existe une autre force, bien plus puissante à très courte distance : l'\textbf{interaction forte}. Elle colle ensemble protons et neutrons, mais elle ne porte qu'à environ $10^{-15}$ m : dès qu'on s'éloigne un peu, elle disparaît.
+
+\bloc{2. Isotopes : même élément, noyaux différents}
+\begin{center}\input{tex/figures/noyaux}\end{center}
+Un noyau se note $^{A}_{Z}\text{X}$ : $Z$ protons, $N$ neutrons, $A=Z+N$ nucléons. Des noyaux ayant le même $Z$ mais un $N$ différent sont des \textbf{isotopes}. L'hydrogène ordinaire a 0 neutron, le deutérium 1, le tritium 2 ; le carbone 12 est stable, le carbone 14 ne l'est pas.
+
+\begin{question}
+Combien de protons et de neutrons dans $^{14}_{6}\text{C}$ ? Dans $^{235}_{92}\text{U}$ ?
+\end{question}
+
+\bloc{3. Quels noyaux sont stables ?}
+\begin{center}\input{tex/figures/vallee_stabilite}\end{center}
+Pour les noyaux légers, un équilibre à peu près égal entre protons et neutrons est stable ($N\approx Z$). Pour les lourds, il faut davantage de neutrons pour « diluer » la répulsion entre protons. Hors de cette « vallée de stabilité », le noyau est \emph{radioactif} : il se transforme (séance~8).
+
+\begin{experience}[Expérience : construis des noyaux]
+Avec des perles (ou des Lego) rouges pour les protons et grises pour les neutrons, construis : $^{1}$H, $^{2}$H, $^{3}$H, $^{4}$He, $^{12}$C. Pour chacun, écris $Z$, $N$ et $A$, puis place-le sur le graphique de la vallée de stabilité (axes $Z$ et $N$). Les points se rangent-ils près de la droite $N=Z$ ?
+\end{experience}
+
+\begin{retenir}
+\begin{itemize}
+  \item Le noyau est tenu par l'interaction forte, de très courte portée.
+  \item Les isotopes ont le même $Z$ mais des $N$ différents.
+  \item Seuls certains rapports $N/Z$ donnent des noyaux stables.
+\end{itemize}
+\end{retenir}
+
+\begin{savoir}
+Il existe environ 250 noyaux stables et plus de 3\,000 noyaux radioactifs connus. Le plomb 208 est le plus lourd noyau stable « doublement magique ».
+\end{savoir}
+
+
+\bloc{Pour réviser : le vocabulaire}
+nucléon, isotope, nombre de masse $A$, interaction forte, vallée de stabilité, noyau magique.
+
+\bloc{Exercices}
+\begin{enumerate}
+  \item Écris le symbole du noyau à 8 protons et 9 neutrons.
+  \item Parmi $^{12}$C, $^{14}$N, $^{14}$C, $^{13}$C, lesquels sont des isotopes du carbone ?
+  \item Pourquoi les gros noyaux ont-ils plus de neutrons que de protons ?
+  \item \emph{Défi.} L'interaction forte a une portée de $10^{-15}$ m, la répulsion électrique est de portée infinie. Pourquoi un très gros noyau devient-il instable ?
+\end{enumerate}
+
+\bloc{Vrai ou faux ?}
+\begin{itemize}[label={},leftmargin=0pt]
+  \vf{Deux isotopes ont le même nombre de protons.}
+  \vf{Le noyau tient grâce à la gravitation.}
+  \vf{Tous les noyaux sont stables.}
+  \vf{Le neutron est chargé positivement.}
+\end{itemize}
+
+\bloc{Atelier Python}
+\begin{atelier}
+Lance le programme \texttt{python/ateliers/atelier\_07.py} :
+\lstinputlisting{python/ateliers/atelier_07.py}
+\textbf{À toi :} Ajoute le calcium 40 ($Z=20$, $N=20$) et l'étain 120 ($Z=50$, $N=70$). Comment évolue le rapport $N/Z$ quand $A$ augmente ?
+\end{atelier}
+
+\prof{%
+Durée : 10 min casse-tête force, 20 min isotopes, 20 min stabilité, 10 min questions. \par
+\textbf{Attention} à ne pas introduire les quarks trop tôt (séance~10). Le noyau est lui aussi un système quantique : niveaux d'énergie, couches (nombres magiques $2,8,20,28,50,82,126$).}
+\profreponses{$^{14}_{6}$C : 6 protons, 8 neutrons. $^{235}_{92}$U : 92 protons, 143 neutrons.}
+\profreponses{\textbf{Exercices.} 1) $^{17}_{\ 8}$O. 2) $^{12}$C, $^{13}$C, $^{14}$C. 3) Pour « diluer » la répulsion entre protons. 4) Chaque proton repousse tous les autres, alors que la force forte ne colle que les voisins. \textbf{V/F :} V, F, F, F.\par Déroulé conseillé d'une séance d'une heure : cours ($\approx40$ min), exercices et vrai/faux ($\approx10$ min), atelier Python ($\approx10$ min).}

@@ -1,0 +1,122 @@
+id: s21
+numero: 21
+titre: La carte d’identité d’une particule : masse, charge, spin
+question: Qu’est-ce qui fait qu’un électron est un électron — et pourquoi tous les électrons sont-ils strictement identiques ?
+duree: 60
+prerequis: séances 7 et 8 (spin et mesure)
+apps: [feynman]
+atelier:
+  fichier: atelier_10
+  consigne: Les charges des quarks du proton, du neutron et d’un pion. Pourquoi la charge totale d’un hadron est-elle toujours un nombre entier ?
+objectifs:
+  - distinguer propriétés intrinsèques (masse, charge, valeur du spin) et variables d’état (position, vitesse, orientation)
+  - comprendre pourquoi les particules d’une même espèce sont indiscernables
+  - relier le spin (fermion ou boson) à la structure de la matière (principe de Pauli)
+etapes:
+  - type: question
+    texte: |
+      Deux **billes** de billard identiques à l’œil nu ont toujours, au microscope, une petite différence (rayure, forme…). Et deux **électrons** ? Peut-on les « marquer » ? **Qu’est-ce qui définit un électron ?** Écris trois choses toujours vraies pour tous les électrons.
+  - type: experience
+    titre: Mesurer, mesurer, mesurer
+    texte: |
+      Des expériences de plus en plus précises mesurent la **masse** de l’électron ($9{,}109\,383\times10^{-31}$ kg), sa **charge** ($-1{,}602\,177\times10^{-19}$ C) et son **moment magnétique** (lié au spin) : le résultat est **le même** pour tous les électrons, avec une précision de l’ordre du **milliardième** (et bien mieux pour le moment magnétique, la mesure la mieux comprise de la physique). Pour le spin : l’expérience de Stern et Gerlach (séance 7).
+  - type: classique
+    texte: |
+      Pour la physique classique, un objet est défini par des **valeurs continues** qui peuvent **varier** d’un objet à l’autre : une masse, une charge, une vitesse de rotation. Deux électrons pourraient avoir des masses légèrement différentes ou tourner à des vitesses différentes. Et on pourrait **suivre** chaque particule à la trace et savoir « qui est qui » après une collision.
+  - type: observation
+    texte: |
+      Tous les électrons ont **exactement les mêmes** masse, charge et valeur du spin ($\tfrac12$). Après la collision de deux électrons, il est **impossible** de dire lequel est lequel (**indiscernabilité**), et les statistiques le montrent. Deux électrons ne peuvent **jamais** occuper le même état quantique (**principe d’exclusion de Pauli**, 1925) : c’est ce qui construit les couches électroniques, donc **toute la chimie**.
+  - type: probleme
+    texte: |
+      Pourquoi toutes les particules d’une espèce sont-elles identiques ? Pourquoi un spin de valeur exactement $\tfrac12$ (et pas $0{,}49$) ? Pourquoi ne peut-on pas « accélérer le spin » comme la rotation d’une toupie ?
+  - type: idee
+    titre: Une particule = une « espèce » avec une carte d’identité
+    texte: |
+      En physique moderne, une particule élémentaire est un **état d’un champ quantique** (le champ de l’électron). Toutes les particules d’une espèce sont des **excitations du même champ** : strictement identiques. Chaque espèce a une **carte d’identité** : sa **masse**, ses **charges** (électrique, et pour les quarks « couleur ») et la **valeur de son spin** ($0$, $\tfrac12$, $1$…). Ces nombres ne changent **jamais**. Ce qui change d’un électron à l’autre, c’est son **état** : position, vitesse, **direction** du spin. Les **fermions** (spin demi-entier : électron, quarks, neutrinos) obéissent à l’exclusion de Pauli ; les **bosons** (spin entier : photon, gluons, W, Z, Higgs) peuvent s’accumuler dans le même état (un laser est un grand nombre de photons dans le même état).
+    math:
+      - niveau: 3
+        titre: Spin et statistique
+        texte: |
+          Le théorème spin-statistique (Pauli, 1940) montre, dans le cadre relativiste, que les particules de spin demi-entier sont des fermions (fonction d’onde **antisymétrique** par échange : $\psi(1,2) = -\psi(2,1)$) et celles de spin entier des bosons (symétrique). L’antisymétrie interdit à deux fermions d’occuper le même état.
+      - niveau: 4
+        titre: Classification de Wigner
+        texte: |
+          En relativité restreinte, les particules élémentaires correspondent aux représentations irréductibles unitaires du groupe de Poincaré, classées par la **masse** $m$ et le **spin** $s$ (pour $m > 0$) : le sens mathématique précis de « carte d’identité ».
+  - type: attention
+    texte: |
+      **Le spin n’est pas une rotation** d’un petit objet : l’électron est (à notre connaissance) ponctuel ; une boule de taille nulle ne « tourne » pas. Le spin est un **moment cinétique intrinsèque**, de valeur fixée. **Autre précaution** : la masse d’un système composé (un proton) n’est pas la somme des masses de ses constituants (séance 28).
+  - type: app
+    app:
+      id: feynman
+      hash: tab=carte
+      titre: La carte d’identité des particules
+      consigne: |
+        1) Clique sur l’électron, puis le muon : que partagent-ils, que changent-ils ? 2) Quelles particules ont un spin demi-entier ? Entier ? 3) Compare l’électron et le positron : quelles propriétés sont opposées ?
+  - type: comparaison
+    tableau:
+      entetes: ["Propriété", "Nature", "Exemple électron"]
+      lignes:
+        - ["Masse", "intrinsèque (fixe)", "0,511 MeV/c²"]
+        - ["Charge électrique", "intrinsèque (fixe)", "−e"]
+        - ["Valeur du spin", "intrinsèque (fixe)", "1/2"]
+        - ["Position, vitesse", "état (variable)", "quelconque"]
+        - ["Direction du spin", "état (variable)", "haut ou bas selon l’axe mesuré"]
+qcm:
+  - niveau: decouverte
+    type: prediction
+    justification: true
+    enonce: Un électron de la lampe de ton bureau et un électron d’une étoile lointaine : quelles propriétés ont-ils en commun ?
+    choix:
+      - 'Seulement leur charge'
+      - 'Leur masse, leur charge et la valeur de leur spin'
+      - 'Leur position et leur vitesse'
+      - 'Aucune'
+    bonne: 1
+    explications:
+      - 'La masse et le spin sont aussi identiques.'
+      - 'Ce sont les propriétés intrinsèques de l’espèce.'
+      - 'Elles dépendent de l’état.'
+      - 'Elles sont identiques.'
+  - niveau: comprehension
+    type: qcm
+    enonce: Que dit le principe d’exclusion de Pauli ?
+    choix:
+      - 'Deux fermions identiques ne peuvent pas occuper le même état quantique'
+      - 'Deux particules ne peuvent pas se toucher'
+      - 'La masse est toujours conservée'
+      - 'Les bosons sont interdits'
+    bonne: 0
+    explications:
+      - 'C’est ce qui crée les couches électroniques et le tableau périodique.'
+      - 'Elle ne concerne pas le contact.'
+      - 'Sans rapport.'
+      - 'Les bosons peuvent s’accumuler dans un même état.'
+  - niveau: comprehension
+    type: piege
+    enonce: « Le spin de l’électron est la rotation de l’électron sur lui-même. » Pourquoi cette phrase est-elle trompeuse ?
+    choix:
+      - 'Parce que l’électron ne tourne pas du tout'
+      - 'Parce que l’électron est ponctuel et que le spin est un moment cinétique intrinsèque, de valeur fixe, sans analogue mécanique'
+      - 'Parce que le spin est une charge'
+      - 'Parce que le spin dépend de la vitesse de l’électron'
+    bonne: 1
+    explications:
+      - 'La formulation est trop forte : le spin existe, mais pas comme rotation d’une boule.'
+      - 'Une boule ponctuelle ne peut pas tourner ; le spin est une propriété de l’espèce.'
+      - 'Le spin n’est pas une charge.'
+      - 'Sa valeur est fixe ; seule son orientation change.'
+  - niveau: approfondissement
+    type: ouverte
+    enonce: Pourquoi dit-on que deux électrons sont « indiscernables » alors qu’on peut mesurer leur position ?
+    corrige: On peut mesurer leur position à un instant, mais on ne peut pas suivre une identité qui se conserve : après une collision où les amplitudes des deux possibilités interfèrent, il n’existe pas de fait « c’est le même qu’avant ». Les prédictions changent selon qu’on traite les particules comme discernables ou non (statistiques de Fermi–Dirac et Bose–Einstein).
+maison:
+  - titre: Ma carte d’identité
+    texte: |
+      Écris la carte d’identité d’un proton (masse, charge, spin) et d’un photon. Quelles propriétés de la carte du proton viennent de ses constituants ?
+synthese:
+  - masse, charge et valeur du spin sont des propriétés intrinsèques d’une espèce de particule
+  - position, vitesse et orientation du spin sont des variables d’état
+  - les particules d’une même espèce sont strictement identiques (excitations du même champ)
+  - fermions (spin demi-entier) : exclusion de Pauli ; bosons (spin entier) : porteurs d’interactions
+notes_enseignant: |
+  Répond à la remarque d’Arthur : le spin est « intrinsèque, comme la masse » ; image de la carte d’identité qui ne change jamais. Distinguer « valeur du spin » (fixe) et « direction du spin » (variable). La classification de Wigner est un prolongement pour le père.

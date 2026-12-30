@@ -1,0 +1,92 @@
+# Vidéos et ressources. RÈGLE : aucune adresse inventée.
+#   statut: lien_verifie                    → l'adresse (url) est apparue telle quelle dans une source consultée
+#   statut: titre_verifie_lien_recherche    → le titre figure dans le catalogue de la chaîne ; l'adresse directe n'a pas pu être
+#                                              vérifiée, le site affiche donc un lien de RECHERCHE YouTube (champ "recherche")
+# À faire (père d'Arthur) : ouvrir chaque lien et remplacer par l'adresse définitive (voir README, « Ajouter une vidéo »).
+items:
+  spin_thomaths:
+    titre: "Le Spin (avec ScienceClic et Scientia Egregia)"
+    chaine: Thomaths
+    url: https://www.youtube.com/watch?v=-dDUta-Jrwc
+    statut: lien_verifie
+    moment: "Après l’application Stern–Gerlach, quand Arthur veut comprendre pourquoi « deux » états."
+    pourquoi: "Vidéo de collaboration sur le spin ; l’introduction topologique est exigeante, mais les passages sur les grandeurs physiques et le spin prolongent bien la séance."
+  spin_scienceclic:
+    titre: "Vidéo de ScienceClic sur le spin (collaboration « Le Spin »)"
+    titre_a_confirmer: true
+    chaine: ScienceClic
+    url: https://www.youtube.com/watch?v=M2OxySiJh3g
+    statut: lien_verifie
+    moment: "Juste après l’expérience de Stern–Gerlach (séance 7), puis revoir le passage « mesurer le spin deux fois d’affilée » avant la séance 8."
+    pourquoi: "Le chapitrage annoncé couvre exactement nos questions (pourquoi 2 états, comment mesurer le spin, atomes d’argent, mesure répétée, forcer un état)."
+  spin_egregia:
+    titre: "Vidéo de Scientia Egregia sur le spin (collaboration « Le Spin »)"
+    titre_a_confirmer: true
+    chaine: Scientia Egregia
+    url: https://www.youtube.com/watch?v=pJ604HIhFOU
+    statut: lien_verifie
+    moment: "Facultatif, niveau avancé (théorie des groupes, espace des états) : à garder pour plus tard."
+    pourquoi: "Montre d’où vient mathématiquement le spin ; utile si Arthur demande « pourquoi 1/2 ? »."
+  egregia_intrication:
+    titre: "Intrication et Causalité en Mécanique Quantique"
+    chaine: Scientia Egregia
+    recherche: Scientia Egregia Intrication et Causalité en Mécanique Quantique
+    statut: titre_verifie_lien_recherche
+    moment: "Après l’application Bell, pour reprendre la question « peut-on communiquer plus vite que la lumière ? »."
+    pourquoi: "Traite justement le lien entre intrication et causalité, au niveau universitaire ; à regarder avec le père."
+  scienceclic_ftl:
+    titre: "Plus vite que la lumière ?"
+    chaine: ScienceClic
+    recherche: ScienceClic Plus vite que la lumière
+    statut: titre_verifie_lien_recherche
+    moment: "Fin de la séance 11, quand Arthur demande si l’on peut dépasser c."
+    pourquoi: "Illustre la vitesse de la lumière, la causalité et le temps ; complète les diagrammes d’espace-temps de l’application."
+  egregia_trous_noirs:
+    titre: "La géométrie des trous noirs"
+    chaine: Scientia Egregia
+    recherche: Scientia Egregia La géométrie des trous noirs
+    statut: titre_verifie_lien_recherche
+    moment: "Après la séance 12, à titre d’ouverture."
+    pourquoi: "Reprend les bases de la relativité pour en tirer la géométrie de Schwarzschild ; niveau avancé."
+  egregia_gravite_quantique:
+    titre: "La gravité quantique (Relativité générale et mécanique quantique incompatibles ?)"
+    chaine: Scientia Egregia
+    recherche: Scientia Egregia La gravité quantique Relativité générale et mécanique quantique incompatibles
+    statut: titre_verifie_lien_recherche
+    moment: "Dernière ouverture du parcours (après la séance 12 ou en conclusion)."
+    pourquoi: "Identifie précisément pourquoi unifier les deux révolutions est difficile."
+  egregia_yangmills1:
+    titre: "La découverte de l’interaction nucléaire forte (problème de Yang–Mills 1/2)"
+    chaine: Scientia Egregia
+    recherche: Scientia Egregia La découverte de l'interaction nucléaire forte problème de Yang-Mills 1/2
+    statut: titre_verifie_lien_recherche
+    moment: "Module futur (Yang–Mills), après la séance 13 si Arthur veut creuser la force forte."
+    pourquoi: "Relie le noyau à la théorie des champs de jauge ; très avancé, à réserver au père."
+  cea_masterclass:
+    titre: "Masterclass « Les bases de la physique quantique » (Roland Lehoucq, CEA)"
+    chaine: CEA (page de ressource)
+    url: https://www.cea.fr/go/masterclass-physique-quantique
+    statut: lien_verifie
+    moment: "Avant ou après la séance 1, pour entendre un astrophysicien parler de Feynman et de la fente de Young."
+    pourquoi: "Cours de vulgarisation rigoureux sur les bases ; plus long et plus verbal que nos animations."
+  photons_jumeaux:
+    titre: "Webserie « Intrication quantique » (4 épisodes)"
+    chaine: Photons Jumeaux
+    url: https://u-paris.fr/sciences/webserie-intrication-quantique/
+    statut: lien_verifie
+    moment: "Séance 9, en complément du laboratoire de Bell (aspects historiques puis expériences)."
+    pourquoi: "Documentaire de vulgarisation réalisé avec des chercheurs en optique quantique ; montre des laboratoires réels."
+  futura_feynman:
+    titre: "Physique quantique : l’expérience des doubles fentes de Feynman réalisée (article)"
+    chaine: Futura Sciences (article)
+    url: https://www.futura-sciences.com/sciences/actualites/physique-physique-quantique-experience-doubles-fentes-feynman-realisee-45208/
+    statut: lien_verifie
+    moment: "Séance 6, après l’application, pour voir une réalisation expérimentale moderne."
+    pourquoi: "Raconte la réalisation de l’expérience décrite par Feynman avec des électrons."
+  jet_record:
+    titre: "JET : record de 69 mégajoules (EUROfusion)"
+    chaine: EUROfusion (article)
+    url: https://euro-fusion.org/eurofusion-news/dte3record/
+    statut: lien_verifie
+    moment: "Séance 15, après le laboratoire tokamak, pour situer ce qui a été réellement mesuré."
+    pourquoi: "Source primaire sur le record de JET (déc. 2023) ; permet de discuter la différence entre énergie de fusion produite et bilan net."

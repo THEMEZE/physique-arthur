@@ -1,0 +1,73 @@
+\seance{9}{L'énergie nucléaire}{Comment le Soleil produit-il autant d'énergie ?}
+
+\bloc{1. Quand 1 + 1 ne fait pas 2}
+Prenons un noyau d'hélium 4 : 2 protons et 2 neutrons. Si on additionne les masses de ces 4 particules séparées, on trouve \emph{plus} que la masse du noyau d'hélium ! La différence s'appelle le \textbf{défaut de masse}. Elle correspond à l'énergie qu'il faudrait fournir pour séparer les nucléons : l'\textbf{énergie de liaison}.
+
+La relation d'Einstein dit que masse et énergie sont deux visages d'une même chose :
+\[ E = m\,c^2 \]
+\begin{question}[Un calcul étonnant]
+Avec $c^2\approx9\times10^{16}\ \text{m}^2/\text{s}^2$, quelle énergie correspond à \textbf{1 gramme} ($10^{-3}$ kg) de masse ? Combien de temps pourrait-elle alimenter une ampoule de 10 W ?
+\end{question}
+
+\bloc{2. La courbe d'Aston : qui est le plus stable ?}
+\figpy{energie_liaison}{0.95\textwidth}
+Les noyaux autour du fer 56 sont les plus fortement liés (l'énergie de liaison par nucléon est maximale). Donc :
+\begin{itemize}
+  \item en \textbf{fusionnant} deux noyaux très légers, on obtient un noyau plus lié : de l'énergie est libérée ;
+  \item en \textbf{cassant} (fission) un noyau très lourd, on obtient des noyaux plus liés : de l'énergie est libérée.
+\end{itemize}
+
+\bloc{3. La fission}
+\begin{center}\input{tex/figures/fission}\end{center}
+Un neutron lent frappe un noyau d'uranium 235, qui se casse en deux morceaux en libérant de l'énergie et de nouveaux neutrons, lesquels peuvent casser d'autres noyaux : c'est une \textbf{réaction en chaîne}. Dans une centrale nucléaire, on la contrôle ; l'énergie chauffe de l'eau, qui fait tourner une turbine.
+
+\bloc{4. La fusion : l'énergie des étoiles}
+Au cœur du Soleil, à environ 15 millions de degrés, des noyaux d'hydrogène fusionnent pour former de l'hélium. Chaque seconde, le Soleil transforme environ 4 millions de tonnes de matière en énergie !
+\animation{fusion}{31}{8}{0.95\textwidth}{last}
+Cette animation montre la fusion du deutérium et du tritium, la réaction étudiée dans les projets de réacteurs à fusion comme ITER. Les noyaux, tous deux positifs, se repoussent ; il faut les lancer à très grande vitesse (très haute température) pour qu'ils s'approchent assez pour que l'interaction forte prenne le relais.
+
+\begin{retenir}
+\begin{itemize}
+  \item La masse d'un noyau est inférieure à la somme des masses de ses nucléons : $E=mc^2$ donne l'énergie de liaison.
+  \item Fusion de noyaux légers et fission de noyaux lourds libèrent de l'énergie.
+  \item Le Soleil brille grâce à la fusion de l'hydrogène en hélium.
+\end{itemize}
+\end{retenir}
+
+\begin{savoir}
+La fusion produit peu de déchets à longue durée de vie, mais elle est très difficile à réaliser sur Terre de façon rentable. En décembre 2022, la National Ignition Facility (États-Unis) a obtenu pour la première fois plus d'énergie de fusion que l'énergie laser injectée dans la cible.
+\end{savoir}
+
+
+\bloc{Pour réviser : le vocabulaire}
+défaut de masse, énergie de liaison, fission, fusion, réaction en chaîne, mégaélectron-volt (MeV).
+
+\bloc{Exercices}
+\begin{enumerate}
+  \item Quelle énergie correspond à $1$ mg ($10^{-6}$ kg) de masse ?
+  \item Le Soleil perd environ $4\times10^{9}$ kg par seconde. Quelle puissance rayonne-t-il ?
+  \item Pourquoi la fusion libère-t-elle de l'énergie pour les noyaux légers, et la fission pour les noyaux lourds ?
+  \item Pourquoi faut-il une température très élevée pour obtenir la fusion ?
+\end{enumerate}
+
+\bloc{Vrai ou faux ?}
+\begin{itemize}[label={},leftmargin=0pt]
+  \vf{La masse d'un noyau est exactement la somme des masses de ses nucléons.}
+  \vf{Le fer 56 est parmi les noyaux les plus liés.}
+  \vf{Une centrale nucléaire actuelle utilise la fusion.}
+  \vf{Le Soleil produit son énergie par fusion.}
+\end{itemize}
+
+\bloc{Atelier Python}
+\begin{atelier}
+Lance le programme \texttt{python/ateliers/atelier\_09.py} :
+\lstinputlisting{python/ateliers/atelier_09.py}
+\textbf{À toi :} Remplace l'hélium par le carbone 12 (masse du noyau $11{,}996\,709$ u, $6$ protons, $6$ neutrons). L'énergie de liaison par nucléon est-elle plus grande ou plus petite ?
+\end{atelier}
+
+\prof{%
+Durée : 15 min défaut de masse/E=mc², 15 min courbe, 15 min fission, 15 min fusion. \par
+Insister que $E=mc^2$ ne dit pas « la masse se transforme en énergie pure » de façon magique : l'énergie de liaison fait varier la masse du système. \par
+Attention à rester factuel et mesuré concernant les applications militaires si Arthur pose la question.}
+\profreponses{$E=10^{-3}\times9\times10^{16}=9\times10^{13}$ J. Avec 10 W : $9\times10^{12}$ s $\approx 285\,000$ ans.}
+\profreponses{\textbf{Exercices.} 1) $9\times10^{10}$ J. 2) $4\times10^{9}\times9\times10^{16}=3{,}6\times10^{26}$ W. 3) On se rapproche du maximum de la courbe d'Aston (autour du fer). 4) Pour vaincre la répulsion électrique entre noyaux. \textbf{V/F :} F, V, F, V.\par Déroulé conseillé d'une séance d'une heure : cours ($\approx40$ min), exercices et vrai/faux ($\approx10$ min), atelier Python ($\approx10$ min).}

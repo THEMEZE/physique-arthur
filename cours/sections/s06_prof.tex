@@ -1,0 +1,150 @@
+\seance{9}{Deux fentes, des électrons et des amplitudes}{Qu’est-ce qui s’additionne vraiment : des probabilités ou des amplitudes ?}
+
+\begin{objectifs}
+\item décrire les expériences de diffraction et d’interférence d’électrons
+\item distinguer addition de probabilités et addition d’amplitudes
+\item expliquer pourquoi une information de chemin fait disparaître les franges
+\end{objectifs}
+
+\etape{La question}{question}
+
+Un électron est une particule : il a une masse, une charge. Si on l’envoie sur deux fentes \textbf{un par un}, il ne peut passer que par l’une ou par l’autre, non ? Alors \textbf{que prédit-on ?} Et que se passe-t-il si l’on installe un détecteur qui dit par quelle fente il est passé ?
+
+\etape{L’expérience}{experience}
+\textbf{De Davisson–Germer (1927) aux électrons un à un}\par
+
+\textbf{Davisson et Germer (1927)} observent la diffraction d’électrons par un cristal de nickel : des électrons se comportent comme des ondes de longueur $\lambda = h/p$. \textbf{Jönsson (1961)} réalise de vraies fentes pour des électrons. \textbf{Merli, Missiroli et Pozzi (1974)}, puis \textbf{Tonomura (1989)}, envoient les électrons assez faiblement pour qu’il n’y en ait qu’un seul dans l’appareil à la fois : chaque électron produit \textbf{un point}, et les franges apparaissent peu à peu. Des expériences ultérieures ont été faites avec des atomes, puis de grosses molécules.
+
+\etape{Ce que prédit la physique classique}{classique}
+
+Pour une particule classique, \textbf{chaque électron passe par une fente et une seule}. La probabilité d’arriver en $y$ est la somme de deux contributions :
+
+$$P(y) = P_1(y) + P_2(y),$$
+
+où $P_1$ est la distribution obtenue avec seule la fente 1 ouverte, $P_2$ avec seule la fente 2. Pas de franges : une \textbf{somme de deux bosses}.
+
+\etape{Ce qu’on observe}{observation}
+
+On observe des \textbf{franges}, et en particulier des points de l’écran où \textbf{il n’arrive presque aucun électron alors que chaque fente, seule, y en enverrait} : \textbf{ouvrir une deuxième fente fait diminuer} le nombre d’électrons en certains points. Si on place un détecteur qui détermine par quelle fente l’électron est passé, \textbf{les franges disparaissent} et l’on retrouve la somme de deux bosses.
+
+\etape{Pourquoi c’est un problème}{probleme}
+
+L’addition des probabilités $P_1 + P_2$ ne peut jamais donner \textbf{moins} que $P_1$ : ouvrir une fente supplémentaire ne devrait pas supprimer des arrivées. Il faut un nouveau cadre qui permette des \textbf{annulations}.
+
+\etape{La nouvelle idée}{idee}
+\textbf{Additionner des amplitudes}\par
+
+À chaque chemin possible, on associe une \textbf{amplitude} $\psi_j$, nombre complexe (on peut le voir comme une petite flèche qui a une longueur et un angle, la \textbf{phase}). Quand on \textbf{ne peut pas savoir} par quel chemin l’électron est passé, on \textbf{additionne les flèches} ; la \textbf{règle de Born} donne la probabilité comme le \textbf{carré de la longueur} de la flèche somme :
+
+$$P(y) = |\psi_1(y) + \psi_2(y)|^2.$$
+
+Quand les deux flèches sont opposées, elles s’annulent : \textbf{zéro} électron. Si le chemin est \textbf{connu} (un détecteur y a laissé une trace), les situations sont \textbf{distinguables} et ce sont les probabilités qui s’additionnent.
+
+\begin{maths}{3}{Terme d’interférence}
+$|\psi_1 + \psi_2|^2 = |\psi_1|^2 + |\psi_2|^2 + 2\,\mathrm{Re}(\psi_1^*\psi_2)$. Le dernier terme est l’\textbf{interférence} ; il s’annule quand le chemin est mesuré (états du détecteur orthogonaux).
+\end{maths}
+
+\begin{maths}{4}{Limite de Englert}
+Si $D$ désigne la \textbf{distinguabilité} du chemin ($D = 1$ chemin certain, $D = 0$ aucune information) et $V$ la \textbf{visibilité} des franges, alors $V^2 + D^2 \le 1$. C’est ce que l’application appelle « détecteur de chemin partiel ».
+\end{maths}
+
+\etape{Attention aux raccourcis}{attention}
+
+« L’électron passe par les deux fentes à la fois » est une façon de parler dangereuse. Ce que dit la théorie : si le chemin n’est pas déterminable, on ne peut pas dire que l’électron est passé par l’une plutôt que l’autre, et les \textbf{amplitudes} s’ajoutent. Il n’est pas coupé en deux : chaque détection est une particule entière, en un point.
+
+\begin{center}\input{tex/figures/double_fente}\end{center}
+
+\begin{center}\small\emph{billes : deux bandes ; ondes : franges d’interférences}\end{center}
+
+\etape{À toi de jouer}{app}
+
+\begin{labo}{Fentes de Young — électrons et détecteur de chemin}{apps/young.html\#s=electrons\_deux\_fentes\&theory=0}
+1) Envoie 5000 électrons : où sont les zones vides ? 2) Bouche une fente, puis rouvre-la : les zones vides se remplissent-elles ? 3) Règle le détecteur de chemin à 1 (parfait) : que deviennent les franges ? Compare avec la courbe pointillée (somme des probabilités). 4) Détecteur à 0,6 : visibilité ?
+
+\end{labo}
+
+\etape{Classique et quantique}{comparaison}
+
+\begin{center}\small\renewcommand{\arraystretch}{1.35}\begin{tabularx}{\textwidth}{XXX}\toprule
+\textbf{Cas} & \textbf{Règle} & \textbf{Résultat}\\\midrule
+Chemin connu & $P = P_1 + P_2$ & deux bosses, pas de franges\\
+Chemin non déterminable & $P = |\psi_1 + \psi_2|^2$ & franges\\
+Information partielle & visibilité $V$ avec $V^2 + D^2 \le 1$ & franges atténuées\\\bottomrule\end{tabularx}\end{center}
+
+\etape{Pour vérifier ta compréhension}{texte}
+
+\begin{qpdf}{1}{Découverte}{Prédiction}
+On ouvre la deuxième fente. En un point où la fente 1 envoyait beaucoup d’électrons, que peut-il arriver ?
+\begin{enumerate}[label=\Alph*.,nosep,leftmargin=*]
+\item Il en arrive toujours plus
+\item Il peut en arriver moins, voire aucun
+\item Le nombre ne change jamais
+\item Il en arrive exactement deux fois plus
+\end{enumerate}
+\end{qpdf}
+
+\corrige{Réponse B — Les amplitudes peuvent s’annuler : ouvrir une fente peut diminuer le nombre d’électrons en un point.}
+
+\begin{qpdf}{2}{Découverte}{QCM}
+Que se passe-t-il quand un détecteur détermine par quelle fente chaque électron passe ?
+\begin{enumerate}[label=\Alph*.,nosep,leftmargin=*]
+\item Les franges deviennent plus nettes
+\item Les franges disparaissent
+\item Les électrons ne sont plus détectés
+\item Rien ne change
+\end{enumerate}
+\end{qpdf}
+
+\corrige{Réponse B — L’information de chemin rend les deux possibilités distinguables : les probabilités s’additionnent.}
+
+\begin{qpdf}{3}{Compréhension}{QCM}
+Si $\psi_1 = 3$ et $\psi_2 = -3$ en un point (amplitudes réelles), quelle est la probabilité relative d’arrivée ?
+\begin{enumerate}[label=\Alph*.,nosep,leftmargin=*]
+\item 18
+\item 0
+\item 9
+\item 36
+\end{enumerate}
+\end{qpdf}
+
+\corrige{Réponse B — $|3 + (-3)|^2 = 0$ : interférence destructive.}
+
+\begin{qpdf}{4}{Compréhension}{Question piège}
+« L’électron se coupe en deux pour passer par les deux fentes. » Cette phrase est\ldots{}
+\begin{enumerate}[label=\Alph*.,nosep,leftmargin=*]
+\item Exacte : on détecte des demi-électrons
+\item Fausse : chaque détection est un électron entier, et les amplitudes décrivent des possibilités
+\item Exacte pour les photons seulement
+\item Sans rapport avec l’expérience
+\end{enumerate}
+\end{qpdf}
+
+\corrige{Réponse B — Un électron est toujours détecté entier ; l’addition d’amplitudes décrit des possibilités indiscernables, pas une division.}
+
+\begin{qpdf}{5}{Approfondissement}{Question ouverte}
+Pourquoi l’information de chemin, même non lue par un humain, détruit-elle les franges ?
+\vspace{2.2em}
+\end{qpdf}
+
+\corrige{Dès que l’état du détecteur dépend du chemin pris (deux états orthogonaux), les deux possibilités ne sont plus indiscernables en principe : on ne peut plus additionner les amplitudes et le terme d’interférence disparaît. Ce qui compte est l’existence d’une trace du chemin dans l’environnement, pas qu’un être humain la lise.}
+
+\etape{À faire à la maison}{texte}
+
+\textbf{Des flèches qui tournent}\par
+Dessine deux flèches de même longueur qui font un angle de $0°$, $90°$, $180°$ entre elles, additionne-les (bout à bout) et compare le carré de la longueur de la flèche somme.
+
+\begin{synthese}
+\item des électrons un à un donnent des franges ; chaque détection est un point
+\item sans information de chemin, on additionne des amplitudes (règle de Born)
+\item avec information de chemin, on additionne des probabilités
+\item $V^2 + D^2 \le 1$ : plus on sait par où, moins il y a de franges
+\end{synthese}
+
+\etape{Pour aller plus loin (facultatif)}{texte}
+\begin{itemize}
+\item \textbf{Physique quantique : l’expérience des doubles fentes de Feynman réalisée (article)} — Futura Sciences (article). \url{https://www.futura-sciences.com/sciences/actualites/physique-physique-quantique-experience-doubles-fentes-feynman-realisee-45208/}
+\end{itemize}
+
+\begin{notprof}
+Relier à la question d’Arthur « comment une particule interfère-t-elle avec elle-même ? » : ne pas répondre « elle passe des deux côtés » mais « on calcule des amplitudes pour les deux chemins, tant qu’ils ne sont pas distinguables ». Le détecteur de l’application est un modèle avec la limite de Englert ; ce n’est pas une simulation d’un détecteur précis.
+\end{notprof}

@@ -1,0 +1,145 @@
+id: s11
+numero: 11
+titre: La relativité restreinte
+question: Pourquoi la lumière va-t-elle à la même vitesse pour tout le monde — et que devient le temps ?
+duree: 60
+prerequis: vitesse, composition des vitesses
+apps: [relativite]
+videos: [scienceclic_ftl]
+atelier:
+  fichier: atelier_11
+  consigne: Dilatation du temps : combien d’années passent sur Terre pour 10 ans à bord à 0,9 c ? et à 0,999 c ?
+objectifs:
+  - raconter l’expérience de Michelson–Morley et ce que prédisait la physique de Galilée
+  - comprendre dilatation du temps, relativité de la simultanéité et contraction des longueurs
+  - lire un diagramme d’espace-temps simple
+etapes:
+  - type: question
+    texte: |
+      Tu cours à 10 km/h derrière un train qui roule à 100 km/h : le train s’éloigne de toi à 90 km/h. Et si le « train » est un **rayon de lumière** et toi un vaisseau à très grande vitesse ? **À quelle vitesse la lumière s’éloigne-t-elle de toi ?** Écris ta prédiction.
+  - type: experience
+    titre: Michelson et Morley, 1887
+    texte: |
+      On croyait la lumière portée par un milieu, l’« éther », dans lequel la Terre se déplace à environ 30 km/s. La lumière devait donc aller un peu plus vite dans un sens que dans l’autre. Michelson et Morley comparent, avec un interféromètre tournant, la lumière sur deux bras perpendiculaires : l’éther devait décaler les franges d’environ **0,4 frange** ; ils mesurent **moins de 0,01**.
+  - type: classique
+    texte: |
+      Avec la composition galiléenne des vitesses, la lumière devrait aller à $c \pm v$ selon qu’on la suit ou la précède ; l’espace et le temps sont les **mêmes pour tous**. L’éther devrait fournir un repère privilégié, détectable.
+  - type: observation
+    texte: |
+      **Aucun** effet de l’éther. La vitesse de la lumière dans le vide est **la même** dans tous les référentiels d’inertie, quelle que soit la vitesse de la source ou de l’observateur. Des mesures très précises (GPS, accélérateurs, horloges atomiques) ont confirmé tout ce qu’en déduit Einstein.
+  - type: probleme
+    texte: |
+      Si $c$ est la même pour tous, alors les durées et les longueurs mesurées par des observateurs en mouvement relatif **ne peuvent pas** être les mêmes. La simultanéité de deux événements éloignés doit dépendre de l’observateur. Il faut abandonner le temps absolu de Newton.
+  - type: idee
+    titre: Einstein, 1905
+    texte: |
+      Deux postulats : les lois de la physique sont les mêmes dans tous les référentiels d’inertie ; la vitesse de la lumière dans le vide est la même pour tous. On en déduit : **dilatation du temps** (une horloge en mouvement bat plus lentement), **contraction des longueurs** (dans la direction du mouvement), **relativité de la simultanéité**, et l’**invariant** $\Delta s^2 = c^2\Delta t^2 - \Delta x^2$.
+    math:
+      - niveau: 2
+        titre: Dilatation du temps
+        texte: |
+          $\Delta t = \gamma\,\Delta\tau$ avec $\gamma = \dfrac{1}{\sqrt{1 - v^2/c^2}}$. À $0{,}8c$ : $\gamma = 5/3$ ; à $0{,}99c$ : $\gamma \approx 7{,}1$. Longueur : $L = L_0/\gamma$.
+      - niveau: 3
+        titre: Transformation de Lorentz
+        texte: |
+          $x' = \gamma(x - vt)$, $\ t' = \gamma\left(t - \dfrac{vx}{c^2}\right)$. Deux événements simultanés dans $R$ ($\Delta t = 0$) séparés de $D$ ont $\Delta t' = -\gamma v D/c^2$ dans $R'$.
+      - niveau: 4
+        titre: Jumeaux
+        texte: |
+          Un jumeau fait l’aller-retour à $v$ vers une étoile à distance $D$ (dans le repère de la Terre). Temps terrestre $2D/v$ ; temps propre du voyageur $\dfrac{2D}{v\gamma}$. L’asymétrie vient de l’accélération du demi-tour : seul le voyageur change de référentiel.
+  - type: attention
+    texte: |
+      La relativité n’est pas « tout est relatif » : l’intervalle d’espace-temps et la vitesse de la lumière sont **absolus**. Le « paradoxe » des jumeaux n’en est pas un : le voyageur n’est pas dans un référentiel d’inertie pendant toute la durée du voyage. Et les effets relativistes ne sont pas des illusions : des muons cosmiques atteignent le sol parce que leur temps propre s’écoule moins vite vu de la Terre ; des horloges atomiques embarquées en avion (Hafele–Keating, 1971) et dans les satellites GPS confirment les prévisions.
+  - type: texte
+    figure:
+      tex: tex/figures/horloge_lumiere
+      png: dilatation_temps.png
+      legende: horloge à lumière vue par deux observateurs ; facteur de dilatation du temps
+  - type: app
+    app:
+      id: relativite
+      hash:
+      titre: Horloge à lumière, train d’Einstein, jumeaux
+      consigne: |
+        1) Dans l’horloge à lumière, monte $v/c$ à 0,99 : comparaison des tics. 2) Dans le train d’Einstein, vérifie que le milieu du train voit B avant A. 3) Pour les jumeaux, vérifie les durées pour $v = 0{,}8c$ et $D = 4$ années-lumière : 10 ans / 6 ans.
+  - type: comparaison
+    tableau:
+      entetes: [Notion, Galilée–Newton, Einstein]
+      lignes:
+        - [Vitesse de la lumière, "dépend du mouvement", "identique pour tous"]
+        - [Temps, "absolu", "dépend du référentiel"]
+        - [Simultanéité, "absolue", "relative"]
+        - [Validité de la mécanique classique, "toutes vitesses", "approximation pour $v \\ll c$"]
+qcm:
+  - niveau: decouverte
+    type: prediction
+    justification: true
+    enonce: Un vaisseau à 0,9 c émet un rayon laser vers l’avant. À quelle vitesse la lumière avance-t-elle pour le vaisseau ?
+    choix:
+      - '1,9 c'
+      - 'c'
+      - '0,1 c'
+      - '0,9 c'
+    bonne: 1
+    explications:
+      - 'La loi galiléenne ne s’applique pas à la lumière.'
+      - 'La vitesse de la lumière dans le vide est la même pour tous les observateurs d’inertie.'
+      - 'Ce serait le résultat d’une soustraction galiléenne.'
+      - 'Ce serait la vitesse du vaisseau.'
+  - niveau: decouverte
+    type: qcm
+    enonce: Une horloge en mouvement rapide, vue par un observateur au repos…
+    choix:
+      - 'avance'
+      - 'retarde'
+      - 'ne change pas'
+      - 'tourne à l’envers'
+    bonne: 1
+    explications:
+      - 'Elle bat plus lentement.'
+      - 'Le temps propre est plus court : $\Delta\tau = \Delta t/\gamma$.'
+      - 'Il y a une dilatation du temps réelle.'
+      - 'Non.'
+  - niveau: comprehension
+    type: qcm
+    enonce: Quel est le facteur $\gamma$ à $v = 0{,}6\,c$ ?
+    choix:
+      - '1,25'
+      - '1,67'
+      - '0,8'
+      - '2'
+    bonne: 0
+    explications:
+      - '$\gamma = 1/\sqrt{1 - 0{,}36} = 1/0{,}8 = 1{,}25$.'
+      - 'C’est $1/0{,}6$.'
+      - 'C’est $1/\gamma$.'
+      - 'Valeur sans rapport.'
+  - niveau: comprehension
+    type: piege
+    enonce: Deux éclairs simultanés pour un observateur au sol sont-ils simultanés pour tous ?
+    choix:
+      - 'Oui, la simultanéité est absolue'
+      - 'Non, la simultanéité dépend du référentiel'
+      - 'Oui, mais seulement s’ils sont loin l’un de l’autre'
+      - 'Cela dépend de leur couleur'
+    bonne: 1
+    explications:
+      - 'C’était l’hypothèse de Newton, contredite par l’expérience.'
+      - 'Pour deux événements séparés dans l’espace, $\Delta t^\prime = -\gamma vD/c^2$.'
+      - 'C’est justement quand ils sont séparés que le désaccord apparaît.'
+      - 'La couleur n’intervient pas.'
+  - niveau: approfondissement
+    type: ouverte
+    enonce: Pourquoi le voyage de la jumelle voyageuse n’est-il pas symétrique de celui de son frère ?
+    corrige: Le frère reste dans un référentiel d’inertie ; la voyageuse doit accélérer au demi-tour et change donc de référentiel d’inertie. Calculée par l’invariant, sa durée propre est plus courte (le chemin en ligne droite dans l’espace-temps est celui qui maximise le temps propre).
+maison:
+  - titre: Calculer le retard d’un muon
+    texte: |
+      Un muon vit $2{,}2\ \mu\text{s}$ au repos. À $0{,}994\,c$ ($\gamma \approx 9$), quelle distance parcourt-il avant de se désintégrer (vue de la Terre) ? Compare avec la distance sans relativité.
+synthese:
+  - la vitesse de la lumière est la même pour tous les observateurs d’inertie
+  - dilatation du temps, contraction des longueurs et simultanéité relative en découlent
+  - l’intervalle d’espace-temps est invariant
+  - la mécanique classique est l’approximation de $v \ll c$
+notes_enseignant: |
+  Michelson–Morley (1887) : attendu ≈ 0,4 frange, observé < 0,01. Distinguer relativité restreinte (référentiels d’inertie, séance 11) et générale (gravitation, séance 12). L’application utilise c = 1 ; les diagrammes de la section « train » placent les événements dans le repère du sol.

@@ -1,0 +1,143 @@
+id: s08
+numero: 8
+titre: La mesure quantique
+question: Qu’est-ce que mesurer, quand une mesure change l’état ?
+duree: 60
+prerequis: séance 7 (spin et Stern–Gerlach)
+apps: [stern_gerlach]
+videos: [spin_scienceclic]
+atelier:
+  fichier: atelier_05
+  consigne: Une mesure donne 0 ou 1 au hasard : la fréquence révèle la probabilité (10, 100, 1000, 100 000 mesures).
+objectifs:
+  - distinguer état et résultat de mesure
+  - prédire des probabilités après plusieurs mesures successives
+  - expliquer pourquoi deux grandeurs peuvent être incompatibles
+etapes:
+  - type: question
+    texte: |
+      On trie des atomes avec un premier analyseur selon $z$ en gardant ceux qui sont « haut ». On les fait passer dans un analyseur selon $x$, on garde ceux qui sont « haut selon $x$ », puis on les mesure de nouveau selon $z$. **Y a-t-il encore uniquement des « haut selon $z$ » ?** Note ta réponse.
+  - type: experience
+    titre: Mesures successives avec Stern–Gerlach
+    texte: |
+      On enchaîne trois analyseurs de Stern–Gerlach. On ne garde que le faisceau « haut » aux deux premiers étages. On compte ce qui sort du dernier étage.
+  - type: classique
+    texte: |
+      Dans l’image classique, **mesurer révèle une propriété qui existait déjà** (idéalement sans la perturber). Si un atome a $\mu_z > 0$, on l’a trié ; mesurer $\mu_x$ ensuite n’y change rien ; remesurer $\mu_z$ redonne forcément $\mu_z > 0$. Le troisième analyseur ne devrait trouver que des « haut ».
+  - type: observation
+    texte: |
+      Au dernier étage on trouve **autant de « haut » que de « bas »** (50 % chacun). La mesure selon $x$ a **détruit** l’information sur $z$ : l’état n’est plus « haut selon $z$ ». Si l’on enchaîne deux analyseurs selon le **même** axe, en revanche, le résultat se **répète** à coup sûr.
+  - type: probleme
+    texte: |
+      Si la valeur de $\mu_z$ existait avant et pendant la mesure selon $x$, elle ne devrait pas être effacée. Il faut accepter qu’**une mesure change l’état** et que certaines grandeurs ($S_z$ et $S_x$) sont **incompatibles** : on ne peut pas connaître les deux en même temps.
+  - type: idee
+    titre: Un état, des probabilités, une projection
+    texte: |
+      Avant la mesure, le système est dans un **état** (un vecteur). La mesure d’une grandeur donne un **résultat** parmi les **valeurs propres** de cette grandeur, avec une probabilité donnée par la règle de Born. Après la mesure, l’état est **projeté** sur l’état propre correspondant au résultat obtenu : c’est ce qui explique qu’une mesure répétée donne le même résultat.
+
+      Pour une rotation $\theta$ entre deux axes, la probabilité de rester dans le même état vaut $\cos^2(\theta/2)$.
+    math:
+      - niveau: 3
+        titre: Probabilité entre deux axes
+        texte: |
+          Si l’atome est « haut selon $\vec n_1$ » et que l’on mesure selon $\vec n_2$ (angle $\theta$ entre les deux axes), $P(\text{haut}) = \cos^2(\theta/2)$ et $P(\text{bas}) = \sin^2(\theta/2)$. Pour $\theta = 90^\circ$ : 1/2 ; pour $\theta = 0$ : 1.
+      - niveau: 4
+        titre: Commutation
+        texte: |
+          Les observables $S_z$ et $S_x$ ne **commutent pas** : $[\sigma_z, \sigma_x] = 2i\,\sigma_y \ne 0$. Deux observables qui ne commutent pas n’ont pas de base commune d’états propres : il n’existe pas d’état où les deux sont certains.
+  - type: attention
+    texte: |
+      « C’est l’observateur humain qui change le résultat » est une mauvaise lecture. L’interaction avec l’**appareil** et son environnement joue le rôle ; la conscience n’intervient pas. La question de ce qui se passe précisément lors de la mesure reste discutée (interprétations de Copenhague, d’Everett, de Bohm…) : les prédictions sont les mêmes, les récits diffèrent.
+  - type: animation
+    animation:
+      dossier: deux_niveaux
+      n: 30
+      fps: 8
+      legende: système à deux états : les probabilités oscillent avant la mesure
+  - type: app
+    app:
+      id: stern_gerlach
+      hash: s=zxz
+      titre: Trois analyseurs successifs
+      consigne: |
+        1) Lance le scénario « z → x → z » : quel pourcentage de « haut » au dernier étage ? Que prédit la courbe classique ? 2) Passe à « z → 45° → z » : calcule d’abord $\cos^2(\theta/2)$ puis compare. 3) Avec « z → z » : que se passe-t-il ?
+  - type: comparaison
+    tableau:
+      entetes: [Idée, Classique, Quantique]
+      lignes:
+        - [Mesure, "révèle une valeur préexistante", "projette l’état et donne un résultat parmi les valeurs propres"]
+        - [Mesures successives selon des axes différents, "informations qui s’accumulent", "les informations s’effacent"]
+        - [Répétition selon le même axe, "même résultat", "même résultat"]
+qcm:
+  - niveau: decouverte
+    type: prediction
+    justification: true
+    enonce: Après $z$ (haut), $x$ (haut), on remesure selon $z$. Quelle fraction d’atomes est « haut » ?
+    choix:
+      - '100 %'
+      - '50 %'
+      - '0 %'
+      - '25 %'
+    bonne: 1
+    explications:
+      - 'Ce serait vrai si la mesure selon $x$ ne perturbait pas $S_z$.'
+      - 'Après la projection selon $x$, l’état est équiprobable selon $z$.'
+      - 'Rien ne l’interdit mais rien ne l’impose.'
+      - 'Les deux résultats sont équiprobables.'
+  - niveau: decouverte
+    type: qcm
+    enonce: Deux mesures successives selon le même axe donnent…
+    choix:
+      - 'Des résultats aléatoires'
+      - 'Le même résultat'
+      - 'Des résultats opposés'
+      - 'Aucun résultat'
+    bonne: 1
+    explications:
+      - 'La première mesure projette l’état ; la seconde est donc certaine.'
+      - 'Exact : la mesure est répétable.'
+      - 'Le résultat est identique.'
+      - 'Un résultat est obtenu.'
+  - niveau: comprehension
+    type: qcm
+    enonce: Un spin « haut selon $z$ » est mesuré selon un axe à $60^\circ$. Quelle probabilité d’obtenir « haut » ?
+    choix:
+      - '$\cos^2 30^\circ = 3/4$'
+      - '$\cos^2 60^\circ = 1/4$'
+      - '1/2'
+      - '1'
+    bonne: 0
+    explications:
+      - '$\cos^2(\theta/2)$ avec $\theta = 60^\circ$ donne $\cos^2 30^\circ = 3/4$.'
+      - 'On a oublié la division par deux de l’angle.'
+      - 'C’est valable pour $90^\circ$ seulement.'
+      - 'C’est valable pour $0^\circ$.'
+  - niveau: comprehension
+    type: piege
+    enonce: « Le spin avait une valeur selon $z$, la mesure selon $x$ l’a seulement cachée. » Peut-on l’affirmer ?
+    choix:
+      - 'Oui, c’est démontré'
+      - 'Non : une telle valeur préexistante conduit à des contradictions avec l’expérience (inégalités de Bell, séance 9)'
+      - 'Oui pour les électrons seulement'
+      - 'Cela n’a pas de sens'
+    bonne: 1
+    explications:
+      - 'Rien ne le démontre.'
+      - 'Les corrélations observées entre particules intriquées interdisent des valeurs préexistantes locales.'
+      - 'Le raisonnement est le même pour toutes les particules.'
+      - 'Elle est au contraire très étudiée.'
+  - niveau: approfondissement
+    type: ouverte
+    enonce: Pourquoi deux observables qui ne commutent pas ne peuvent-elles pas être certaines simultanément ?
+    corrige: S’il existait un état où les deux sont certaines, ce serait un état propre commun ; or, pour des observables qui ne commutent pas, il n’existe pas de base commune d’états propres. Mesurer l’une projette l’état sur un état propre de l’une, qui est une superposition d’états propres de l’autre.
+maison:
+  - titre: Prédis avant de simuler
+    texte: |
+      Choisis trois angles entre deux analyseurs (par exemple 30°, 90°, 150°). Prédis la probabilité à l’aide de $\cos^2(\theta/2)$, puis vérifie avec l’application sur 2000 atomes.
+synthese:
+  - un état donne des probabilités ; une mesure donne un résultat et projette l’état
+  - une mesure répétée selon le même axe donne le même résultat
+  - deux axes différents : les informations s’effacent ; probabilité $\cos^2(\theta/2)$
+  - la valeur n’existait pas avant la mesure au sens classique (voir Bell)
+notes_enseignant: |
+  Point délicat : éviter « l’observateur » ; parler d’interaction avec un appareil. Le problème de la mesure reste ouvert dans ses interprétations ; l’honnêteté intellectuelle consiste à dire que les prédictions sont identiques. L’application simule exactement la règle de Born et la projection.

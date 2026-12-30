@@ -1,0 +1,149 @@
+id: s02
+numero: 2
+titre: Le corps noir et la catastrophe ultraviolette
+question: Pourquoi un objet chauffé change-t-il de couleur — et pourquoi la théorie classique prédit-elle une énergie infinie ?
+duree: 60
+prerequis: spectre électromagnétique, température
+apps: [corps_noir]
+objectifs:
+  - décrire le spectre d’un corps chauffé et la loi de déplacement de Wien
+  - expliquer la prédiction de Rayleigh–Jeans et pourquoi elle échoue à courte longueur d’onde
+  - comprendre l’hypothèse de Planck : l’énergie échangée est quantifiée
+etapes:
+  - type: question
+    texte: |
+      Un morceau de métal chauffé devient d’abord rouge sombre, puis orange, jaune, blanc. Tu peux même estimer la température d’un four ou d’une étoile à sa couleur. **Quelle loi relie la température à la lumière émise ?** Avant de continuer, esquisse la courbe « intensité en fonction de la longueur d’onde » que tu attends à 3000 K.
+  - type: experience
+    titre: Le « corps noir » (fin du XIXᵉ siècle)
+    texte: |
+      Un corps noir est un objet qui absorbe toute la lumière reçue. On le réalise en pratique par une **cavité** fermée percée d’un minuscule trou : tout rayon entré y est piégé. Chauffée à une température $T$ uniforme, la cavité émet par son trou un rayonnement qui ne dépend **que de $T$**, pas de la matière des parois.
+
+      À Berlin, Lummer, Pringsheim, Rubens et Kurlbaum mesurent ce spectre avec une précision croissante vers 1895–1900.
+  - type: classique
+    texte: |
+      Les lois classiques disponibles prédisent le contenu de la cavité en y comptant les ondes stationnaires possibles et en attribuant à chacune l’énergie moyenne $kT$ (**équipartition**). On trouve la loi de **Rayleigh–Jeans** :
+
+      $$B_\lambda(T) = \frac{2 c\, k_B T}{\lambda^4}.$$
+
+      Elle fonctionne très bien à grande longueur d’onde. Mais plus $\lambda$ diminue, plus elle croît, **sans limite**.
+    math:
+      - niveau: 3
+        titre: D’où vient le $1/\lambda^4$ ?
+        texte: |
+          Le nombre d’ondes stationnaires de fréquence comprise entre $\nu$ et $\nu + d\nu$ dans une cavité croît comme $\nu^2$ ; chaque mode porte en moyenne $k_B T$. La densité d’énergie vaut donc $u(\nu) = \dfrac{8\pi \nu^2}{c^3} k_B T$ : proportionnelle à $\nu^2$, donc **sans maximum**. Son intégrale sur toutes les fréquences diverge.
+  - type: observation
+    texte: |
+      L’expérience donne une **courbe en cloche** : le rayonnement augmente, passe par un maximum, puis **retombe** vers les courtes longueurs d’onde. Deux lois empiriques :
+
+      **Wien (déplacement)** : $\lambda_{\max} T = 2898\ \mu\text{m·K}$ — plus c’est chaud, plus le maximum est à courte longueur d’onde (le Soleil, à 5772 K, culmine vers 500 nm).
+
+      **Stefan–Boltzmann** : la puissance totale rayonnée par mètre carré est $\sigma T^4$.
+  - type: probleme
+    titre: La catastrophe ultraviolette
+    texte: |
+      Rayleigh–Jeans prédit une intensité qui **diverge à l’ultraviolet** : intégrée sur toutes les longueurs d’onde, l’énergie rayonnée serait **infinie**. Un four ou un corps humain rayonnerait de plus en plus en ultraviolet, en rayons X… Ce n’est évidemment pas ce qu’on mesure. Le terme « catastrophe ultraviolette » (Ehrenfest, 1911) désigne cet échec **de la théorie**, pas du monde.
+
+      Remarque : la physique classique reste exacte pour $\lambda \gg hc/k_BT$ ; c’est seulement dans l’ultraviolet qu’elle s’effondre.
+  - type: idee
+    texte: |
+      En décembre 1900, Max Planck trouve la formule qui colle aux mesures. Pour la justifier, il suppose que les oscillateurs des parois n’échangent de l’énergie avec le rayonnement que par **paquets** : une énergie $\varepsilon = h\nu$ pour une fréquence $\nu$. À haute fréquence, un seul paquet est déjà trop coûteux comparé à l’énergie thermique $k_B T$ : ces modes sont **très rarement excités**, et la divergence disparaît.
+
+      Planck lui-même considère d’abord cela comme un artifice de calcul ; c’est Einstein (1905, séance suivante) qui en tirera des conséquences physiques directes.
+    math:
+      - niveau: 3
+        titre: La loi de Planck
+        texte: |
+          $$B_\lambda(T) = \frac{2 h c^2}{\lambda^5}\,\frac{1}{e^{hc/(\lambda k_B T)} - 1}.$$
+          Pour $\lambda \gg hc/(k_BT)$, on développe l’exponentielle : $e^x - 1 \approx x$ et l’on retrouve Rayleigh–Jeans. Pour $\lambda \ll hc/(k_BT)$, l’exponentielle écrase tout : la courbe retombe. La constante $h = 6{,}626\times10^{-34}\ \text{J·s}$ est fixée par les mesures.
+      - niveau: 2
+        titre: Énergie d’un quantum
+        texte: |
+          Un « paquet » de lumière rouge ($\lambda = 700\ \text{nm}$) vaut $E = hc/\lambda \approx 1{,}8\ \text{eV}$ ; un paquet d’ultraviolet à 100 nm vaut $12{,}4\ \text{eV}$. À 3000 K, $k_B T \approx 0{,}26\ \text{eV}$ : l’ultraviolet est quasi inaccessible.
+  - type: app
+    app:
+      id: corps_noir
+      hash: T=3000
+      titre: Corps noir — Planck contre Rayleigh–Jeans
+      consigne: |
+        1) À 3000 K, la courbe classique (pointillés) et celle de Planck se ressemblent-elles aux grandes longueurs d’onde ? Aux petites ? 2) Monte la température : le maximum se déplace-t-il comme annoncé par Wien ? 3) Active l’échelle logarithmique : de combien de puissances de dix la prédiction classique dépasse-t-elle la mesure à 100 nm ? 4) Clique « Mesures simulées » : de quelle courbe les points sont-ils proches ?
+  - type: comparaison
+    tableau:
+      entetes: [Aspect, Physique classique, Observation / Planck]
+      lignes:
+        - [Grande longueur d’onde, "$2ck_BT/\\lambda^4$ ✓", "même résultat"]
+        - [Courte longueur d’onde, "intensité croissante, énergie totale infinie", "l’intensité retombe"]
+        - [Maximum, "n’existe pas", "$\\lambda_{\\max} = b/T$"]
+        - [Énergie totale, "infinie", "$\\sigma T^4$, finie"]
+qcm:
+  - niveau: decouverte
+    type: prediction
+    justification: true
+    enonce: Quand on chauffe un corps noir de 3000 K à 6000 K, que devient le maximum de sa courbe d’émission ?
+    choix:
+      - 'Il se déplace vers les grandes longueurs d’onde'
+      - 'Il se déplace vers les courtes longueurs d’onde'
+      - 'Il reste en place'
+      - 'Il disparaît'
+    bonne: 1
+    explications:
+      - 'C’est l’inverse ; un corps plus chaud paraît plus bleu.'
+      - 'La loi de Wien $\lambda_{\max} T = $ constante : si $T$ double, $\lambda_{\max}$ est divisée par deux.'
+      - 'Le maximum se déplace avec la température ; c’est ainsi qu’on mesure la température des étoiles.'
+      - 'La courbe a toujours un maximum.'
+  - niveau: decouverte
+    type: qcm
+    enonce: Que désigne la « catastrophe ultraviolette » ?
+    choix:
+      - 'Un orage solaire'
+      - 'Une prédiction classique d’énergie infinie aux courtes longueurs d’onde'
+      - 'Un défaut des détecteurs'
+      - 'La disparition de l’ultraviolet dans l’atmosphère'
+    bonne: 1
+    explications:
+      - 'Rien à voir avec la météo spatiale.'
+      - 'La loi de Rayleigh–Jeans diverge à courte longueur d’onde, ce que l’expérience ne montre pas.'
+      - 'Ce n’est pas un défaut de mesure mais une contradiction de la théorie.'
+      - 'Il s’agit d’un problème théorique, pas atmosphérique.'
+  - niveau: comprehension
+    type: qcm
+    enonce: Pourquoi l’hypothèse des quanta supprime-t-elle la divergence ?
+    choix:
+      - 'Parce que la lumière n’existe pas à haute fréquence'
+      - 'Parce que les modes de haute fréquence coûtent trop d’énergie pour être excités à une température donnée'
+      - 'Parce que $h$ vaut zéro'
+      - 'Parce que le corps noir devient transparent'
+    bonne: 1
+    explications:
+      - 'Elle existe, mais n’est que très rarement produite.'
+      - 'Quand $h\nu \gg k_BT$, un quantum est trop « cher » : ces modes sont à peine peuplés.'
+      - '$h$ est une constante non nulle ; l’effet disparaît seulement quand $h\to0$ (limite classique).'
+      - 'Le corps noir absorbe toujours.'
+  - niveau: comprehension
+    type: piege
+    enonce: La physique classique est-elle « fausse » ?
+    choix:
+      - 'Oui, elle est totalement fausse'
+      - 'Non : elle est excellente pour $\lambda \gg hc/k_BT$'
+      - 'Seulement pour les objets chauds'
+      - 'Elle ne prédit rien'
+    bonne: 1
+    explications:
+      - 'Rayleigh–Jeans décrit correctement les grandes longueurs d’onde.'
+      - 'Elle reste valable dans son domaine ; elle échoue lorsque les quanta d’énergie $h\nu$ deviennent comparables à $k_BT$.'
+      - 'La température n’est pas le critère ; c’est le rapport $h\nu/k_BT$.'
+      - 'Elle prédit au contraire quelque chose de précis, ce qui permet de la tester.'
+  - niveau: approfondissement
+    type: ouverte
+    enonce: À 5772 K, estime $\lambda_{\max}$ avec la loi de Wien. Dans quel domaine du spectre se trouve-t-elle, et pourquoi nos yeux sont-ils sensibles à cette gamme ?
+    corrige: $\lambda_{\max} = 2898/5772\ \mu\text{m} \approx 0{,}50\ \mu\text{m} = 500\ \text{nm}$, vert. Les yeux se sont adaptés à la lumière que le Soleil émet le plus. À noter que le maximum par unité de fréquence ne tombe pas exactement au même endroit que par unité de longueur d’onde.
+maison:
+  - titre: Observer des températures de couleur
+    texte: |
+      Compare la lumière d’une bougie, d’une ampoule à incandescence et d’une LED « blanc froid » avec un petit spectroscope (ou un CD). Classe-les par température de couleur et explique ce que tu vois.
+synthese:
+  - la loi de Rayleigh–Jeans réussit aux grandes longueurs d’onde mais diverge à l’ultraviolet
+  - l’expérience donne une courbe en cloche, de maximum $\lambda_{\max} = b/T$
+  - Planck suppose des échanges d’énergie par paquets $h\nu$
+  - la physique classique reste valable quand $h\nu \ll k_BT$
+notes_enseignant: |
+  Historiquement, Planck n’a pas formulé l’idée des « photons » ; il quantifie les échanges avec les parois. Ne pas attribuer à Planck la dualité. Le cas Rayleigh–Jeans : Jeans a corrigé un facteur 2 de Rayleigh en 1905. La « mesure » de l’application est une simulation (bruit de 4 %) pour entraîner la comparaison avec la loi.

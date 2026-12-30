@@ -1,0 +1,75 @@
+\seance{4}{L'atome quantique}{Comment les électrons vivent-ils dans l'atome ?}
+
+\bloc{1. Pourquoi l'atome ne s'effondre pas}
+Un électron (charge $-$) est attiré par le noyau (charge $+$). S'il tournait comme une planète, il perdrait de l'énergie et finirait par tomber dessus. Et pourtant les atomes sont stables ! La physique quantique résout l'énigme : l'électron n'est pas une petite bille sur une trajectoire.
+
+\bloc{2. Des niveaux d'énergie : un escalier, pas une rampe}
+Dans l'atome d'hydrogène, l'énergie de l'électron ne peut prendre que certaines valeurs :
+\[ E_n = -\frac{13{,}6\ \text{eV}}{n^2},\qquad n=1,2,3,\dots \]
+\begin{center}\input{tex/figures/niveaux_bohr}\end{center}
+Un électron ne peut se trouver que sur une « marche », jamais entre deux. Pour passer d'une marche à une autre, l'atome absorbe ou émet \textbf{un photon} dont l'énergie est exactement l'écart entre les marches.
+
+\begin{question}[À toi de jouer]
+De $n=3$ à $n=2$, l'énergie passe de $-1{,}51$ eV à $-3{,}40$ eV. Quelle est l'énergie du photon émis ? Quelle est sa longueur d'onde (avec $\lambda\approx1240/E$) ? De quelle couleur est-il ?
+\end{question}
+
+\bloc{3. Chaque atome a sa signature lumineuse}
+Quand on chauffe de l'hydrogène, il n'émet que quelques couleurs bien précises. On l'appelle le \emph{spectre de raies}. Si on le fait traverser par de la lumière blanche, les mêmes raies apparaissent en noir.
+\figpy{spectre_hydrogene}{0.92\textwidth}
+C'est grâce à ces « codes-barres » que les astronomes savent de quoi sont faites les étoiles, sans y aller !
+
+\bloc{4. Les orbitales : un nuage de probabilité}
+Au lieu d'une trajectoire, la physique quantique donne une \textbf{orbitale} : une carte qui indique où l'on a le plus de chances de trouver l'électron \emph{si on le mesure}. Plus c'est foncé, plus c'est probable.
+\figpy{orbitales}{\textwidth}
+Pour la 2p, on a simulé 2\,500 mesures de position. Chaque point est un résultat de mesure ; leur ensemble dessine l'orbitale.
+\animation{orbitale_2p}{21}{4}{0.62\textwidth}{last}
+
+\begin{attention}
+Un électron n'est pas « étalé » comme de la confiture. À chaque mesure, on le trouve en \emph{un} point. L'orbitale décrit la probabilité de le trouver ici ou là.
+\end{attention}
+
+\begin{retenir}
+\begin{itemize}
+  \item L'énergie des électrons dans l'atome est \textbf{quantifiée} : seulement certaines valeurs.
+  \item Un atome change de niveau en émettant ou absorbant un photon d'énergie exacte.
+  \item Un électron est décrit par une orbitale (probabilités), pas par une orbite.
+\end{itemize}
+\end{retenir}
+
+\begin{savoir}
+La forme des orbitales explique la chimie : pourquoi le carbone fait quatre liaisons, pourquoi l'eau est coudée, pourquoi les éléments du tableau périodique sont rangés comme ils le sont.
+\end{savoir}
+
+
+\bloc{Pour réviser : le vocabulaire}
+niveau d'énergie, quantifié, transition, raie spectrale, orbitale, état fondamental, état excité.
+
+\bloc{Exercices}
+\begin{enumerate}
+  \item Calcule l'énergie des niveaux $n=4$ et $n=5$ avec $E_n=-13{,}6/n^2$.
+  \item Quel est l'énergie, puis la longueur d'onde, du photon émis lors de la transition $4\to2$ ? Quelle est sa couleur ?
+  \item Un électron à $n=1$ reçoit un photon de $10{,}2$ eV. Que se passe-t-il ? Et avec un photon de $5$ eV ?
+  \item Comment les astronomes savent-ils qu'une étoile contient de l'hélium sans y aller ?
+\end{enumerate}
+
+\bloc{Vrai ou faux ?}
+\begin{itemize}[label={},leftmargin=0pt]
+  \vf{L'électron tourne sur une orbite précise autour du noyau.}
+  \vf{L'énergie d'un électron dans l'atome peut prendre n'importe quelle valeur.}
+  \vf{Chaque élément a son propre spectre de raies.}
+  \vf{Une orbitale indique où l'électron a le plus de chances d'être trouvé.}
+\end{itemize}
+
+\bloc{Atelier Python}
+\begin{atelier}
+Lance le programme \texttt{python/ateliers/atelier\_04.py} :
+\lstinputlisting{python/ateliers/atelier_04.py}
+\textbf{À toi :} Ajoute les transitions qui arrivent sur $n=1$ (série ultraviolette). Pourquoi ne les voit-on pas à l'œil nu ? Quelle valeur de $n$ donne la plus grande énergie ?
+\end{atelier}
+
+\prof{%
+Durée : 10 min énigme de la stabilité, 20 min niveaux/transitions, 10 min spectre, 15 min orbitales, 5 min bilan. \par
+Le modèle de Bohr donne les bons niveaux de l'hydrogène mais pas les orbitales : insister que c'est une étape historique, pas la théorie finale. \par
+Prolongement : relier à la couleur des feux d'artifice et des néons.}
+\profreponses{$E=-1{,}51-(-3{,}40)=1{,}89$ eV ; $\lambda\approx1240/1{,}89\approx656$ nm : rouge (raie $H_\alpha$).}
+\profreponses{\textbf{Exercices.} 1) $-0{,}85$ eV et $-0{,}54$ eV. 2) $-0{,}85+3{,}40=2{,}55$ eV ; $\lambda\approx486$ nm : bleu-vert (cyan). 3) $10{,}2$ eV $=E_2-E_1$ : l'électron monte à $n=2$ ; $5$ eV ne correspond à aucun écart : le photon n'est pas absorbé. 4) Grâce aux raies caractéristiques de l'hélium dans le spectre de l'étoile. \textbf{V/F :} F, F, V, V.\par Déroulé conseillé d'une séance d'une heure : cours ($\approx40$ min), exercices et vrai/faux ($\approx10$ min), atelier Python ($\approx10$ min).}

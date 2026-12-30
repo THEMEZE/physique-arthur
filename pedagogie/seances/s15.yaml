@@ -1,0 +1,153 @@
+id: s15
+numero: 15
+titre: La fusion nucléaire et le tokamak
+question: Pourquoi faut-il chauffer à 100 millions de degrés pour obtenir la fusion — et pourquoi n’est-ce pas encore une centrale ?
+duree: 60
+prerequis: séances 13 et 14 (radioactivité, fission), électricité et magnétisme élémentaires
+apps: [tokamak]
+videos: [jet_record]
+atelier:
+  fichier: atelier_12
+  consigne: L’année-lumière et quelques distances : calcule la distance de Proxima du Centaure en kilomètres.
+objectifs:
+  - expliquer la barrière coulombienne et le rôle de l’effet tunnel
+  - comprendre le confinement magnétique dans un tokamak (champs toroïdal et poloïdal)
+  - distinguer fusion obtenue, gain $Q$ et production nette d’énergie exploitable
+etapes:
+  - type: question
+    texte: |
+      Deux noyaux de deutérium et de tritium peuvent fusionner en libérant 17,6 MeV. Ils sont chargés tous deux positivement : ils se **repoussent**. **Quelle énergie faut-il pour les rapprocher ?** Et comment fabriquer un milieu à cette température sans qu’il fonde les parois ?
+  - type: experience
+    titre: Du Soleil aux tokamaks
+    texte: |
+      Les étoiles brillent par fusion ; en laboratoire, on étudie la réaction **deutérium + tritium** $\to$ hélium 4 (3,5 MeV) + neutron (14,1 MeV). Les premiers tokamaks (dispositif soviétique inventé dans les années 1950 par Tamm et Sakharov) obtiennent leurs résultats marquants à la fin des années 1960 (T-3). Aujourd’hui : **JET** (Royaume-Uni, a produit en 2023 un record de 69 MJ d’énergie de fusion sur ≈ 5 s), **ITER** (en construction à Cadarache), **NIF** (confinement inertiel par lasers, 2022 : premier gain supérieur à 1 pour la cible).
+  - type: classique
+    texte: |
+      Pour que deux noyaux fusionnent, il faut les amener à quelques femtomètres l’un de l’autre, où la force forte l’emporte sur la répulsion électrique. La hauteur de la **barrière coulombienne** pour D–T est de l’ordre de **400 keV**. Selon la physique classique, il faudrait donc des particules d’énergie $\approx 400$ keV, soit une température de **quatre milliards de degrés**, et au cœur du Soleil (≈ 15 millions de degrés, soit 1,3 keV), **aucune fusion**.
+  - type: observation
+    texte: |
+      Le Soleil brille. En laboratoire, la fusion D–T commence à des températures de l’ordre de **10 à 20 keV** (≈ 100 à 200 millions de degrés), bien **inférieures** à 400 keV.
+  - type: probleme
+    texte: |
+      L’énergie thermique moyenne à 10 keV est **40 fois plus faible** que la barrière. Même avec la queue haute énergie de la distribution des vitesses (Maxwell), la fusion classique serait négligeable. La réaction ne devrait pas se produire — et pourtant.
+  - type: idee
+    titre: Effet tunnel et agitation thermique
+    texte: |
+      L’**effet tunnel** (Gamow, 1928) permet à un noyau de traverser la barrière sans l’énergie nécessaire pour la franchir : la probabilité est faible, mais elle suffit si le plasma contient assez de noyaux assez chauds assez longtemps. La réactivité résulte d’un **compromis** entre la queue de la distribution de Maxwell et la probabilité tunnel (pic de Gamow).
+
+      **Confiner** un plasma à 150 millions de degrés : aucun matériau ne le supporte. On utilise des **champs magnétiques** : une particule chargée **spirale** autour d’une ligne de champ (rayon de Larmor, quelques millimètres) et ne s’en éloigne pas dans la direction perpendiculaire.
+    math:
+      - niveau: 3
+        titre: Rayon de Larmor
+        texte: |
+          $r_L = \dfrac{m v_\perp}{|q|B}$. Pour un deutéron de 10 keV dans 5,3 T : $r_L \approx 4\ \text{mm}$.
+      - niveau: 3
+        titre: Critère de Lawson
+        texte: |
+          Pour que le plasma D–T s’entretienne par ses propres particules $\alpha$, il faut (ignition) $n\,T\,\tau_E \gtrsim 3\times10^{21}\ \text{keV·s·m}^{-3}$ pour $T \approx 10$–$20$ keV, où $n$ est la densité, $T$ la température et $\tau_E$ le temps de confinement de l’énergie (ordre de grandeur).
+  - type: idee
+    titre: Pourquoi un tokamak (champs toroïdal et poloïdal)
+    texte: |
+      Un champ **toroïdal** seul (bobines autour du tore) est plus intense à l’intérieur qu’à l’extérieur : les ions et les électrons dérivent **verticalement** dans des sens opposés (dérives de gradient et de courbure), créant un champ électrique qui expulse le plasma. Dans un tokamak, un **courant** de plusieurs mégaampères circule dans le plasma lui-même et crée un champ **poloïdal** ; les lignes de champ résultantes s’**enroulent en hélice** sur des surfaces emboîtées, ce qui annule les dérives en moyenne : le plasma est confiné **sans toucher les parois**.
+    math:
+      - niveau: 4
+        titre: Facteur de sécurité
+        texte: |
+          $q(r) \approx \dfrac{r\,B_\varphi}{R\,B_\theta}$ mesure le nombre de tours toroïdaux par tour poloïdal d’une ligne de champ. Un tokamak stable exige $q > 1$ au bord (condition de Kruskal–Shafranov).
+  - type: attention
+    titre: Ne pas confondre
+    texte: |
+      **Température** du plasma (assez élevée pour fusionner), **confinement** (assez de $n\tau_E$), **puissance de fusion** (énergie produite par seconde) et **bilan énergétique global**. Le gain du plasma $Q = P_{\text{fusion}}/P_{\text{chauffage}}$ ne tient pas compte de l’électricité consommée par les installations. JET a produit 69 MJ mais avec $Q < 1$ (il a consommé davantage d’énergie de chauffage). **ITER** vise $Q \ge 10$ (≈ 500 MW de fusion pour 50 MW de chauffage injecté) sur des impulsions de plusieurs centaines de secondes, sans produire d’électricité ; son calendrier a été révisé à plusieurs reprises (à vérifier sur le site d’ITER). **NIF** (décembre 2022) a obtenu plus d’énergie de fusion que d’énergie laser reçue par la cible, mais bien moins que l’énergie électrique consommée pour alimenter les lasers.
+  - type: animation
+    animation:
+      dossier: fusion
+      n: 32
+      fps: 8
+      legende: fusion deutérium + tritium : hélium 4, neutron et énergie (17,6 MeV)
+  - type: app
+    app:
+      id: tokamak
+      hash:
+      titre: Confinement magnétique et critère de Lawson
+      consigne: |
+        1) Configuration « Tokamak » : combien de temps la particule reste-t-elle confinée ? 2) Passe à « Torus seul » : que se passe-t-il ? Pourquoi la particule sort-elle verticalement ? 3) « Sans champ » : temps avant de toucher la paroi ? 4) Dans le critère de Lawson, ajuste $n$ et $\tau_E$ pour atteindre le seuil à 10 keV.
+  - type: comparaison
+    tableau:
+      entetes: [Notion, Prédiction classique, Observation]
+      lignes:
+        - [Fusion à 10 keV, "négligeable (barrière ≈ 400 keV)", "se produit (effet tunnel)"]
+        - [Confinement, "aucun matériau ne tient", "champs magnétiques"]
+        - [Torus seul, "pas de dérive", "dérive verticale : pas de confinement"]
+qcm:
+  - niveau: decouverte
+    type: prediction
+    justification: true
+    enonce: Sans effet tunnel, le Soleil (≈ 1,3 keV au cœur) pourrait-il fusionner de l’hydrogène en quantité suffisante ?
+    choix:
+      - 'Oui, sans difficulté'
+      - 'Non, la fusion serait quasi impossible'
+      - 'Oui, mais seulement en surface'
+      - 'Cela dépend de la masse'
+    bonne: 1
+    explications:
+      - 'La barrière est bien plus haute que l’énergie thermique.'
+      - 'C’est l’effet tunnel, combiné à l’agitation thermique, qui permet la fusion.'
+      - 'La surface est plus froide.'
+      - 'La masse intervient via la température du cœur, mais la barrière subsiste.'
+  - niveau: decouverte
+    type: qcm
+    enonce: Pourquoi le plasma d’un tokamak ne fond-il pas la paroi ?
+    choix:
+      - 'Il est trop dilué et il est maintenu par des champs magnétiques'
+      - 'Il est froid'
+      - 'Il est entouré d’eau liquide'
+      - 'Il est refroidi par le tritium'
+    bonne: 0
+    explications:
+      - 'Densité très faible (un million de fois inférieure à l’air) et confinement magnétique : peu de contact avec les parois.'
+      - 'Il atteint plus de 100 millions de degrés.'
+      - 'L’eau n’intervient que dans les circuits de refroidissement.'
+      - 'Le tritium est un combustible.'
+  - niveau: comprehension
+    type: qcm
+    enonce: Quelle différence entre « il y a fusion » et « il y a production nette d’énergie » ?
+    choix:
+      - 'Aucune'
+      - 'La première peut avoir lieu avec un bilan énergétique global négatif'
+      - 'La seconde n’exige rien'
+      - 'La première est impossible'
+    bonne: 1
+    explications:
+      - 'Il y a une grande différence.'
+      - 'JET a produit 69 MJ de fusion pour davantage d’énergie de chauffage injectée.'
+      - 'Elle exige de dépasser tous les coûts énergétiques.'
+      - 'Elle a été réalisée.'
+  - niveau: comprehension
+    type: piege
+    enonce: « Le champ toroïdal seul suffit à confiner le plasma. » ?
+    choix:
+      - 'Oui'
+      - 'Non : les dérives verticales (gradient et courbure) expulsent le plasma'
+      - 'Oui avec de très forts champs'
+      - 'Oui pour les électrons seulement'
+    bonne: 1
+    explications:
+      - 'Un champ toroïdal seul laisse dériver les charges de signes opposés dans des sens opposés.'
+      - 'Un courant plasma ajoute un champ poloïdal et enroule les lignes de champ.'
+      - 'Le champ n’annule pas la dérive.'
+      - 'Les ions et les électrons dérivent tous.'
+  - niveau: approfondissement
+    type: ouverte
+    enonce: Pourquoi dit-on que le critère de Lawson fait intervenir un produit de trois quantités ?
+    corrige: La puissance de fusion croît avec $n^2\langle\sigma v\rangle(T)$, les pertes avec $n\,T/\tau_E$ ; l’équilibre fait intervenir $n\,\tau_E$ à une température donnée. Dans la zone 10–20 keV, $\langle\sigma v\rangle \propto T^2$, ce qui conduit à un seuil approximativement constant pour le triple produit $nT\tau_E$.
+maison:
+  - titre: Température en degrés
+    texte: |
+      Convertis 10 keV en kelvins avec $E = k_B T$ ($1\ \text{keV} \approx 11{,}6$ millions de K). Compare avec la température du cœur du Soleil, de la surface du Soleil et d’un four à pizza.
+synthese:
+  - barrière coulombienne ≈ 400 keV pour D–T ; la fusion à 10–20 keV est permise par l’effet tunnel
+  - un plasma est confiné par des champs magnétiques toroïdal et poloïdal (tokamak)
+  - critère de Lawson : $nT\tau_E \gtrsim 3\times10^{21}$ keV·s·m⁻³
+  - fusion produite, gain $Q$ et production nette d’énergie sont trois choses différentes
+notes_enseignant: |
+  Vérifier avant usage les données d’actualité : calendrier ITER (révisé), records JET (59 MJ en 2021, 69 MJ en 2023), NIF (déc. 2022). L’application suit une particule chargée dans des champs imposés (intégrateur de Boris) : ce n’est pas un code de plasma (MHD). Les valeurs ITER ($R_0 = 6{,}2$ m, $B_0 = 5{,}3$ T, $I_p = 15$ MA) sont les valeurs de conception.

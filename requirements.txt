@@ -1,0 +1,14 @@
+# Génération et compilation PDF
+latexmk
+Pillow
+
+# Graphiques et visualisations
+matplotlib
+numpy
+
+# Génération de documents
+jinja2
+pyyaml
+
+# Utilitaires
+tqdm

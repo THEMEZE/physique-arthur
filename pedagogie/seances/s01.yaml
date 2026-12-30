@@ -1,0 +1,161 @@
+id: s01
+numero: 1
+titre: La lumière, onde ou particule ?
+question: Comment un faisceau de lumière peut-il faire des franges… et pourtant arriver par grains ?
+duree: 60
+prerequis: longueur d’onde et interférences (déjà vues)
+apps: [young]
+videos: [cea_masterclass]
+atelier:
+  fichier: atelier_03
+  consigne: Des électrons un par un : modifie le nombre d’électrons et la largeur des fentes, et observe l’apparition des franges.
+objectifs:
+  - décrire ce que prédisent une onde classique et un jet de billes derrière deux fentes
+  - expliquer pourquoi des photons détectés un à un posent un problème à la physique classique
+  - lire une figure d’interférence avec $\lambda$, $d$ et $L$
+etapes:
+  - type: question
+    texte: |
+      Tu sais que la lumière est une onde. Mais une onde est *étalée* : son énergie arrive de façon continue, comme la houle sur une plage. Alors voici l’enquête de cette séance :
+
+      **Que se passe-t-il si l’on envoie la lumière si faiblement que les photons arrivent un par un ?** Avant de lire la suite, écris ta prédiction sur une feuille.
+  - type: experience
+    titre: Young, vers 1801 — la lumière traverse deux fentes
+    texte: |
+      Thomas Young fait passer la lumière du Soleil par deux fentes très fines et très proches, puis observe un écran derrière elles. Il ne voit pas deux traits lumineux mais **une alternance de franges claires et sombres**.
+
+      Le dispositif est simple, mais il faut le préparer avec soin : une seule source (pour que les deux ondes gardent une phase cohérente), des fentes plus étroites que le millimètre, un écran éloigné d’un mètre ou plus.
+  - type: classique
+    texte: |
+      Deux hypothèses classiques s’affrontent.
+
+      **Des corpuscules (billes de lumière, Newton).** Chaque grain passe par une fente ou par l’autre et va tout droit : on attend **deux bandes** derrière les fentes. Les nombres de grains de chaque fente **s’additionnent**.
+
+      **Une onde (Huygens, Fresnel).** Chaque fente devient une source d’ondes. Là où les crêtes arrivent ensemble, l’intensité est forte ; là où une crête rencontre un creux, elle s’annule. On attend des **franges**, séparées par $\Delta y = \lambda L / d$.
+    math:
+      - niveau: 2
+        titre: Interfrange
+        texte: |
+          Pour deux fentes séparées de $d$, un écran à la distance $L$ et une lumière de longueur d’onde $\lambda$ (avec $\lambda \ll d \ll L$), la distance entre deux franges brillantes est $\Delta y = \dfrac{\lambda L}{d}$. Avec $\lambda = 550\ \text{nm}$, $L = 1\ \text{m}$, $d = 0{,}1\ \text{mm}$ : $\Delta y \approx 5{,}5\ \text{mm}$.
+  - type: observation
+    texte: |
+      Young observe des franges : **la lumière est une onde**. Maxwell (1865) puis Hertz (1887) confirment : c’est une onde électromagnétique. La physique classique a gagné… jusqu’à ce qu’on s’intéresse au *détail* de l’arrivée de la lumière.
+
+      Avec des détecteurs modernes capables de compter les **photons un par un**, on envoie la lumière si faiblement qu’il n’y a presque jamais deux photons dans l’appareil en même temps. Chaque photon déclenche **un seul point** sur le détecteur, jamais une tache étalée. Mais au bout d’un grand nombre de photons, les points dessinent **les mêmes franges**.
+  - type: probleme
+    texte: |
+      Pour une onde classique, deux effets sont attendus et ne sont **pas** observés :
+
+      Une onde étalée devrait donner à un détecteur très sensible une petite quantité d’énergie, partout, de façon continue. On observe au contraire des **impacts ponctuels**, chacun avec l’énergie complète $hf$.
+
+      Et si chaque grain passait par une seule fente, on retrouverait deux bandes. Or les franges apparaissent **même quand les photons arrivent séparément**, donc sans pouvoir s’être gênés entre eux.
+  - type: idee
+    texte: |
+      Il faut accepter que la lumière soit un objet **quantique** : ni une onde classique, ni un jet de billes classiques. La théorie donne, pour chaque point de l’écran, une **probabilité** de détecter un photon. Ces probabilités forment la figure d’interférence ; chaque détection, elle, est un événement unique, imprévisible individuellement.
+    math:
+      - niveau: 3
+        titre: Amplitudes et probabilité
+        texte: |
+          On associe à chaque trajet possible une **amplitude** $\psi_1(y)$, $\psi_2(y)$ (un nombre complexe). Elles s’additionnent, et c’est le **carré du module** qui donne la probabilité : $P(y) \propto |\psi_1 + \psi_2|^2 = |\psi_1|^2 + |\psi_2|^2 + 2\,\mathrm{Re}(\psi_1^*\psi_2)$. Le dernier terme, l’**interférence**, n’existerait pas si l’on additionnait des probabilités.
+  - type: attention
+    texte: |
+      « La lumière est tantôt onde, tantôt particule » est une façon commode mais trompeuse de parler. Ce qu’on observe : un comportement ondulatoire (franges, distribution de probabilité) et un comportement corpusculaire (détections localisées). Aucune image classique unique ne rend compte des deux ; la théorie quantique des champs les décrit ensemble.
+  - type: animation
+    animation:
+      dossier: double_fente
+      n: 20
+      fps: 3
+      legende: électrons ou photons envoyés un par un : les impacts s’accumulent et dessinent les franges
+  - type: animation
+    animation:
+      dossier: interferences
+      n: 24
+      fps: 12
+      legende: deux sources d’ondes : zones de renforcement et d’annulation
+  - type: app
+    app:
+      id: young
+      hash: s=photons_deux_fentes&theory=0
+      titre: Fentes de Young — photons un par un
+      consigne: |
+        D’abord **prédis** : cache les courbes théoriques, appuie sur « +1 » dix fois, puis lance l’envoi. À quel moment devines-tu les franges ? Ensuite **bouche la fente 2** : que devient la figure ? Enfin change $\lambda$ et $d$ : comment bouge l’interfrange ?
+  - type: comparaison
+    tableau:
+      entetes: [Situation, Physique classique, Observation]
+      lignes:
+        - [Lumière ordinaire à deux fentes, "Onde : franges", "Franges ✓"]
+        - [Un photon à la fois, "Onde : tache faible et étalée / billes : deux bandes", "Points isolés qui forment des franges"]
+        - [Une seule fente ouverte, "Une bande large", "Une bande large (diffraction) ✓"]
+qcm:
+  - niveau: decouverte
+    type: prediction
+    justification: true
+    enonce: On envoie des photons un par un à travers deux fentes ouvertes. Après un très grand nombre de photons, que voit-on sur l’écran ?
+    choix:
+      - 'Deux bandes brillantes en face des fentes'
+      - 'Des franges d’interférence'
+      - 'Une tache unique au centre'
+      - 'Un écran uniformément éclairé'
+    bonne: 1
+    explications:
+      - 'Ce serait vrai pour des billes passant par une fente ou l’autre. Mais les photons séparés forment des franges.'
+      - 'Chaque photon donne un point, mais les positions suivent la loi de probabilité d’interférence ; la figure se dessine peu à peu.'
+      - 'Une tache centrale unique correspondrait à une diffraction par une fente unique, pas à deux fentes ouvertes.'
+      - 'Un éclairement uniforme n’est jamais observé ; les photons arrivent plus souvent là où la probabilité est grande.'
+  - niveau: decouverte
+    type: qcm
+    enonce: Que montre l’impact d’un photon unique sur le détecteur ?
+    choix:
+      - 'Une tache étalée comme une onde'
+      - 'Un point précis'
+      - 'Des franges à lui tout seul'
+      - 'Rien du tout'
+    bonne: 1
+    explications:
+      - 'Une onde classique donnerait une réponse étalée ; ici chaque détection est ponctuelle.'
+      - 'Chaque photon est détecté en un seul point, avec toute son énergie $hf$.'
+      - 'Les franges n’apparaissent que statistiquement, après beaucoup de photons.'
+      - 'Le photon est bien détecté ; c’est ce qui permet de construire la figure.'
+  - niveau: comprehension
+    type: qcm
+    enonce: Si l’on double la distance $d$ entre les fentes, l’interfrange $\lambda L/d$ …
+    choix:
+      - 'double'
+      - 'est divisé par deux'
+      - 'ne change pas'
+      - 'devient nul'
+    bonne: 1
+    explications:
+      - 'L’interfrange est inversement proportionnel à $d$, il ne double pas.'
+      - '$\Delta y = \lambda L/d$ est divisé par deux quand $d$ double. Les franges se resserrent.'
+      - 'Il change bien ; $d$ intervient directement dans la formule.'
+      - 'Il ne s’annule pas ; il devient seulement plus petit.'
+  - niveau: comprehension
+    type: piege
+    enonce: « Puisque les photons arrivent un par un, ils ne peuvent pas interférer entre eux. » Que penser de cette phrase ?
+    choix:
+      - 'Elle est exacte et prouve que les franges n’existent pas'
+      - 'Elle est exacte mais les franges existent quand même car chaque photon interfère avec lui-même au sens des amplitudes'
+      - 'Elle est fausse car les photons se heurtent dans l’appareil'
+      - 'Elle est fausse car il y a toujours deux photons à la fois'
+    bonne: 1
+    explications:
+      - 'Les franges sont bien observées, même à très faible intensité.'
+      - 'Il n’y a pas d’interaction entre photons séparés ; ce sont les **amplitudes** associées aux deux trajets possibles d’un même photon qui s’ajoutent.'
+      - 'Les photons n’interagissent pratiquement pas entre eux ; ce n’est pas une collision.'
+      - 'Les dispositifs sont réglés pour qu’il n’y ait, en pratique, jamais deux photons en même temps.'
+  - niveau: approfondissement
+    type: ouverte
+    enonce: Explique avec tes mots pourquoi l’addition de **probabilités** donne deux bandes, alors que l’addition d’**amplitudes** donne des franges.
+    corrige: Additionner les probabilités revient à dire que chaque particule passe par une fente et que les contributions s’ajoutent sans se mélanger. Additionner les amplitudes, nombres complexes qui ont une phase, permet des annulations (phases opposées) et des renforcements (phases égales) ; la probabilité est ensuite le carré du module de la somme.
+maison:
+  - titre: La diffraction avec un cheveu
+    texte: |
+      Avec un pointeur laser (jamais dans les yeux) et un cheveu tendu devant le faisceau, observe le motif sur un mur à plusieurs mètres. Mesure l’écart entre deux taches et utilise $\lambda$ (indiquée sur le laser) pour estimer l’épaisseur du cheveu.
+synthese:
+  - la lumière donne des franges : un comportement ondulatoire
+  - chaque photon est pourtant détecté en un seul point
+  - les franges se construisent statistiquement ; la théorie prédit des probabilités
+  - on additionne des amplitudes, pas des probabilités
+notes_enseignant: |
+  Arthur connaît déjà l’expérience ; l’intérêt est de lui faire **formuler une prédiction** puis la confronter. Insister sur la distinction « observation expérimentale » (franges, impacts ponctuels) et « interprétation » (amplitudes). Éviter « le photon passe par les deux fentes » ; dire « on ne peut pas attribuer un trajet à un photon qui contribue aux franges ».

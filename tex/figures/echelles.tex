@@ -1,0 +1,13 @@
+% Règle des puissances de dix : du mètre au femtomètre
+\begin{tikzpicture}[x=1.45cm,y=1cm]
+  \draw[-{Stealth},thick] (-0.3,0)--(11,0);
+  \foreach \i/\p in {0/0,1/-1,2/-2,3/-3,4/-4,5/-5,6/-6,7/-7,8/-8,9/-9,10/-10} {
+    \draw (\i,0.08)--(\i,-0.08);}
+  \foreach \i/\t in {0/{$10^{0}$ m},2/{$10^{-2}$},4/{$10^{-4}$},6/{$10^{-6}$},8/{$10^{-8}$},10/{$10^{-10}$ m}}
+    \node[below=3pt,font=\scriptsize] at (\i,0) {\t};
+  \node[above,etiquette,bleu] at (0,0.1) {humain\\ $\approx 1{,}7$ m};
+  \node[above,etiquette,bleu] at (3.2,0.1) {fourmi\\ $\approx 3$ mm};
+  \node[above,etiquette,bleu] at (5.2,0.1) {globule\\ rouge\\ $\approx 7\,\mu$m};
+  \node[above,etiquette,bleu] at (7.5,0.1) {virus\\ $\approx 100$ nm};
+  \node[above,etiquette,orange] at (10,0.1) {\textbf{atome}\\ $\approx 10^{-10}$ m};
+\end{tikzpicture}

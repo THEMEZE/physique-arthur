@@ -1,0 +1,38 @@
+# Programme du parcours : l'ordre des séances et des parties se règle ICI (les numéros affichés suivent cet ordre).
+# Pour ajouter une séance : créer pedagogie/seances/sNN.yaml puis l'ajouter à la liste de sa partie.
+titre: Voyage au cœur de la physique moderne
+sous_titre: Une enquête scientifique, expérience après expérience
+dedicace: Pour Arthur
+parties:
+  - {id: p1, numero: I, titre: Pourquoi la physique classique ne suffit plus, resume: "Les expériences qui ont fait craquer les certitudes du XIXᵉ siècle.", seances: [s01, s02, s03, s16, s04, s17, s05]}
+  - {id: p2, numero: II, titre: Construire la mécanique quantique, resume: "Ondes de matière, amplitudes, tunnel, spin, mesure, intrication, téléportation.", seances: [s18, s06, s19, s07, s08, s21, s09, s22, s10]}
+  - {id: p3, numero: III, titre: "Relativité, gravitation et trous noirs", resume: "Espace, temps, géodésiques, horizons, rotation de Kerr.", seances: [s11, s12, s23, s24]}
+  - {id: p4, numero: IV, titre: Électromagnétisme et entropie, resume: "La genèse des équations de Maxwell ; compter les états pour comprendre le temps.", seances: [s25, s26]}
+  - {id: p5, numero: V, titre: Noyaux et énergie, resume: "Radioactivité, fission, fusion et tokamak.", seances: [s13, s14, s15]}
+  - {id: p6, numero: VI, titre: "Particules, interactions et masse", resume: "Forces fondamentales, diagrammes de Feynman, origine de la masse.", seances: [s27, s28]}
+  - {id: p7, numero: VII, titre: "Quand la théorie prédit : symétries et au-delà", resume: "Dirac et l’antimatière, symétries et particules prédites, Poincaré et le spin, gravité quantique.", seances: [s29, s30, s31, s32]}
+laboratoire:
+  - {id: young, titre: Fentes de Young, resume: "Photons ou électrons un par un, détecteur de chemin.", seances: [s01, s06]}
+  - {id: corps_noir, titre: Corps noir, resume: "Planck contre Rayleigh–Jeans.", seances: [s02]}
+  - {id: photoelectrique, titre: Effet photoélectrique, resume: "Fréquence, intensité, seuil.", seances: [s03]}
+  - {id: compton, titre: Effet Compton, resume: "Choc photon–électron, Δλ.", seances: [s16]}
+  - {id: schrodinger, titre: Énergies discrètes et tunnel, resume: "Corde, méthode du tir, paquet d’onde.", seances: [s04, s19]}
+  - {id: hydrogene, titre: Atome d’hydrogène, resume: "Niveaux, ondes stationnaires, orbitales 3D.", seances: [s04, s05]}
+  - {id: franck_hertz, titre: Franck–Hertz, resume: "Des paquets d’énergie de 4,9 eV.", seances: [s17]}
+  - {id: davisson, titre: Davisson–Germer, resume: "Diffraction d’électrons par un cristal.", seances: [s18]}
+  - {id: stern_gerlach, titre: Stern–Gerlach, resume: "Spin, atome neutre dévié, mesures successives.", seances: [s07, s08]}
+  - {id: mermin, titre: Appareil de Mermin, resume: "Instructions cachées contre intrication.", seances: [s09]}
+  - {id: bell, titre: Bell et CHSH, resume: "Corrélations, S, absence de signalisation.", seances: [s22]}
+  - {id: teleportation, titre: Téléportation, resume: "Protocole pas à pas, 3 qubits.", seances: [s10]}
+  - {id: relativite, titre: Relativité restreinte, resume: "Horloge à lumière, train, jumeaux.", seances: [s11]}
+  - {id: gr, titre: Relativité générale, resume: "Ascenseur, billes liées, marée, géodésiques, Mercure.", seances: [s12]}
+  - {id: trous_noirs, titre: Trous noirs, resume: "Kruskal, Penrose, Kerr, région de Carter.", seances: [s23, s24]}
+  - {id: maxwell, titre: Équations de Maxwell, resume: "Faraday, condensateur, onde électromagnétique.", seances: [s25]}
+  - {id: entropie, titre: Entropie, resume: "Détente d’un gaz, solides en contact, trou noir.", seances: [s26]}
+  - {id: feynman, titre: Particules et Feynman, resume: "Carte d’identité, diagrammes, conservation, masse.", seances: [s21, s27, s28, s31]}
+  - {id: dirac, titre: Dirac et l’antimatière, resume: "Vitesse c dans l’espace-temps, branches d’énergie ±, paires.", seances: [s29]}
+  - {id: symetries, titre: Symétries et prédictions, resume: "Noether, décuplet et Ω⁻, chronologie, modèle standard.", seances: [s30, s31]}
+  - {id: unification, titre: Au-delà du modèle standard, resume: "Couplages avec ou sans supersymétrie, échelle de Planck.", seances: [s32]}
+  - {id: radioactivite, titre: Radioactivité, resume: "Hasard individuel, loi collective.", seances: [s13]}
+  - {id: fission, titre: Réaction en chaîne, resume: "Criticité et barres de contrôle.", seances: [s14]}
+  - {id: tokamak, titre: Tokamak, resume: "Confinement magnétique, critère de Lawson.", seances: [s15]}

@@ -1,0 +1,134 @@
+\seance{15}{L’intrication II — CHSH, expériences et pas de signal}{Comment teste-t-on réellement les inégalités de Bell — et pourquoi cela ne permet-il pas de communiquer plus vite que la lumière ?}
+
+\begin{objectifs}
+\item lire la combinaison CHSH $S$ et la comparer aux bornes 2 et $2\sqrt2$
+\item décrire les expériences d’Aspect (1982) et les tests « sans échappatoire » (2015)
+\item comprendre le théorème de non-communication et les interprétations possibles
+\end{objectifs}
+
+\etape{La question}{question}
+
+L’appareil de Mermin utilisait trois réglages et des couleurs. Dans une vraie expérience, on mesure des \textbf{polarisations de photons} (ou des spins) avec des analyseurs réglés sur des angles. \textbf{Quelle quantité calcule-t-on pour tester les instructions cachées ?} Et \textbf{peut-on envoyer un message grâce aux corrélations ?} Réfléchis aux deux avant de lire.
+
+\etape{L’expérience}{experience}
+\textbf{Clauser (1972), Aspect (1982), puis 2015}\par
+
+\textbf{Clauser et Freedman (1972)} réalisent le premier test de la version CHSH (Clauser–Horne–Shimony–Holt, 1969) avec des photons émis en cascade par du calcium. \textbf{Alain Aspect (Orsay, 1981–1982)} améliore l’expérience : les polariseurs sont changés \textbf{pendant le vol} des photons, pour qu’aucun signal à la vitesse de la lumière ne puisse relier les choix de réglage. En \textbf{2015}, des expériences « \textbf{sans échappatoire} » (Delft, NIST, Vienne) ferment simultanément les principales failles. \textbf{Prix Nobel de physique 2022} : Aspect, Clauser et Zeilinger.
+
+\etape{Ce que prédit la physique classique}{classique}
+
+Si les résultats d’Alice et Bob sont déterminés par une instruction cachée $\lambda$ commune (\textbf{réalisme local}), pour quatre réglages $a, a'$ (Alice) et $b, b'$ (Bob), les résultats $A, A', B, B' \in \{\pm1\}$ vérifient $AB - AB' + A'B + A'B' = A(B - B') + A'(B + B') = \pm 2$ ; en moyennant :
+
+$$S = E(a,b) - E(a,b') + E(a',b) + E(a',b') \quad\text{avec}\quad |S| \le 2.$$
+
+\etape{Ce qu’on observe}{observation}
+
+Les mesures donnent $|S|$ jusqu’à \textbf{2,8} (la prédiction quantique est $2\sqrt2 \approx 2{,}83$), avec des incertitudes de quelques centièmes. L’inégalité est \textbf{violée} de plusieurs dizaines d’écarts-types. Les résultats d’Alice \textbf{seule} restent \textbf{50/50} quel que soit le réglage de Bob.
+
+\etape{Pourquoi c’est un problème}{probleme}
+
+Aucune théorie qui combine \textbf{réalisme local}, \textbf{indépendance des réglages} et \textbf{un résultat unique par mesure} ne peut reproduire ces corrélations. Une de ces hypothèses doit être abandonnée. Et pourtant, la théorie quantique \textbf{n’autorise aucun signal} plus rapide que la lumière.
+
+\etape{La nouvelle idée}{idee}
+\textbf{Deux particules, un seul état}\par
+
+Pour le singulet de spin, la corrélation entre deux mesures selon des axes faisant l’angle $\theta$ vaut $E = -\cos\theta$. Avec $a = 0$, $a' = 90^\circ$, $b = 45^\circ$, $b' = 135^\circ$ : $|S| = 2\sqrt2$ (borne de \textbf{Tsirelson} : la mécanique quantique ne peut pas faire plus). \textbf{Théorème de non-communication} : la statistique de Bob seul ne dépend pas du réglage d’Alice, donc \textbf{aucun message} ne peut être transmis ; les corrélations ne se voient qu’en \textbf{comparant} les deux listes, ce qui demande un canal ordinaire.
+
+\begin{maths}{3}{Calcul de $S$}
+$E(a,b) = -\cos(a-b)$. $E(0,45^\circ) = -\tfrac{\sqrt2}{2}$, $E(0,135^\circ) = +\tfrac{\sqrt2}{2}$, $E(90^\circ,45^\circ) = -\tfrac{\sqrt2}{2}$, $E(90^\circ,135^\circ) = -\tfrac{\sqrt2}{2}$. Donc $S = -2\sqrt2$, $|S| = 2\sqrt2$.
+\end{maths}
+
+\begin{maths}{4}{Pourquoi pas de signal ?}
+La matrice densité réduite de Bob, $\rho_B = \mathrm{Tr}_A\,\rho_{AB}$, vaut $I/2$ pour le singulet \textbf{quelle que soit} l’opération d’Alice : Bob ne peut rien apprendre de sa seule particule. C’est aussi pourquoi, en téléportation, il a besoin de deux bits classiques.
+\end{maths}
+
+\etape{Attention aux raccourcis}{attention}
+\textbf{Que peut-on abandonner ? (interprétations)}\par
+
+\textbf{Copenhague} : les résultats n’existent qu’à la mesure (pas de réalisme). \textbf{Bohm} : valeurs bien définies, mais influences non locales. \textbf{Everett} : tous les résultats se réalisent (pas de résultat unique). \textbf{Super-déterminisme} : les réglages ne sont pas indépendants de la source. Toutes donnent les \textbf{mêmes prédictions} ; le choix est philosophique pour l’instant. Un « test cosmique » (2017) a utilisé la lumière d’étoiles de la Voie lactée pour choisir les réglages ; le « Big Bell Test » (2016) a employé 100 000 volontaires.
+
+\begin{center}\includegraphics[width=0.85\textwidth]{python/exports/correlations_bell.png}\end{center}
+
+\begin{center}\small\emph{corrélations quantiques $-$cos $\theta$ et meilleure règle locale simple}\end{center}
+
+\etape{À toi de jouer}{app}
+
+\begin{labo}{CHSH}{apps/bell.html}
+1) « Angles optimaux CHSH », puis +10 000 paires : quel $S$ ? 2) Passe au « Modèle local » : $S$ dépasse-t-il 2 ? 3) Change $b$ : la fraction de +1 d’Alice change-t-elle ? Que dit cela d’un éventuel signal ?
+
+\end{labo}
+
+\etape{Classique et quantique}{comparaison}
+
+\begin{center}\small\renewcommand{\arraystretch}{1.35}\begin{tabularx}{\textwidth}{XXX}\toprule
+\textbf{Théorie} & \textbf{Borne sur |S|} & \textbf{Remarque}\\\midrule
+Réalisme local (variables cachées) & 2 & toute stratégie préparée à l’avance\\
+Mécanique quantique & $2\sqrt2 \approx 2{,}83$ & borne de Tsirelson\\
+Théories « super-quantiques » non signalantes & 4 & jamais observé ; interdit par la théorie quantique\\\bottomrule\end{tabularx}\end{center}
+
+\etape{Pour vérifier ta compréhension}{texte}
+
+\begin{qpdf}{1}{Découverte}{Prédiction}
+Un résultat expérimental $|S| = 2{,}7 \pm 0{,}05$ signifie\ldots{}
+\begin{enumerate}[label=\Alph*.,nosep,leftmargin=*]
+\item Une théorie locale à variables cachées peut l’expliquer
+\item L’inégalité de Bell est violée : la nature n’est pas locale-réaliste
+\item Une erreur de mesure
+\item Le résultat est exactement 2
+\end{enumerate}
+\end{qpdf}
+
+\corrige{Réponse B — 2,7 dépasse 2 de plus de 10 écarts-types.}
+
+\begin{qpdf}{2}{Compréhension}{QCM}
+Pourquoi Aspect a-t-il changé les réglages des polariseurs pendant le vol des photons ?
+\begin{enumerate}[label=\Alph*.,nosep,leftmargin=*]
+\item Pour augmenter l’intensité
+\item Pour qu’aucun signal à la vitesse de la lumière ne puisse relier le choix d’un réglage à l’autre mesure
+\item Pour éviter que les photons ne se désintègrent
+\item Pour aligner les détecteurs
+\end{enumerate}
+\end{qpdf}
+
+\corrige{Réponse B — C’est la fermeture de la faille de la localité.}
+
+\begin{qpdf}{3}{Compréhension}{Question piège}
+« Puisque l’intrication viole Bell, Alice peut envoyer un message à Bob en choisissant son réglage. » ?
+\begin{enumerate}[label=\Alph*.,nosep,leftmargin=*]
+\item Vrai
+\item Faux : la statistique des résultats de Bob ne dépend pas du réglage d’Alice
+\item Vrai mais seulement à courte distance
+\item Vrai si les angles sont optimaux
+\end{enumerate}
+\end{qpdf}
+
+\corrige{Réponse B — Théorème de non-communication.}
+
+\begin{qpdf}{4}{Approfondissement}{Question ouverte}
+Quelles sont les hypothèses du théorème de Bell, et laquelle abandonne la mécanique quantique « standard » ?
+\vspace{2.2em}
+\end{qpdf}
+
+\corrige{Réalisme (valeurs préexistantes), localité, liberté de choix des réglages, résultat unique. La mécanique quantique standard (Copenhague) abandonne le réalisme. D’autres interprétations abandonnent la localité (Bohm), le résultat unique (Everett) ou l’indépendance des réglages (super-déterminisme).}
+
+\etape{À faire à la maison}{texte}
+
+\textbf{Le jeu CHSH avec des dés}\par
+Écris une stratégie classique pour le jeu CHSH (réponses $a, b \in \{0,1\}$, gain si $a \oplus b = x\wedge y$) et mesure son taux de succès sur 100 parties. Peux-tu dépasser 75 \% ?
+
+\begin{synthese}
+\item $S = E(a,b) - E(a,b') + E(a',b) + E(a',b')$ ; réalisme local $\Longrightarrow$ $|S| \le 2$
+\item quantique : jusqu’à $2\sqrt2$ ; mesures $\approx$ 2,8 : violation, confirmée sans échappatoire (2015)
+\item pas de signalisation : la statistique de Bob est indépendante du réglage d’Alice
+\item interprétations différentes, prédictions identiques
+\end{synthese}
+
+\etape{Pour aller plus loin (facultatif)}{texte}
+\begin{itemize}
+\item \textbf{Intrication et Causalité en Mécanique Quantique} — Scientia Egregia. \emph{à rechercher sur la chaîne}
+\item \textbf{Webserie « Intrication quantique » (4 épisodes)} — Photons Jumeaux. \url{https://u-paris.fr/sciences/webserie-intrication-quantique/}
+\end{itemize}
+
+\begin{notprof}
+Suite de la séance 14. Faits à vérifier si besoin : Clauser–Freedman 1972, Aspect 1981–1982, tests sans échappatoire 2015 (Hensen et al., Giustina et al., Shalm et al.), test cosmique 2017, Big Bell Test 2016. Borne de Tsirelson $2\sqrt2$. L’application simule le singulet avec P(A = B) = sin\textsuperscript{2}((a$-$b)/2) et un modèle local à variable cachée angulaire.
+\end{notprof}

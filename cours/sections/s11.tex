@@ -1,0 +1,137 @@
+\seance{17}{La relativité restreinte}{Pourquoi la lumière va-t-elle à la même vitesse pour tout le monde — et que devient le temps ?}
+
+\begin{objectifs}
+\item raconter l’expérience de Michelson–Morley et ce que prédisait la physique de Galilée
+\item comprendre dilatation du temps, relativité de la simultanéité et contraction des longueurs
+\item lire un diagramme d’espace-temps simple
+\end{objectifs}
+
+\etape{La question}{question}
+
+Tu cours à 10 km/h derrière un train qui roule à 100 km/h : le train s’éloigne de toi à 90 km/h. Et si le « train » est un \textbf{rayon de lumière} et toi un vaisseau à très grande vitesse ? \textbf{À quelle vitesse la lumière s’éloigne-t-elle de toi ?} Écris ta prédiction.
+
+\etape{L’expérience}{experience}
+\textbf{Michelson et Morley, 1887}\par
+
+On croyait la lumière portée par un milieu, l’« éther », dans lequel la Terre se déplace à environ 30 km/s. La lumière devait donc aller un peu plus vite dans un sens que dans l’autre. Michelson et Morley comparent, avec un interféromètre tournant, la lumière sur deux bras perpendiculaires : l’éther devait décaler les franges d’environ \textbf{0,4 frange} ; ils mesurent \textbf{moins de 0,01}.
+
+\etape{Ce que prédit la physique classique}{classique}
+
+Avec la composition galiléenne des vitesses, la lumière devrait aller à $c \pm v$ selon qu’on la suit ou la précède ; l’espace et le temps sont les \textbf{mêmes pour tous}. L’éther devrait fournir un repère privilégié, détectable.
+
+\etape{Ce qu’on observe}{observation}
+
+\textbf{Aucun} effet de l’éther. La vitesse de la lumière dans le vide est \textbf{la même} dans tous les référentiels d’inertie, quelle que soit la vitesse de la source ou de l’observateur. Des mesures très précises (GPS, accélérateurs, horloges atomiques) ont confirmé tout ce qu’en déduit Einstein.
+
+\etape{Pourquoi c’est un problème}{probleme}
+
+Si $c$ est la même pour tous, alors les durées et les longueurs mesurées par des observateurs en mouvement relatif \textbf{ne peuvent pas} être les mêmes. La simultanéité de deux événements éloignés doit dépendre de l’observateur. Il faut abandonner le temps absolu de Newton.
+
+\etape{La nouvelle idée}{idee}
+\textbf{Einstein, 1905}\par
+
+Deux postulats : les lois de la physique sont les mêmes dans tous les référentiels d’inertie ; la vitesse de la lumière dans le vide est la même pour tous. On en déduit : \textbf{dilatation du temps} (une horloge en mouvement bat plus lentement), \textbf{contraction des longueurs} (dans la direction du mouvement), \textbf{relativité de la simultanéité}, et l’\textbf{invariant} $\Delta s^2 = c^2\Delta t^2 - \Delta x^2$.
+
+\begin{maths}{2}{Dilatation du temps}
+$\Delta t = \gamma\,\Delta\tau$ avec $\gamma = \dfrac{1}{\sqrt{1 - v^2/c^2}}$. À $0{,}8c$ : $\gamma = 5/3$ ; à $0{,}99c$ : $\gamma \approx 7{,}1$. Longueur : $L = L_0/\gamma$.
+\end{maths}
+
+\begin{maths}{3}{Transformation de Lorentz}
+$x' = \gamma(x - vt)$, $\ t' = \gamma\left(t - \dfrac{vx}{c^2}\right)$. Deux événements simultanés dans $R$ ($\Delta t = 0$) séparés de $D$ ont $\Delta t' = -\gamma v D/c^2$ dans $R'$.
+\end{maths}
+
+\begin{maths}{4}{Jumeaux}
+Un jumeau fait l’aller-retour à $v$ vers une étoile à distance $D$ (dans le repère de la Terre). Temps terrestre $2D/v$ ; temps propre du voyageur $\dfrac{2D}{v\gamma}$. L’asymétrie vient de l’accélération du demi-tour : seul le voyageur change de référentiel.
+\end{maths}
+
+\etape{Attention aux raccourcis}{attention}
+
+La relativité n’est pas « tout est relatif » : l’intervalle d’espace-temps et la vitesse de la lumière sont \textbf{absolus}. Le « paradoxe » des jumeaux n’en est pas un : le voyageur n’est pas dans un référentiel d’inertie pendant toute la durée du voyage. Et les effets relativistes ne sont pas des illusions : des muons cosmiques atteignent le sol parce que leur temps propre s’écoule moins vite vu de la Terre ; des horloges atomiques embarquées en avion (Hafele–Keating, 1971) et dans les satellites GPS confirment les prévisions.
+
+\begin{center}\input{tex/figures/horloge_lumiere}\end{center}
+
+\begin{center}\small\emph{horloge à lumière vue par deux observateurs ; facteur de dilatation du temps}\end{center}
+
+\etape{À toi de jouer}{app}
+
+\begin{labo}{Horloge à lumière, train d’Einstein, jumeaux}{apps/relativite.html}
+1) Dans l’horloge à lumière, monte $v/c$ à 0,99 : comparaison des tics. 2) Dans le train d’Einstein, vérifie que le milieu du train voit B avant A. 3) Pour les jumeaux, vérifie les durées pour $v = 0{,}8c$ et $D = 4$ années-lumière : 10 ans / 6 ans.
+
+\end{labo}
+
+\etape{Classique et quantique}{comparaison}
+
+\begin{center}\small\renewcommand{\arraystretch}{1.35}\begin{tabularx}{\textwidth}{XXX}\toprule
+\textbf{Notion} & \textbf{Galilée–Newton} & \textbf{Einstein}\\\midrule
+Vitesse de la lumière & dépend du mouvement & identique pour tous\\
+Temps & absolu & dépend du référentiel\\
+Simultanéité & absolue & relative\\
+Validité de la mécanique classique & toutes vitesses & approximation pour $v \ll c$\\\bottomrule\end{tabularx}\end{center}
+
+\etape{Pour vérifier ta compréhension}{texte}
+
+\begin{qpdf}{1}{Découverte}{Prédiction}
+Un vaisseau à 0,9 c émet un rayon laser vers l’avant. À quelle vitesse la lumière avance-t-elle pour le vaisseau ?
+\begin{enumerate}[label=\Alph*.,nosep,leftmargin=*]
+\item 1,9 c
+\item c
+\item 0,1 c
+\item 0,9 c
+\end{enumerate}
+\end{qpdf}
+
+\begin{qpdf}{2}{Découverte}{QCM}
+Une horloge en mouvement rapide, vue par un observateur au repos\ldots{}
+\begin{enumerate}[label=\Alph*.,nosep,leftmargin=*]
+\item avance
+\item retarde
+\item ne change pas
+\item tourne à l’envers
+\end{enumerate}
+\end{qpdf}
+
+\begin{qpdf}{3}{Compréhension}{QCM}
+Quel est le facteur $\gamma$ à $v = 0{,}6\,c$ ?
+\begin{enumerate}[label=\Alph*.,nosep,leftmargin=*]
+\item 1,25
+\item 1,67
+\item 0,8
+\item 2
+\end{enumerate}
+\end{qpdf}
+
+\begin{qpdf}{4}{Compréhension}{Question piège}
+Deux éclairs simultanés pour un observateur au sol sont-ils simultanés pour tous ?
+\begin{enumerate}[label=\Alph*.,nosep,leftmargin=*]
+\item Oui, la simultanéité est absolue
+\item Non, la simultanéité dépend du référentiel
+\item Oui, mais seulement s’ils sont loin l’un de l’autre
+\item Cela dépend de leur couleur
+\end{enumerate}
+\end{qpdf}
+
+\begin{qpdf}{5}{Approfondissement}{Question ouverte}
+Pourquoi le voyage de la jumelle voyageuse n’est-il pas symétrique de celui de son frère ?
+\vspace{2.2em}
+\end{qpdf}
+
+\etape{Atelier Python}{texte}
+Dilatation du temps : combien d’années passent sur Terre pour 10 ans à bord à 0,9 c ? et à 0,999 c ?
+\lstinputlisting{python/ateliers/atelier_11.py}
+
+\etape{À faire à la maison}{texte}
+
+\textbf{Calculer le retard d’un muon}\par
+Un muon vit $2{,}2\ \mu\text{s}$ au repos. À $0{,}994\,c$ ($\gamma \approx 9$), quelle distance parcourt-il avant de se désintégrer (vue de la Terre) ? Compare avec la distance sans relativité.
+
+\begin{synthese}
+\item la vitesse de la lumière est la même pour tous les observateurs d’inertie
+\item dilatation du temps, contraction des longueurs et simultanéité relative en découlent
+\item l’intervalle d’espace-temps est invariant
+\item la mécanique classique est l’approximation de $v \ll c$
+\end{synthese}
+
+\etape{Pour aller plus loin (facultatif)}{texte}
+\begin{itemize}
+\item \textbf{Plus vite que la lumière ?} — ScienceClic. \emph{à rechercher sur la chaîne}
+\end{itemize}

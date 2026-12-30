@@ -1,0 +1,144 @@
+id: s29
+numero: 29
+titre: Dirac — quand relativité et quantique prédisent l’antimatière
+question: Que se passe-t-il quand on exige qu’une équation quantique respecte aussi la relativité ?
+duree: 60
+prerequis: séance 11 (relativité restreinte), séance 7 (spin), séance 21 (carte d’identité des particules)
+apps: [dirac]
+atelier:
+  fichier: atelier_11
+  consigne: Dilatation du temps (dτ/dt = √(1 − v²/c²)) : calcule le rythme du temps propre pour v = 0,6 c, 0,9 c, 0,999 c. Que devient-il quand v tend vers c ? Que vaut-il pour un photon ?
+objectifs:
+  - comprendre pourquoi $E^2 = p^2c^2 + m^2c^4$ donne deux signes d’énergie
+  - décrire l’équation de Dirac et ce qu’elle « prévoit » sans qu’on l’ait mis à la main : spin ½, $g = 2$, antiparticule
+  - lire la vitesse « dans l’espace-temps » : tout va à la vitesse $c$, la lumière a un temps propre nul
+etapes:
+  - type: question
+    texte: |
+      Tu connais la mécanique quantique (Schrödinger) et la relativité restreinte (Einstein). **Les deux sont vraies. Peut-on les mettre dans la même équation ?** Et si oui, la théorie dira-t-elle des choses que nous n’avons pas voulu lui faire dire ? Écris ce que tu attends.
+  - type: histoire
+    titre: Tout va à la vitesse c — dans l’espace-temps
+    texte: |
+      En relativité, le temps d’une horloge qui se déplace s’écoule moins vite : si l’objet va à la vitesse $v$, son **temps propre** $\tau$ (celui de son horloge) avance au rythme $\dfrac{d\tau}{dt} = \sqrt{1 - v^2/c^2}$. On peut le dire ainsi : **une partie de la « vitesse c » est dépensée dans l’espace, le reste dans le temps propre**. En notant $v$ la vitesse dans l’espace et $c\,\dfrac{d\tau}{dt}$ la « vitesse dans le temps propre », on a $v^2 + \left(c\,\dfrac{d\tau}{dt}\right)^2 = c^2$ : un **cercle de rayon $c$**.
+
+      - **Au repos** : $v = 0$, tout est « dans le temps » (le temps propre s’écoule à la vitesse maximale).
+      - **Plus on va vite dans l’espace**, moins il en reste pour le temps propre.
+      - **La lumière** met **tout dans l’espace** ($v = c$) : son temps propre est **nul**. Pour un photon, l’émission et l’absorption sont « au même instant ».
+      - **Précision importante** : la vraie géométrie de l’espace-temps (celle de Minkowski) est une **hyperbole** ($c^2t^2 - x^2 = c^2\tau^2$), pas un cercle. Le cercle est une façon fidèle de retenir le **partage** entre espace et temps propre, pas la géométrie exacte.
+    math:
+      - niveau: 2
+        titre: Le cercle
+        texte: |
+          $v^2 + \left(c\,\dfrac{d\tau}{dt}\right)^2 = c^2$. Pour $v = 0{,}6\,c$ : $c\,d\tau/dt = 0{,}8\,c$ ; pour $v = 0{,}8\,c$ : $0{,}6\,c$.
+      - niveau: 3
+        titre: La quadrivitesse
+        texte: |
+          $u^\mu = \dfrac{dx^\mu}{d\tau} = (\gamma c, \gamma\vec v)$ vérifie $u^\mu u_\mu = c^2$ (signature $+---$) : $\gamma^2c^2 - \gamma^2v^2 = c^2$. Tous les corps massifs ont une quadrivitesse de « longueur » $c$ ; pour la lumière, $d\tau = 0$ et la quadrivitesse n’est pas définie (on utilise la quadri-impulsion).
+  - type: experience
+    titre: Anderson, 1932 : une trace qui tourne du mauvais côté
+    texte: |
+      Carl Anderson photographie des rayons cosmiques dans une **chambre à brouillard** plongée dans un champ magnétique. Il observe une trace de **la même épaisseur** et de **la même courbure** qu’un électron, mais qui tourne **dans le sens opposé** : une particule de **même masse** que l’électron et de charge **positive** : le **positron**. En 1933, Blackett et Occhialini observent la **création de paires** (un photon donne un électron et un positron) ; aujourd’hui, l’annihilation des positrons sert à la **tomographie par émission de positons** (TEP) à l’hôpital.
+  - type: classique
+    titre: Avant 1928
+    texte: |
+      L’équation de Schrödinger n’est pas relativiste et ne contient pas le spin. Pour la relation $E^2 = p^2c^2 + m^2c^4$, on prenait « évidemment » $E > 0$ : l’autre signe était écarté « parce qu’une énergie négative n’a pas de sens ». Personne n’imaginait qu’il existât une **particule de charge opposée** à celle de l’électron.
+  - type: probleme
+    texte: |
+      Si l’on prend la racine carrée de $E^2 = p^2c^2 + m^2c^4$, **les deux signes sont solutions**. En mécanique quantique, on ne peut pas écarter une solution parce qu’elle déplaît : une particule dans l’état d’énergie positive pourrait, par émission de photons, « tomber » indéfiniment vers les énergies négatives. Il faut comprendre ces énergies négatives, ou les éliminer proprement.
+  - type: idee
+    titre: L’équation de Dirac (1928)
+    texte: |
+      Dirac cherche une équation **du premier ordre** en temps et en espace (comme celle de Schrödinger), qui soit la « racine carrée » de la relation relativiste. Il y parvient avec des **matrices 4×4** : $H = c\,\vec\alpha\cdot\vec p + \beta\,mc^2$, telles que $H^2 = (p^2c^2 + m^2c^4)\,I$. Cette équation donne **sans qu’on l’ait supposé** : (1) un **spin ½** (la fonction d’onde a 4 composantes : 2 pour le spin, 2 pour les branches de signe) ; (2) un **moment magnétique $g = 2$**, la valeur mesurée (à $0{,}1\,\%$ près) ; (3) la **structure fine** de l’hydrogène ; (4) des solutions d’énergie négative, que Dirac interprète en **1931** comme une **nouvelle particule**, de même masse que l’électron et de charge opposée : l’**antiélectron**. Le positron est découvert **un an après**.
+    math:
+      - niveau: 3
+        titre: L’équation
+        texte: |
+          $$i\hbar\,\gamma^\mu\partial_\mu\psi = mc\,\psi,\qquad \{\gamma^\mu,\gamma^\nu\} = 2g^{\mu\nu}.$$
+          Les valeurs propres de $H$ pour une impulsion $\vec p$ sont $\pm\sqrt{p^2c^2 + m^2c^4}$, chacune **deux fois** (les deux états de spin).
+      - niveau: 4
+        titre: Feynman–Stückelberg
+        texte: |
+          La « mer de Dirac » (tous les états négatifs remplis) est une image historique. En théorie quantique des champs, on dit : **une solution d’énergie négative qui remonte le temps est équivalente à une antiparticule d’énergie positive qui avance dans le temps** (Stückelberg 1941, Feynman 1948). Les antiparticules sont des **excitations du même champ**. C’est ce que représente la flèche inversée d’un positron dans un diagramme de Feynman. Le demi-cercle « inférieur » du cercle vitesse-temps propre correspond à cette lecture.
+  - type: attention
+    titre: Ce qu’il ne faut pas comprendre
+    texte: |
+      Un positron **ne voyage pas dans le passé** : c’est une particule ordinaire qui vit dans le temps comme les autres ; « remonter le temps » est une **façon de calculer**. Les antiparticules existent **aussi pour les bosons** (le W⁺ est l’antiparticule du W⁻ ; le photon est sa propre antiparticule). La **matière** a gagné sur l’antimatière dans l’Univers primordial (asymétrie encore inexpliquée). Enfin, l’équation de Dirac de l’électron seul n’est qu’une première étape : pour décrire la création et l’annihilation des particules, il faut la **théorie quantique des champs**.
+  - type: animation
+    animation:
+      dossier: cercle
+      n: 26
+      fps: 7
+      legende: la vitesse dans l’espace augmente de 0 à c : le temps propre ralentit jusqu’à devenir nul (cercle) ; la quadrivitesse monte sur l’hyperbole (à droite)
+  - type: app
+    app:
+      id: dirac
+      hash: tab=cercle
+      titre: Tout voyage à la vitesse c — Dirac — paires
+      consigne: |
+        1) Onglet 1 : fais varier $v/c$ ; que devient $c\,d\tau/dt$ ? Que vaut-il pour la lumière ? 2) Onglet 2 : quel est l’écart entre les deux branches d’énergie ? Quelle énergie minimale faut-il pour faire « sauter » un électron ? 3) Onglet 3 : à partir de quelle énergie un photon peut-il créer une paire électron-positron ? Que se passe-t-il à l’annihilation ?
+  - type: comparaison
+    tableau:
+      entetes: ["Théorie", "Relativité ?", "Spin ?", "Antiparticule ?"]
+      lignes:
+        - ["Schrödinger", "non", "ajouté à la main", "non"]
+        - ["Klein–Gordon (1926)", "oui", "non (spin 0)", "oui (énergies négatives problématiques)"]
+        - ["Dirac (1928)", "oui", "spin ½ prédit", "oui : positron (1932)"]
+qcm:
+  - niveau: decouverte
+    type: prediction
+    justification: true
+    enonce: Un photon de 0,8 MeV passe près d’un noyau. Peut-il se transformer en une paire électron-positron ?
+    choix:
+      - 'Oui, toute énergie suffit'
+      - 'Non : il faut au moins 2 m_e c² = 1,022 MeV'
+      - 'Oui, mais seulement sans noyau'
+      - 'Non : un photon ne peut jamais se transformer'
+    bonne: 1
+    explications:
+      - 'L’énergie doit au moins payer la masse des deux particules.'
+      - 'Seuil de création de paire : 2 × 0,511 MeV.'
+      - 'Le noyau est nécessaire pour absorber la quantité de mouvement en excès.'
+      - 'La création de paires est observée depuis 1933.'
+  - niveau: comprehension
+    type: qcm
+    enonce: Qu’a de remarquable l’équation de Dirac, par rapport à celle de Schrödinger ?
+    choix:
+      - 'Elle contient le spin ½, $g = 2$ et des solutions d’antiparticules sans qu’on les y ait mis'
+      - 'Elle est plus facile à résoudre'
+      - 'Elle ne contient pas la masse de l’électron'
+      - 'Elle décrit seulement les photons'
+    bonne: 0
+    explications:
+      - 'Ces propriétés sortent de la compatibilité avec la relativité.'
+      - 'Elle est plus compliquée (spineurs à 4 composantes).'
+      - 'La masse y est : $\beta\,mc^2$.'
+      - 'Elle décrit les fermions de spin ½.'
+  - niveau: comprehension
+    type: piege
+    enonce: « Un positron est un électron qui remonte le temps. » Comment nuancer cette phrase ?
+    choix:
+      - 'Elle est exacte : les positrons voyagent dans le passé'
+      - 'C’est une manière de calculer (Feynman–Stückelberg) ; physiquement, le positron avance dans le temps comme tout objet, avec une charge opposée'
+      - 'Elle est fausse : le positron n’existe pas'
+      - 'Elle est exacte seulement pour les photons'
+    bonne: 1
+    explications:
+      - 'Aucune expérience n’observe un voyage dans le passé.'
+      - 'La lecture « à rebours » est équivalente pour les calculs, pas une réalité.'
+      - 'Le positron est observé depuis 1932.'
+      - 'Le photon est sa propre antiparticule.'
+  - niveau: approfondissement
+    type: ouverte
+    enonce: Un électron atteint $v = 0{,}8\,c$. Quel est le rythme de son temps propre ? Vérifie que $v^2 + (c\,d\tau/dt)^2 = c^2$.
+    corrige: $d\tau/dt = \sqrt{1 - 0{,}64} = 0{,}6$, donc $c\,d\tau/dt = 0{,}6\,c$. On a $0{,}8^2 + 0{,}6^2 = 0{,}64 + 0{,}36 = 1$ (en unités de $c^2$) : le point est bien sur le cercle de rayon $c$. Le temps propre s’écoule à 60 % du rythme du laboratoire.
+maison:
+  - titre: Paires de muons
+    texte: |
+      Un muon a une masse de 105,66 MeV/c². Quelle énergie minimale faut-il pour créer une paire muon-antimuon à partir de deux photons ? Compare avec l’énergie de création d’une paire électron-positron. Pourquoi l’annihilation positron-électron donne-t-elle deux photons (et non un seul) ?
+synthese:
+  - $E^2 = p^2c^2 + m^2c^4$ admet deux signes ; Dirac (1928) cherche une équation du premier ordre et trouve spin ½, $g = 2$ et des solutions « négatives »
+  - il interprète ces solutions comme une antiparticule (1931) ; le positron est découvert en 1932 (Anderson)
+  - la création de paire demande $2mc^2$ ; l’annihilation redonne de l’énergie sous forme de photons (TEP)
+  - tout objet massif « va à la vitesse c dans l’espace-temps » ; la lumière met tout dans l’espace : temps propre nul
+notes_enseignant: |
+  Réponse à la demande du père : un exemple où la théorie **prédit**. Image du cercle : (v, c·dτ/dt) vérifie exactement v² + (c dτ/dt)² = c² ; elle n’est pas la géométrie de Minkowski (hyperbole), ce que montre la seconde figure de l’application. Le « temps négatif = antiparticule » est la lecture de Feynman–Stückelberg, à présenter comme une aide au calcul. L’application vérifie numériquement H² = (p²c² + m²c⁴) I avec les matrices de Dirac (tests Node).

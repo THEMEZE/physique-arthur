@@ -1,0 +1,17 @@
+% Isotopes de l'hydrogène et du carbone
+\begin{tikzpicture}
+  \foreach \x/\nom/\Ns in {0/{$^{1}$H}/0, 2.6/{$^{2}$H}/1, 5.2/{$^{3}$H}/2} {
+    \node[proton] at (\x,0) {};
+    \ifnum\Ns>0 \node[neutron] at (\x+0.38,0.15) {};\fi
+    \ifnum\Ns>1 \node[neutron] at (\x-0.18,-0.4) {};\fi
+    \node[font=\small] at (\x+0.1,-1.1) {\nom};}
+  \node[etiquette,gris] at (2.6,-1.8) {même nombre de protons (1) $\Rightarrow$ même élément : l'hydrogène};
+  % carbone 12
+  \begin{scope}[shift={(8.7,0)}]
+    \foreach \a/\t in {0/p,60/n,120/p,180/n,240/p,300/n} {
+      \node[\ifx\t p proton\else neutron\fi] at (\a:0.45) {};}
+    \foreach \a/\t in {30/p,90/n,150/p,210/n,270/p,330/n} {
+      \node[\ifx\t p proton\else neutron\fi] at (\a:0.85) {};}
+    \node[font=\small] at (0,-1.5) {$^{12}$C : 6 protons, 6 neutrons};
+  \end{scope}
+\end{tikzpicture}

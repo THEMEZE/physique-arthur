@@ -1,0 +1,213 @@
+id: s12
+numero: 12
+titre: La relativité générale et la gravitation
+question: Pourquoi tombent-ils tous pareil — et si c’était le sol qui montait ?
+duree: 60
+prerequis: séance 11
+apps: [gr]
+videos: [egregia_trous_noirs, egregia_gravite_quantique]
+objectifs:
+  - énoncer le principe d’équivalence et l’expérience de pensée de l’ascenseur
+  - comprendre le problème de l’avance du périhélie de Mercure
+  - situer les confirmations : lumière, temps, ondes gravitationnelles
+etapes:
+  - type: question
+    texte: |
+      Une plume et une enclume tombent à la même vitesse dans le vide. Newton l’explique par un « hasard » : la masse qui résiste (inertie) est égale à la masse qui pèse (gravité). **Y a-t-il une raison plus profonde ?** Imagine que tu attaches la plume à l’enclume : tombent-elles plus vite, plus lentement ?
+  - type: experience
+    titre: Du Leaning Tower aux astronautes d’Apollo 15
+    texte: |
+      Galilée (légende de Pise), puis des mesures très précises (Eötvös, MICROSCOPE) montrent que tous les corps accélèrent de la même façon dans un champ de gravité. En 1971, l’astronaute David Scott lâche un marteau et une plume sur la Lune, sans air : ils touchent le sol ensemble.
+  - type: classique
+    texte: |
+      Pour Newton, la gravitation est une **force** à distance $F = GMm/r^2$. L’égalité de la masse inerte et de la masse grave est une **coïncidence** sans explication. Le Soleil et les planètes suivent des ellipses fixes (aux perturbations des autres planètes près).
+  - type: observation
+    texte: |
+      **Mercure** : l’orientation de son orbite (le périhélie) tourne d’environ 574 secondes d’arc par siècle ; la théorie de Newton, en tenant compte de toutes les autres planètes, n’en explique que **≈ 531** ; il reste **≈ 43 secondes d’arc par siècle** inexpliquées (Le Verrier, 1859). **1919 (Eddington)** : lors d’une éclipse, la position apparente d’étoiles proches du Soleil est décalée. **Pound et Rebka (1959)** : une horloge en haut d’une tour avance par rapport à une horloge en bas. **2015** : ondes gravitationnelles détectées par LIGO ; **2019** : image du trou noir de M87 (Event Horizon Telescope).
+  - type: probleme
+    texte: |
+      Newton ne rend pas compte des 43″ de Mercure, ne prédit pas la déviation de la lumière (de la bonne amplitude), ni les ondes gravitationnelles. Et l’égalité de la masse inerte et grave reste un mystère.
+  - type: idee
+    titre: Le principe d’équivalence (Einstein, 1907)
+    texte: |
+      Dans une petite cabine fermée, **on ne peut pas distinguer un champ de gravité d’une accélération** : le plancher de la cabine posée sur Terre pousse sur nos pieds exactement comme celui d’une fusée accélérée à $g$. Et une cabine en **chute libre** est équivalente à une cabine sans gravité. Pour Einstein, tomber est le mouvement « naturel » : c’est le sol qui nous dévie de la chute libre. La plume et l’enclume attachées ne forment pas un système plus lourd : les deux « flottent » dans la cabine en chute libre, et c’est le sol qui monte vers elles.
+
+      Ceci conduit à la relativité générale (1915) : **la gravitation est la courbure de l’espace-temps**, les corps en chute libre suivent des trajectoires « les plus droites possibles » (géodésiques), et la matière dit à l’espace-temps comment se courber.
+    math:
+      - niveau: 3
+        titre: Précession du périhélie
+        texte: |
+          Pour une orbite de demi-grand axe $a$ et d’excentricité $e$, la relativité générale ajoute une précession par révolution
+          $$\Delta\varphi = \frac{6\pi G M}{c^2\,a\,(1 - e^2)}.$$
+          Pour Mercure, cela fait $\approx 5\times10^{-7}$ rad par orbite, soit $\approx 43''$ par siècle.
+      - niveau: 4
+        titre: Déviation de la lumière
+        texte: |
+          Un rayon rasant le Soleil est dévié de $\Delta\theta = \dfrac{4GM}{c^2 R} \approx 1{,}75''$, le **double** de la valeur obtenue en traitant la lumière comme une particule newtonienne.
+  - type: histoire
+    titre: Galilée et le fil : deux billes de masses différentes
+    texte: |
+      Aristote affirmait : **plus un corps est lourd, plus il tombe vite**. Galilée a un raisonnement imparable. Attachons une bille légère à une bille lourde. Si Aristote a raison : (1) la légère **freine** la lourde : le couple tombe **plus lentement** que la lourde seule ; (2) mais le couple est **plus lourd** que la lourde seule : il tombe **plus vite**. **Contradiction.** La seule issue : **tous les corps tombent à la même vitesse**, et le fil reste **mou**. Dans l’air, ce sont les **frottements** qui font tomber la plume plus lentement, pas la gravité : sur la Lune, en 1971, le marteau et la plume d’Apollo 15 touchent le sol ensemble.
+  - type: animation
+    animation:
+      dossier: billes
+      n: 22
+      fps: 6
+      legende: deux billes de masses différentes reliées par un fil : le fil reste mou en chute libre
+  - type: app
+    app:
+      id: gr
+      hash: tab=gal
+      titre: Billes liées par un fil
+      consigne: |
+        1) Choisis « Aristote » avec le fil : lis la contradiction. 2) Passe à « Galilée / Newton / Einstein » : le fil reste-t-il mou ? Change les masses. 3) Active la résistance de l’air : que change-t-elle ?
+  - type: histoire
+    titre: Le poids n’est pas une force de gravité
+    texte: |
+      Quand tu es debout, tu sens ton **poids**. Ce que tu sens, c’est le **sol qui te pousse vers le haut**, pas la gravité ! Dans un ascenseur en **chute libre**, tu ne sens plus rien : tu **flottes**. Einstein en tire une idée radicale : **la chute libre est le mouvement « naturel »** (sans aucune force), et c’est le **sol qui nous dévie** : pour un observateur en chute libre, une pierre lâchée ne bouge pas, c’est le **sol qui monte** vers elle.
+
+      Alors pourquoi la pierre « tombe-t-elle » ? Parce que l’**espace-temps est courbé** par la masse de la Terre : les trajectoires de chute libre sont les **géodésiques** (les « lignes les plus droites ») de cet espace-temps courbe. Deux objets lâchés côte à côte suivent chacun une géodésique, et les géodésiques voisines **se rapprochent** (comme les méridiens d’un globe). C’est la **marée** : elle seule distingue vraiment gravité et accélération.
+  - type: animation
+    animation:
+      dossier: maree
+      n: 24
+      fps: 6
+      legende: un anneau d’objets en chute libre vers une planète : étiré verticalement, comprimé horizontalement
+  - type: app
+    app:
+      id: gr
+      hash: tab=mar
+      titre: Marée et déviation des géodésiques
+      consigne: |
+        1) Lance l’animation : que devient l’anneau ? Pourquoi ? 2) Réduis le rayon de la planète : l’effet augmente-t-il ? 3) Réduis la taille de la cabine : quand l’effet devient-il invisible ?
+  - type: app
+    app:
+      id: gr
+      hash: tab=geo
+      titre: Géodésiques sur une sphère
+      consigne: |
+        Deux avions partent parallèles vers le nord. Que se passe-t-il ? Que montre cela sur la différence entre « force » et « courbure » ?
+  - type: attention
+    texte: |
+      L’image du « drap élastique » est utile mais incomplète : elle ne montre que la courbure de l’espace, alors que la courbure du **temps** est tout aussi essentielle. Et l’ascenseur n’est valable que **localement** (une petite cabine) ; sur de grandes distances, les effets de marée distinguent bien gravitation et accélération.
+  - type: app
+    app:
+      id: gr
+      hash:
+      titre: Ascenseur, Mercure, GPS, lumière
+      consigne: |
+        1) Ascenseur : compare « cabine sur le sol » et « fusée accélérée », puis passe au point de vue inertiel : qui bouge ? 2) Mercure : amplifie l’effet relativiste (3000×) et compare la précession mesurée avec la formule. 3) Temps et GPS : trouve l’altitude où l’effet est nul.
+  - type: comparaison
+    tableau:
+      entetes: [Phénomène, Newton, Relativité générale]
+      lignes:
+        - [Précession de Mercure, "≈ 531″/siècle (autres planètes)", "ajoute ≈ 43″/siècle"]
+        - [Déviation de la lumière (Soleil), "≈ 0,87″ (calcul newtonien naïf)", "1,75″"]
+        - [Horloge en altitude, "inchangée", "avance"]
+        - [Ondes gravitationnelles, "pas de prédiction", "oui (détectées en 2015)"]
+qcm:
+  - niveau: decouverte
+    type: prediction
+    justification: true
+    enonce: On lâche une plume et une enclume dans une fusée qui accélère dans l’espace (vue par un observateur à l’intérieur). Que voit-il ?
+    choix:
+      - 'L’enclume tombe plus vite'
+      - 'Les deux tombent ensemble vers le plancher'
+      - 'La plume monte'
+      - 'Rien ne bouge'
+    bonne: 1
+    explications:
+      - 'Les masses sont sans effet : même accélération.'
+      - 'Vue de l’intérieur, ils « tombent » avec la même accélération car c’est le plancher qui monte vers eux.'
+      - 'Elle tombe aussi.'
+      - 'Dans la cabine, ils sont rattrapés par le plancher.'
+  - niveau: decouverte
+    type: qcm
+    enonce: Que dit le principe d’équivalence ?
+    choix:
+      - 'La gravitation est localement équivalente à une accélération'
+      - 'La masse est égale à l’énergie'
+      - 'Toutes les planètes ont la même masse'
+      - 'La lumière a une masse'
+    bonne: 0
+    explications:
+      - 'C’est son énoncé : on ne peut pas distinguer les deux dans une petite cabine.'
+      - 'C’est $E = mc^2$.'
+      - 'Faux.'
+      - 'Elle suit simplement les géodésiques.'
+  - niveau: comprehension
+    type: qcm
+    enonce: Quelle valeur de l’avance du périhélie de Mercure est attribuée à la relativité générale ?
+    choix:
+      - '≈ 43″ par siècle'
+      - '≈ 574″ par siècle'
+      - '≈ 531″ par siècle'
+      - '≈ 1,75″'
+    bonne: 0
+    explications:
+      - 'C’est l’excès non expliqué par Newton.'
+      - 'C’est la précession totale observée.'
+      - 'C’est la part due aux autres planètes.'
+      - 'C’est la déviation de la lumière.'
+  - niveau: comprehension
+    type: piege
+    enonce: « Dans la cabine, on peut toujours distinguer une accélération de la gravité. » ?
+    choix:
+      - 'Oui avec une balance'
+      - 'Non, pour une petite cabine ; seules les grandes cabines révèlent des effets de marée'
+      - 'Oui avec un laser'
+      - 'Oui avec un chronomètre'
+    bonne: 1
+    explications:
+      - 'Une balance mesure la même chose.'
+      - 'Le principe est local ; les effets de marée apparaissent à grande échelle.'
+      - 'Le laser se courbe dans les deux cas.'
+      - 'Le chronomètre ne suffit pas.'
+  - niveau: approfondissement
+    type: ouverte
+    enonce: Pourquoi la relativité générale « explique-t-elle » l’égalité de la masse inerte et de la masse grave ?
+    corrige: Parce que la gravité n’est plus une force qui agit sur la masse, mais l’effet de la géométrie de l’espace-temps : tous les corps en chute libre suivent la même géodésique, indépendamment de leur composition ou de leur masse. L’égalité devient une conséquence de la structure géométrique.
+  - niveau: decouverte
+    type: prediction
+    justification: true
+    enonce: Deux billes, l’une de 10 kg, l’autre de 0,5 kg, sont reliées par un fil et lâchées dans le vide. Que se passe-t-il ?
+    choix:
+      - 'La lourde tombe plus vite : le fil se tend'
+      - 'Elles tombent ensemble : le fil reste mou'
+      - 'La légère tombe plus vite : le fil se tend'
+      - 'Elles restent suspendues'
+    bonne: 1
+    explications:
+      - 'Dans le vide, tous les corps ont la même accélération.'
+      - 'Même accélération pour tous (g) : la distance ne change pas, le fil reste mou.'
+      - 'Même raisonnement : aucune ne prend l’avantage.'
+      - 'Elles tombent bien.'
+  - niveau: comprehension
+    type: piege
+    enonce: « Quand je suis debout, je sens la force de gravité. » Que sens-tu réellement ?
+    choix:
+      - 'La force de gravité, directement'
+      - 'La force de contact du sol qui me pousse vers le haut'
+      - 'Rien du tout'
+      - 'Le champ magnétique terrestre'
+    bonne: 1
+    explications:
+      - 'En chute libre on ne sent rien : la gravité ne se « sent » pas.'
+      - 'Le poids ressenti est la poussée du sol ; en chute libre elle disparaît.'
+      - 'Tu sens le sol.'
+      - 'Sans rapport.'
+  - niveau: approfondissement
+    type: ouverte
+    enonce: Pourquoi deux objets lâchés côte à côte se rapprochent-ils, sans qu’aucune force latérale ne s’exerce entre eux ?
+    corrige: Chacun suit une géodésique de l’espace-temps courbé par la Terre ; les géodésiques voisines convergent vers le centre de la Terre, comme les méridiens sur un globe. Ce n’est pas une force mais la courbure (marée). Dans une petite cabine l’effet est invisible ; sur une grande étendue, il distingue la gravité d’une simple accélération.
+maison:
+  - titre: Le trajet d’un faisceau dans la cabine
+    texte: |
+      Dessine, dans une fusée qui accélère, la trajectoire d’un rayon de lumière qui traverse la cabine horizontalement. Pourquoi est-elle courbe pour l’observateur intérieur ? Que prédit alors le principe d’équivalence pour la lumière près du Soleil ?
+synthese:
+  - tous les corps tombent pareil car la gravité est la géométrie de l’espace-temps
+  - une cabine en chute libre est localement équivalente à l’absence de gravité
+  - la relativité générale explique les 43″ de Mercure, la déviation de la lumière, le ralentissement des horloges, les ondes gravitationnelles
+  - la gravitation quantique reste inconnue
+notes_enseignant: |
+  Précession : valeurs observées approximatives (Mercure ≈ 574″/siècle, ≈ 531″ planétaire, ≈ 43″ résiduelle). L’application amplifie l’effet et utilise une correction relativiste du premier ordre, pas la relativité générale complète. Les valeurs GPS sont calculées dans une approximation d’orbite circulaire.

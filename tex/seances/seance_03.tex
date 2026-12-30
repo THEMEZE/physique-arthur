@@ -1,0 +1,79 @@
+\seance{3}{Les premières expériences quantiques}{Une particule peut-elle passer par deux fentes à la fois ?}
+
+\bloc{1. Imagine : des billes}
+\begin{question}[Question de départ]
+Je lance plein de petites billes contre un mur percé de deux fentes. Derrière, il y a un écran qui garde la trace des impacts. À ton avis, à quoi ressemblent les impacts ?
+\end{question}
+Avec des billes, c'est simple : on obtient \textbf{deux bandes}, une derrière chaque fente.
+
+\bloc{2. Avec des ondes : des interférences}
+Quand une \emph{onde} traverse deux fentes, chaque fente devient une nouvelle source de vagues. Les deux vagues se rencontrent :
+\begin{itemize}
+  \item crête + crête $\Rightarrow$ vague plus haute (zone claire) ;
+  \item crête + creux $\Rightarrow$ elles s'annulent (zone sombre).
+\end{itemize}
+On obtient une alternance de zones claires et sombres : des \textbf{franges d'interférences}.
+\begin{center}\resizebox{.95\textwidth}{!}{\input{tex/figures/double_fente}}\end{center}
+
+\animation{interferences}{23}{12}{0.95\textwidth}{first}
+
+\bloc{3. Avec des électrons envoyés \emph{un par un}}
+Ici arrive le choc. On envoie des électrons (de vraies « billes » de matière) l'un après l'autre à travers les deux fentes. Chaque électron laisse \textbf{un seul point} sur l'écran : arrivé entier, comme une bille. Mais quand les points s'accumulent\ldots
+
+\animation{double_fente}{19}{3}{0.95\textwidth}{last}
+
+\ldots{} les franges d'interférences apparaissent, \emph{même si les électrons passent seuls}, sans avoir pu se gêner entre eux !
+
+\begin{retenir}
+\begin{itemize}
+  \item Chaque électron est détecté \textbf{en un seul point} (comme une particule).
+  \item On ne peut pas prévoir où \emph{un} électron arrivera, seulement la \textbf{probabilité} d'arriver à chaque endroit.
+  \item Ces probabilités forment une figure d'interférences (comme une onde).
+\end{itemize}
+\end{retenir}
+
+\begin{attention}
+On entend souvent « l'électron passe par les deux fentes à la fois ». C'est une façon commode, mais trompeuse, de parler. Ce que la théorie dit vraiment : on calcule une \emph{amplitude} pour chaque chemin, on les additionne, et le carré donne la probabilité. Si on place un détecteur pour savoir par quelle fente l'électron passe, les franges \textbf{disparaissent}. Savoir « par où » et avoir des interférences est incompatible.
+\end{attention}
+
+\begin{experience}[Expérience : on peut le voir chez soi]
+Avec un pointeur laser (jamais dans les yeux !) et un cheveu tendu, on observe des franges sur le mur : c'est la diffraction de la lumière. Une fente ou un cheveu fait apparaître un motif que des billes ne donneraient jamais.
+\end{experience}
+
+\begin{savoir}
+Cette expérience a été faite avec des électrons, des neutrons, des atomes et même de grosses molécules de plus de 2\,000 atomes. Plus l'objet est lourd, plus la longueur d'onde associée est petite et plus les franges sont difficiles à voir : c'est pourquoi un ballon de foot ne fait pas d'interférences !
+\end{savoir}
+
+
+\bloc{Pour réviser : le vocabulaire}
+interférence, frange, diffraction, amplitude, probabilité, détecteur de chemin, longueur d'onde de de~Broglie.
+
+\bloc{Exercices}
+\begin{enumerate}
+  \item Dans l'expérience des deux fentes, que se passe-t-il si l'on bouche une fente ?
+  \item On envoie $1\,000$ électrons. Au centre d'une frange sombre, combien en détecte-t-on à peu près ? Que cela montre-t-il ?
+  \item Explique avec tes mots la différence entre « chaque électron arrive en un point » et « la figure est une figure d'interférences ».
+  \item \emph{Défi.} La longueur d'onde d'un objet est $\lambda=h/(mv)$. Calcule-la pour un ballon de $0{,}4$ kg à $10$ m/s ($h=6{,}6\times10^{-34}$ J·s). Pourquoi ne voit-on jamais un ballon interférer ?
+\end{enumerate}
+
+\bloc{Vrai ou faux ?}
+\begin{itemize}[label={},leftmargin=0pt]
+  \vf{Un électron laisse une trace étalée sur l'écran.}
+  \vf{Avec un détecteur qui dit par quelle fente il passe, les franges disparaissent.}
+  \vf{Les franges viennent de collisions entre les électrons.}
+  \vf{On peut prévoir où arrivera un électron précis.}
+\end{itemize}
+
+\bloc{Atelier Python}
+\begin{atelier}
+Lance le programme \texttt{python/ateliers/atelier\_03.py} :
+\lstinputlisting{python/ateliers/atelier_03.py}
+\textbf{À toi :} Change \texttt{n} (essaie 10, 200, 20\,000) : à partir de combien d'électrons devine-t-on les franges ? Change le $5$ de la formule : que devient l'écart entre les franges ?
+\end{atelier}
+
+\prof{%
+Durée : 10 min billes/ondes, 15 min animation interférences, 20 min électrons un par un, 10 min discussion. \par
+\textbf{Point central :} insister sur la différence entre \emph{résultat de mesure} (un point) et \emph{ce qu'on calcule} (une amplitude). Éviter de présenter une interprétation comme un fait. \par
+Question à poser : « Si je ferme une fente, que se passe-t-il ? » (les franges disparaissent : on obtient une seule bande large).}
+\profreponses{Billes : 2 bandes. Ondes : franges. Électrons un par un : points individuels, franges qui émergent. Détecteur de chemin : plus de franges.}
+\profreponses{\textbf{Exercices.} 1) Plus de franges fines : une seule bande large. 2) Presque aucun : les chemins s'annulent. 3) Chaque détection est un point ; la répartition de nombreux points suit les probabilités des interférences. 4) $\lambda=6{,}6\times10^{-34}/4\approx1{,}7\times10^{-34}$ m, infiniment plus petit que tout détail observable. \textbf{V/F :} F, V, F, F.\par Déroulé conseillé d'une séance d'une heure : cours ($\approx40$ min), exercices et vrai/faux ($\approx10$ min), atelier Python ($\approx10$ min).}

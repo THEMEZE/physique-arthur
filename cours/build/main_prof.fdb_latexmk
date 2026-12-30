@@ -1,0 +1,33 @@
+# Fdb version 4
+["xdvipdfmx"] 0 "cours/build/main_prof.xdv" "cours/build/main_prof.pdf" "cours/build/main_prof" 0 -1
+  "cours/build/main_prof.xdv" 0 -1 0 "xelatex"
+  (generated)
+  "cours/build/main_prof.pdf"
+  (rewritten before read)
+["xelatex"] 1798657346.82999 "cours/main_prof.tex" "cours/build/main_prof.xdv" "main_prof" 1798657347.34424 2
+  "/usr/local/texlive/2024/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
+  "/usr/local/texlive/2024/texmf-dist/tex/generic/iftex/iftex.sty" 1734129479 7984 7dbb9280f03c0a315425f1b4f35d43ee ""
+  "/usr/local/texlive/2024/texmf-dist/tex/latex/base/article.cls" 1738182759 20144 63d8bacaf52e5abf4db3bc322373e1d4 ""
+  "/usr/local/texlive/2024/texmf-dist/tex/latex/base/fontenc.sty" 1738182759 5275 0d62fb62162c7ab056e941ef18c5076d ""
+  "/usr/local/texlive/2024/texmf-dist/tex/latex/base/size11.clo" 1738182759 8464 e73911cdcc738e82d6adccd28e654bb1 ""
+  "/usr/local/texlive/2024/texmf-dist/tex/latex/etoolbox/etoolbox.sty" 1601931149 46845 3b58f70c6e861a13d927bff09d35ecbc ""
+  "/usr/local/texlive/2024/texmf-dist/tex/latex/fontspec/fontspec-xetex.sty" 1715459803 164981 148a15871e0e3c3101b8203733535af2 ""
+  "/usr/local/texlive/2024/texmf-dist/tex/latex/fontspec/fontspec.cfg" 1532898934 549 c4adac819276241fea8eb79c5ab7b99e ""
+  "/usr/local/texlive/2024/texmf-dist/tex/latex/fontspec/fontspec.sty" 1715459803 3755 4872b99d810c024f9c09bb1c62ffee3b ""
+  "/usr/local/texlive/2024/texmf-dist/tex/latex/l3backend/l3backend-xetex.def" 1716410060 31593 96a7f07a08af85a2bbfee2e0a9cdbb50 ""
+  "/usr/local/texlive/2024/texmf-dist/tex/latex/l3kernel/expl3.sty" 1738271527 6565 f51d809db6193fae7b06c1bc26ca8f75 ""
+  "/usr/local/texlive/2024/texmf-dist/tex/latex/l3packages/xparse/xparse.sty" 1724879202 9783 ab4bee47700c04aadedb8da27591b0ab ""
+  "/usr/local/texlive/2024/texmf-dist/tex/latex/polyglossia/gloss-french.ldf" 1738361565 19095 ec4509c28cbf16321e91dc2e3a86bfd8 ""
+  "/usr/local/texlive/2024/texmf-dist/tex/latex/polyglossia/gloss-latex.ldf" 1738361565 965 b87f5d90da9ae322732c2f38762d0ba0 ""
+  "/usr/local/texlive/2024/texmf-dist/tex/latex/polyglossia/polyglossia.sty" 1738361565 62759 49291ce0d24a6fce6ac84ff6deec2987 ""
+  "/usr/local/texlive/2024/texmf-dist/web2c/texmf.cnf" 1727217670 42021 a58d36c7ede3d2fc9f93da62d691ddff ""
+  "/usr/local/texlive/2024/texmf-var/web2c/xetex/xelatex.fmt" 1744957799 5905749 b787e603998aee59214dd79b588a3332 ""
+  "/usr/local/texlive/2024/texmf.cnf" 1710266656 577 e590dabc9e28c5b61546e15f63eebcdf ""
+  "cours/build/main_prof.aux" 1798657346.82951 32 3985256e7290058c681f74d7a3565a19 "xelatex"
+  "cours/main_prof.tex" 1798657304.62867 1123 d82631409d4365a62559fa64490d7671 ""
+  "cours/preambule.tex" 1797923605 5739 1c3d12c3b601a860e5e3671515c8539c ""
+  (generated)
+  "cours/build/main_prof.aux"
+  "cours/build/main_prof.log"
+  "cours/build/main_prof.xdv"
+  (rewritten before read)

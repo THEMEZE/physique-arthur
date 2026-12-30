@@ -1,0 +1,151 @@
+\seance{3}{L’effet photoélectrique}{Pourquoi une lumière très intense peut-elle ne rien arracher, alors qu’une faible lumière bleue y parvient ?}
+
+\begin{objectifs}
+\item décrire les observations de Lenard et de Millikan
+\item montrer que le modèle ondulatoire classique ne les explique pas
+\item utiliser $K_{\max} = hf - \varphi$ et la fréquence seuil
+\end{objectifs}
+
+\etape{La question}{question}
+
+On éclaire une plaque de métal avec de la lumière. \textbf{Des électrons sont-ils éjectés ?} Et que change-t-on en modifiant l’\textbf{intensité}, ou la \textbf{couleur} de la lumière ? Écris tes deux prédictions avant de poursuivre.
+
+\etape{L’expérience}{experience}
+\textbf{Hertz (1887), Lenard (1902), Millikan (1914–1916)}\par
+
+Hertz remarque que les étincelles jaillissent plus facilement quand la lumière ultraviolette éclaire ses électrodes. Lenard étudie le phénomène dans un tube à vide : une plaque métallique éclairée émet des électrons, collectés par une seconde électrode. En appliquant une tension \textbf{retardatrice} $V$, on mesure l’énergie cinétique maximale des électrons éjectés : la tension $V_0$ qui annule le courant vérifie $eV_0 = K_{\max}$.
+
+Millikan, d’abord sceptique, reprend les mesures avec un grand soin : il les trouve conformes à l’équation d’Einstein et en tire la valeur de $h$.
+
+\etape{Ce que prédit la physique classique}{classique}
+
+Si la lumière est une \textbf{onde} qui apporte son énergie de façon continue à la surface, alors :
+
+\begin{itemize}
+\item une lumière plus \textbf{intense} transporte plus d’énergie et doit éjecter des électrons \textbf{plus rapides} ;
+\item toute \textbf{fréquence} doit marcher, pourvu qu’on attende assez longtemps pour que l’électron accumule l’énergie $\varphi$ qui l’arrache ;
+\item il doit exister un \textbf{délai} pour une lumière faible.
+\end{itemize}
+
+\begin{maths}{2}{Quel délai classique ?}
+Un électron « capte » l’énergie sur une surface atomique de l’ordre de $\sigma \approx \pi(0{,}1\ \text{nm})^2$. Avec une intensité de $10^{-3}\ \text{W/m}^2$, la puissance reçue est $P = I\sigma \approx 3\times10^{-23}\ \text{W}$ ; pour accumuler $\varphi = 2{,}3\ \text{eV} = 3{,}7\times10^{-19}\ \text{J}$, il faudrait $t = \varphi/P \approx 10^{4}\ \text{s}$, soit plusieurs heures.
+\end{maths}
+
+\etape{Ce qu’on observe}{observation}
+
+Les observations sont \textbf{toutes} contraires :
+
+\begin{itemize}
+\item il existe une \textbf{fréquence seuil} $f_0$, propre à chaque métal : en dessous, \textbf{aucun} électron, même avec une lumière très intense ;
+\item au-dessus du seuil, l’énergie cinétique maximale ne dépend \textbf{que de la fréquence}, pas de l’intensité ;
+\item le \textbf{nombre} d’électrons est proportionnel à l’intensité ;
+\item l’émission est \textbf{quasi instantanée} (moins de $10^{-9}$ s), même pour une lumière très faible.
+\end{itemize}
+
+\etape{Pourquoi c’est un problème}{probleme}
+
+Aucun de ces faits n’est compris par le modèle ondulatoire continu. La difficulté n’est pas d’expliquer qu’il y ait un courant, mais le \textbf{seuil en fréquence} et l’\textbf{indépendance} de $K_{\max}$ vis-à-vis de l’intensité.
+
+\etape{La nouvelle idée}{idee}
+
+Einstein (1905) propose que la lumière échange son énergie par \textbf{quanta} $E = hf$ (plus tard appelés photons). Un photon cède \textbf{toute} son énergie à \textbf{un seul} électron. Si $hf$ est inférieur au travail d’extraction $\varphi$ du métal, rien ne se passe ; sinon, l’électron emporte le reste. L’intensité ne fait que changer le \textbf{nombre} de photons.
+
+Cette idée vaut à Einstein le prix Nobel de physique en 1921.
+
+\begin{maths}{2}{L’équation d’Einstein}
+$$K_{\max} = hf - \varphi, \qquad f_0 = \frac{\varphi}{h}, \qquad V_0 = \frac{K_{\max}}{e} = \frac{h}{e}\,(f - f_0).$$
+Le tracé de $V_0$ en fonction de $f$ est une \textbf{droite de pente $h/e$} : c’est ainsi que Millikan a mesuré $h$.
+\end{maths}
+
+\etape{À toi de jouer}{app}
+
+\begin{labo}{Effet photoélectrique}{apps/photoelectrique.html\#mat=Zn\&nm=400\&I=1}
+1) Zinc, 400 nm : des électrons sont-ils émis ? Monte l’intensité à 10 : et maintenant ? 2) Descends à 250 nm : que se passe-t-il ? 3) Dans l’onglet « Énergie max et fréquence », trouve la fréquence seuil. 4) Change de métal : le seuil change-t-il ? 5) Fais un balayage de mesures et estime la pente de la droite.
+
+\end{labo}
+
+\etape{Classique et quantique}{comparaison}
+
+\begin{center}\small\renewcommand{\arraystretch}{1.35}\begin{tabularx}{\textwidth}{XXX}\toprule
+\textbf{Observation} & \textbf{Onde classique} & \textbf{Photons (Einstein)}\\\midrule
+Fréquence seuil & pas de seuil & $hf < \varphi$ : aucun électron\\
+Énergie max vs intensité & croît avec l’intensité & indépendante de l’intensité\\
+Énergie max vs fréquence & indépendante de $f$ & $K = hf - \varphi$\\
+Délai d’émission & heures pour une lumière faible & quasi instantané\\\bottomrule\end{tabularx}\end{center}
+
+\etape{Pour vérifier ta compréhension}{texte}
+
+\begin{qpdf}{1}{Découverte}{Prédiction}
+Une lumière rouge très intense éclaire du zinc (seuil dans l’ultraviolet). Des électrons sont-ils éjectés ?
+\begin{enumerate}[label=\Alph*.,nosep,leftmargin=*]
+\item Oui, car elle est très intense
+\item Non, quelle que soit l’intensité
+\item Oui, mais après un long délai
+\item Oui, mais très lents
+\end{enumerate}
+\end{qpdf}
+
+\corrige{Réponse B — Chaque photon rouge a $hf < \varphi$ ; il ne peut pas arracher un électron, même si l’on en envoie énormément.}
+
+\begin{qpdf}{2}{Découverte}{QCM}
+Que fait l’intensité lumineuse au-dessus du seuil ?
+\begin{enumerate}[label=\Alph*.,nosep,leftmargin=*]
+\item Elle change l’énergie de chaque électron
+\item Elle change le nombre d’électrons émis
+\item Elle change la fréquence seuil
+\item Elle ne change rien
+\end{enumerate}
+\end{qpdf}
+
+\corrige{Réponse B — Plus de photons, donc plus d’électrons émis par seconde.}
+
+\begin{qpdf}{3}{Compréhension}{QCM}
+Le travail d’extraction du sodium vaut 2,3 eV. Quelle est l’énergie cinétique maximale pour un photon de 3,1 eV ?
+\begin{enumerate}[label=\Alph*.,nosep,leftmargin=*]
+\item 0,8 eV
+\item 3,1 eV
+\item 5,4 eV
+\item 2,3 eV
+\end{enumerate}
+\end{qpdf}
+
+\corrige{Réponse A — $K_{\max} = 3{,}1 - 2{,}3 = 0{,}8$ eV.}
+
+\begin{qpdf}{4}{Compréhension}{Question piège}
+Quelle courbe permet de mesurer la constante de Planck ?
+\begin{enumerate}[label=\Alph*.,nosep,leftmargin=*]
+\item Le courant en fonction de l’intensité
+\item Le potentiel d’arrêt en fonction de la fréquence
+\item Le nombre de photons en fonction du temps
+\item La température en fonction de la longueur d’onde
+\end{enumerate}
+\end{qpdf}
+
+\corrige{Réponse B — $V_0 = (h/e)(f - f_0)$ : la pente vaut $h/e$.}
+
+\begin{qpdf}{5}{Approfondissement}{Question ouverte}
+Pourquoi l’effet photoélectrique ne prouve-t-il pas à lui seul que la lumière « est » faite de particules ?
+\vspace{2.2em}
+\end{qpdf}
+
+\corrige{Il montre que les \textbf{échanges d’énergie} entre lumière et matière sont quantifiés. Un traitement où seule la matière est quantifiée et la lumière reste une onde classique peut aussi l’expliquer (modèle semi-classique). L’argument décisif en faveur des photons vient plus tard, par exemple avec les corrélations de photons (Grangier, Roger, Aspect 1986) et l’effet Compton.}
+
+\etape{Atelier Python}{texte}
+Énergie d’un photon selon sa couleur : compare avec le travail d’extraction du zinc (4,3 eV).
+\lstinputlisting{python/ateliers/atelier_02.py}
+
+\etape{À faire à la maison}{texte}
+
+\textbf{Fréquence ou intensité ?}\par
+Prépare un tableau de ce qu’on attend pour un métal de seuil 4,3 eV éclairé par : une LED rouge, un laser vert, une lampe UV. Explique pourquoi la puissance de la lampe n’y change rien au seuil.
+
+\begin{synthese}
+\item un seuil en fréquence existe et dépend du métal
+\item l’énergie maximale des électrons ne dépend pas de l’intensité
+\item la lumière échange son énergie par quanta $E = hf$
+\item $K_{\max} = hf - \varphi$ ; la pente de $V_0(f)$ vaut $h/e$
+\end{synthese}
+
+\begin{notprof}
+Attention à ne pas prétendre que l’effet photoélectrique « prouve » le photon ; voir la question ouverte. Valeurs de $\varphi$ approximatives (état de surface). L’animation du tube est illustrative (rendement exagéré), les courbes suivent le modèle d’Einstein.
+\end{notprof}

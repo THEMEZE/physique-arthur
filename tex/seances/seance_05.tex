@@ -1,0 +1,73 @@
+\seance{5}{Les états quantiques}{Pourquoi le monde quantique est-il probabiliste ?}
+
+\bloc{1. Un système à deux états}
+Beaucoup de systèmes quantiques n'ont, pour ce qui nous intéresse, que \emph{deux} possibilités : un atome dans son niveau fondamental ou excité, un photon polarisé verticalement ou horizontalement, le « spin » d'un électron vers le haut ou vers le bas. On note ces états $|0\rangle$ et $|1\rangle$.
+
+En physique classique, une pièce est soit pile, soit face. En physique quantique, le système peut être dans une \textbf{superposition} :
+\[ |\psi\rangle = a\,|0\rangle + b\,|1\rangle,\qquad |a|^2+|b|^2=1 \]
+Les nombres $|a|^2$ et $|b|^2$ sont les \textbf{probabilités} d'obtenir 0 ou 1 quand on mesure.
+
+\bloc{2. La mesure donne toujours \emph{une} réponse}
+Même si le système est en superposition, la mesure ne donne jamais « un peu des deux » : elle donne 0 \emph{ou} 1, au hasard, avec les probabilités prévues. Si on répète la mesure sur plein de systèmes préparés de la même façon, on retrouve les probabilités.
+\figpy{mesures_qubit}{\textwidth}
+Avec peu de mesures, le résultat fluctue ; avec beaucoup, il s'approche de la probabilité théorique (ici $30\,\%$ pour $|1\rangle$).
+
+\begin{experience}[Expérience : le hasard et les grands nombres]
+Avec un dé, appelle « état $|1\rangle$ » les résultats 1 ou 2, et « état $|0\rangle$ » les résultats 3 à 6. La probabilité de $|1\rangle$ est $1/3$. Lance le dé 10 fois, puis 60 fois (note chaque résultat), puis compare la fréquence observée de $|1\rangle$ avec $1/3$. Que remarques-tu quand on multiplie les lancers ?
+\end{experience}
+
+\bloc{3. L'état évolue avec le temps\ldots{} de façon prévisible}
+L'état d'un système quantique évolue, entre deux mesures, selon des équations très précises (l'équation de Schrödinger). Ici, un système soumis à une perturbation voit sa probabilité d'être en $|1\rangle$ osciller :
+\animation{deux_niveaux}{29}{8}{0.88\textwidth}{last}
+Ce qui est incertain, ce n'est donc pas l'évolution de l'état, mais le résultat d'une mesure.
+
+\bloc{4. Le principe d'incertitude}
+On ne peut pas connaître en même temps avec une précision parfaite la position et la vitesse (précisément la quantité de mouvement $p=mv$) d'une particule :
+\[ \Delta x\cdot\Delta p \ge \frac{\hbar}{2},\qquad \hbar=\frac{h}{2\pi}\approx1{,}05\times10^{-34}\ \text{J·s}. \]
+Ce n'est \textbf{pas} un défaut de nos appareils : c'est une propriété de la nature, liée à son caractère ondulatoire. Une onde très localisée (un petit paquet) est faite de nombreuses longueurs d'onde différentes.
+
+\begin{attention}
+\textbf{Le chat de Schrödinger} est une expérience de pensée inventée pour \emph{critiquer} l'idée de superposition appliquée à un chat. Elle ne dit pas qu'un chat réel est mort et vivant en même temps ! Un objet grand et chaud interagit avec son environnement et perd très vite ses propriétés quantiques (\emph{décohérence}).
+\end{attention}
+
+\begin{retenir}
+\begin{itemize}
+  \item Un état quantique permet de calculer les \textbf{probabilités} de chaque résultat de mesure.
+  \item Une mesure donne \textbf{un seul} résultat, au hasard, selon ces probabilités.
+  \item On ne peut pas connaître parfaitement $x$ et $p$ : $\Delta x\,\Delta p\ge\hbar/2$.
+\end{itemize}
+\end{retenir}
+
+
+\bloc{Pour réviser : le vocabulaire}
+état quantique, superposition, mesure, probabilité, incertitude, décohérence.
+
+\bloc{Exercices}
+\begin{enumerate}
+  \item Un état a $|a|^2=0{,}64$. Que vaut $|b|^2$ ? Quelle est la probabilité de mesurer $1$ ?
+  \item On mesure $1\,000$ systèmes préparés ainsi. Combien de résultats « 1 » attend-on ? Sera-ce exactement ce nombre ?
+  \item Une pièce lancée tourne en l'air : est-elle « pile et face » à la fois ? En quoi est-ce différent d'une superposition quantique ?
+  \item Si l'on mesure la position d'une particule avec une grande précision, que devient la précision sur sa quantité de mouvement ?
+\end{enumerate}
+
+\bloc{Vrai ou faux ?}
+\begin{itemize}[label={},leftmargin=0pt]
+  \vf{Une mesure donne un mélange des deux résultats.}
+  \vf{Les probabilités de tous les résultats s'additionnent à 1.}
+  \vf{L'incertitude vient de la mauvaise qualité de nos instruments.}
+  \vf{Le chat de Schrödinger est réellement mort et vivant à la fois.}
+\end{itemize}
+
+\bloc{Atelier Python}
+\begin{atelier}
+Lance le programme \texttt{python/ateliers/atelier\_05.py} :
+\lstinputlisting{python/ateliers/atelier_05.py}
+\textbf{À toi :} Change \texttt{p1} (0.5, 0.9) puis relance. Que se passe-t-il avec seulement 10 mesures ? Combien de mesures faut-il pour être sûr de la probabilité à $1\,\%$ près ?
+\end{atelier}
+
+\prof{%
+Durée : 15 min superposition, 15 min mesures/probabilités, 10 min animation, 15 min incertitude, 5 min chat. \par
+\textbf{Évitez} « la particule est partout à la fois » ; préférez « l'état ne donne que des probabilités ». Introduire la notation de Dirac sans formalisme si c'est trop tôt : $|0\rangle,|1\rangle$ comme « noms » des deux états suffisent. \par
+Interprétations (Copenhague, Everett, Bohm\ldots) : à mentionner honnêtement comme un débat ouvert, sans trancher.}
+\profreponses{Avec 10 lancers, la fréquence fluctue beaucoup ; avec 60 ou davantage, elle se rapproche de $1/3$ : c'est la loi des grands nombres. (Pour aller plus vite : simuler 10 000 lancers en Python avec \texttt{numpy.random}.)}
+\profreponses{\textbf{Exercices.} 1) $|b|^2=0{,}36$ : $36\,\%$. 2) Environ $360$, avec un écart typique d'une quinzaine. 3) La pièce a un état précis mais inconnu ; la superposition quantique produit des interférences impossibles autrement. 4) Elle devient très mauvaise : $\Delta p$ grandit. \textbf{V/F :} F, V, F, F.\par Déroulé conseillé d'une séance d'une heure : cours ($\approx40$ min), exercices et vrai/faux ($\approx10$ min), atelier Python ($\approx10$ min).}

@@ -1,0 +1,7 @@
+\begin{tikzpicture}
+  \draw[-{Stealth},ultra thick,gris] (0,0)--(14.2,0);
+  \foreach \x/\t/\d/\p in {0.3/{Big Bang}/{$t=0$}/above, 2.3/{noyaux légers}/{3 min}/below, 5.0/{premiers atomes}/{380\,000 ans}/above,
+                           7.8/{premières étoiles}/{$\sim$ 200 millions d'ans}/below, 10.6/{galaxies}/{$\sim$ 1 milliard d'ans}/above, 13.4/{aujourd'hui}/{13,8 milliards d'ans}/below} {
+    \fill[orange] (\x,0) circle (3pt);
+    \node[\p=4pt,etiquette] at (\x,0) {\textbf{\t}\\ \d};}
+\end{tikzpicture}

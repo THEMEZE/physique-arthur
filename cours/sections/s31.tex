@@ -1,0 +1,126 @@
+\seance{30}{Poincaré, spin, bosons et fermions — ce qu’est une particule}{Pourquoi y a-t-il exactement deux sortes de particules — celles de la matière et celles des interactions — et d’où viennent les spins ?}
+
+\begin{objectifs}
+\item décrire les symétries de l’espace-temps (groupe de Poincaré) et leurs grandeurs conservées
+\item comprendre pourquoi une particule est caractérisée par une masse et un spin (classification de Wigner)
+\item relier fermions et matière, bosons et interactions, et situer le graviton (spin 2)
+\end{objectifs}
+
+\etape{La question}{question}
+
+On a rencontré des particules de spin 0 (le Higgs), ½ (l’électron), 1 (le photon). \textbf{Peut-on avoir un spin de 0,3 ? de 5/2 ? de 2 ?} Et pourquoi la matière (électrons, quarks) est-elle faite de spin ½ alors que les forces passent par des spins entiers ? Écris une hypothèse.
+
+\etape{L’expérience}{experience}
+\textbf{Quatre faits expérimentaux}\par
+
+(1) \textbf{Stern–Gerlach} (1922) : le spin de l’électron prend deux valeurs, jamais un continuum. (2) \textbf{Pauli (1925)} : deux électrons ne peuvent pas occuper le même état ; sans cela, tous les électrons d’un atome seraient dans l’état de plus basse énergie : pas de chimie. (3) \textbf{Lasers et condensats de Bose–Einstein} (1995, Cornell, Wieman, Ketterle) : des milliers de photons ou d’atomes de spin entier \textbf{s’accumulent} dans le même état. (4) \textbf{Ondes gravitationnelles} (2015) : elles ont une structure de \textbf{spin 2} (deux polarisations à 45°).
+
+\etape{Ce que prédit la physique classique}{classique}
+
+En physique classique, un corps tournant peut avoir n’importe quel moment cinétique, et il n’y a rien de tel que « deux sortes de particules ». Des particules identiques peuvent toujours se trouver dans le même état si l’on le souhaite, et rien n’oppose matière et interaction.
+
+\etape{Ce qu’on observe}{observation}
+
+Toutes les particules \textbf{élémentaires} connues ont un spin $0$, $\tfrac12$ ou $1$ ; les \textbf{fermions} (spin ½) font la matière (quarks, électrons, neutrinos), les \textbf{bosons de spin 1} (photon, gluons, W, Z) transmettent les interactions, et le \textbf{Higgs} (spin 0) est unique. On ne connaît aucune particule élémentaire de spin 3/2 ou 2 (des états \textbf{composites} comme $\Delta$ ou $\Omega$$^{-}$ ont un spin 3/2).
+
+\etape{Pourquoi c’est un problème}{probleme}
+
+Pourquoi ces valeurs seulement ? Pourquoi demi-entier $\Longrightarrow$ exclusion de Pauli, entier $\Longrightarrow$ accumulation ? Où est la gravitation dans cette classification ?
+
+\etape{La nouvelle idée}{idee}
+\textbf{Les symétries de l’espace-temps (groupe de Poincaré)}\par
+
+Les lois de la physique sont les mêmes \textbf{partout} (4 translations : une dans le temps, trois dans l’espace), \textbf{dans toutes les directions} (3 rotations) et \textbf{dans tous les référentiels galiléens} (3 « boosts » : changements de vitesse). Ces \textbf{10 symétries} forment le \textbf{groupe de Poincaré}. Selon Noether, elles donnent 10 grandeurs conservées : énergie, 3 composantes de quantité de mouvement, 3 de moment cinétique, 3 pour le boost.
+
+\textbf{Wigner (1939)} : une particule élémentaire, c’est une façon \textbf{irréductible} de réaliser ces symétries. Elle est entièrement caractérisée par \textbf{deux nombres} : sa \textbf{masse} $m$ et son \textbf{spin} $s$ (0, ½, 1, 3/2, 2\ldots{}). Le spin n’est donc pas un détail : il est la façon dont la particule \textbf{se transforme par rotation}. Le \textbf{théorème spin-statistique} (Pauli, 1940) montre qu’en relativité, les spins \textbf{demi-entiers} sont des \textbf{fermions} et les spins \textbf{entiers} des \textbf{bosons}. \textbf{Les fermions} (spin ½) peuvent \textbf{former des structures} (atomes, solides) parce qu’ils s’excluent ; \textbf{les bosons} (spin 1) peuvent \textbf{se superposer} en un champ classique, comme une onde électromagnétique ou le champ de Higgs.
+
+Les interactions sont portées par des champs \textbf{de spin 1}, parce que l’invariance de jauge (symétrie locale) exige un champ vectoriel. La \textbf{gravitation} est différente : un champ sans masse qui se couple à toute énergie ne peut avoir que le \textbf{spin 2} (Weinberg, 1964–65) : c’est le \textbf{graviton}, à ce jour \textbf{hypothétique}.
+
+\begin{maths}{2}{Les états de spin}
+Un spin $s$ a $2s + 1$ états : $s = \tfrac12$ $\to$ 2 (haut, bas) ; $s = 1$ $\to$ 3 ; $s = 2$ $\to$ 5. \textbf{Exception} : une particule \textbf{sans masse} (photon, graviton) n’a que \textbf{deux} états de polarisation (hélicités $\pm s$) : le photon a 2 polarisations, le graviton 2.
+\end{maths}
+
+\begin{maths}{3}{Les 10 générateurs et leurs invariants}
+Générateurs : $P^\mu$ (4 translations) et $J^{\mu\nu}$ (6 : rotations et boosts). Invariants de Casimir : $P^\mu P_\mu = m^2c^2$ et le carré du vecteur de Pauli–Lubanski $W^\mu W_\mu = -m^2c^2\,\hbar^2 s(s+1)$ pour $m > 0$.
+\end{maths}
+
+\begin{maths}{4}{Le « petit groupe »}
+On classe les représentations par le sous-groupe qui laisse invariante l’impulsion : $SO(3)$ pour $m > 0$ (d’où les spins $s \in \tfrac12\mathbb{N}$ et $2s+1$ états) ; $ISO(2)$ pour $m = 0$ (d’où l’hélicité $\pm s$ : 2 états). Les représentations de $SU(2)$ (revêtement double de $SO(3)$) expliquent les spins demi-entiers.
+\end{maths}
+
+\etape{Attention aux raccourcis}{attention}
+
+Ne pas confondre \textbf{spin} et \textbf{rotation sur soi-même} (voir séance 13). Un \textbf{boson} n’est pas « une force » : un photon virtuel dans un diagramme n’est pas observé. Et \textbf{fermion = matière} est une règle générale, pas un théorème : les \textbf{mésons} (quark + antiquark) sont des \textbf{bosons} faits de fermions ; l’hélium 4 est un boson. Le \textbf{graviton} n’a jamais été détecté et il n’est pas certain que la gravitation s’exprime par une particule à toute échelle.
+
+\etape{À toi de jouer}{app}
+
+\begin{labo}{Le modèle standard classé par spin}{apps/symetries.html\#tab=modele}
+1) Clique sur chaque particule : est-ce un fermion ou un boson ? Quel est son rôle ? 2) Combien de fermions ? de bosons ? 3) Où manque le spin 2 ?
+
+\end{labo}
+
+\etape{À toi de jouer}{app}
+
+\begin{labo}{Carte d’identité des particules}{apps/feynman.html\#tab=carte}
+Compare la masse, la charge et le spin du proton, du pion, du photon et du neutrino : lesquelles sont des fermions ? lesquelles des bosons ?
+
+\end{labo}
+
+\etape{Classique et quantique}{comparaison}
+
+\begin{center}\small\renewcommand{\arraystretch}{1.35}\begin{tabularx}{\textwidth}{XXXX}\toprule
+\textbf{Spin} & \textbf{Statistique} & \textbf{Exemples} & \textbf{Rôle}\\\midrule
+0 & boson & Higgs, pion (composite) & masse (Higgs)\\
+1/2 & fermion & électron, quarks, neutrinos & matière\\
+1 & boson & photon, gluons, W, Z & interactions\\
+3/2 & fermion & $\Delta$, $\Omega$$^{-}$ (composites) ; gravitino (hypothétique) & —\\
+2 & boson & graviton (hypothétique), onde gravitationnelle & gravitation\\\bottomrule\end{tabularx}\end{center}
+
+\etape{Pour vérifier ta compréhension}{texte}
+
+\begin{qpdf}{1}{Découverte}{Prédiction}
+Combien d’états de spin possède une particule de masse non nulle de spin 1 ?
+\begin{enumerate}[label=\Alph*.,nosep,leftmargin=*]
+\item 1
+\item 2
+\item 3
+\item 5
+\end{enumerate}
+\end{qpdf}
+
+\begin{qpdf}{2}{Compréhension}{QCM}
+Pourquoi dit-on que les spins sont « imposés » par les symétries de l’espace-temps ?
+\begin{enumerate}[label=\Alph*.,nosep,leftmargin=*]
+\item Parce que le spin décrit la manière dont la particule se transforme par rotation, ce que la symétrie de rotation permet de classer
+\item Parce que le spin est le moment cinétique de rotation de l’électron
+\item Parce que le spin dépend de la température
+\item Parce que le spin est un nombre choisi au hasard
+\end{enumerate}
+\end{qpdf}
+
+\begin{qpdf}{3}{Compréhension}{Question piège}
+« Tous les fermions sont des particules de matière et tous les bosons des porteurs de force. » Quelle nuance ?
+\begin{enumerate}[label=\Alph*.,nosep,leftmargin=*]
+\item Aucune, c’est exact
+\item C’est la règle pour les particules élémentaires ; mais des composites suivent la statistique de leurs spins (méson = boson, hélium 4 = boson) et le Higgs n’est pas un porteur de force
+\item C’est faux pour tous les fermions
+\item C’est faux pour les photons
+\end{enumerate}
+\end{qpdf}
+
+\begin{qpdf}{4}{Approfondissement}{Question ouverte}
+Pourquoi le photon n’a-t-il que 2 états de polarisation alors qu’un spin 1 massif en a 3 ?
+\vspace{2.2em}
+\end{qpdf}
+
+\etape{À faire à la maison}{texte}
+
+\textbf{Compter les états}\par
+Pour un électron, un photon, un W (massif) et un graviton hypothétique, donne le spin et le nombre d’états. Un atome d’hélium 4 est-il un boson ou un fermion ? Et l’hélium 3 ?
+
+\begin{synthese}
+\item les lois sont invariantes par 10 symétries de l’espace-temps (groupe de Poincaré) ; Noether en tire 10 grandeurs conservées
+\item Wigner : une particule élémentaire = une masse + un spin
+\item spin demi-entier : fermion (Pauli, matière) ; spin entier : boson (interaction, Higgs)
+\item le graviton, spin 2 sans masse, serait le porteur de la gravitation (hypothétique)
+\end{synthese}

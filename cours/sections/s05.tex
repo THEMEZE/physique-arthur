@@ -1,0 +1,138 @@
+\seance{7}{Pourquoi les électrons ne tournent-ils pas comme des planètes ?}{Si l’électron n’a pas d’orbite, que dessinent les « nuages » des orbitales ?}
+
+\begin{objectifs}
+\item distinguer trajectoire classique et état quantique
+\item interpréter $|\psi|^2$ comme densité de probabilité de présence
+\item reconnaître les orbitales s, p et d et comprendre pourquoi les orbites circulaires sont trompeuses
+\end{objectifs}
+
+\etape{La question}{question}
+
+C’est la question que tu avais posée : \textbf{pourquoi dessine-t-on des orbites circulaires alors qu’on parle de nuages ?} Une réponse en trois idées t’attend. Avant de la lire, essaie d’expliquer ce que tu crois que représente un « nuage d’électron ».
+
+\etape{L’expérience}{experience}
+\textbf{Que mesure-t-on exactement ?}\par
+
+On ne « voit » pas un électron tourner. Ce qu’on peut faire, c’est \textbf{mesurer sa position} : on place des détecteurs ou on diffuse des rayons X ou des électrons sur un grand nombre d’atomes identiques et on regroupe tous les résultats. Chaque mesure donne \textbf{un point} ; l’ensemble des points forme une distribution.
+
+Le même résultat sort de mesures répétées sur le même atome préparé de la même façon : les points ne se répètent pas, mais leur \textbf{répartition} est toujours la même.
+
+\etape{Ce que prédit la physique classique}{classique}
+
+Pour la physique classique, un électron a à chaque instant une position et une vitesse bien définies ; il suit une \textbf{trajectoire}. Si les atomes sont tous préparés pareils, ils devraient donner des trajectoires identiques, donc des mesures de position \textbf{identiques} à un instant donné.
+
+Pour un électron lié à un noyau, cela prédit un cercle ou une ellipse, de rayon dépendant de l’énergie.
+
+\etape{Ce qu’on observe}{observation}
+
+Les mesures de position donnent des \textbf{résultats différents} d’un atome à l’autre, avec une répartition très précise : par exemple, dans l’état fondamental, la probabilité est maximale près du noyau (densité), mais la probabilité d’être à la distance $r$ présente un maximum à $r = a_0$. L’atome d’hydrogène a une \textbf{forme} : sphérique dans l’état 1s, avec des \textbf{lobes} pour les états p, etc.
+
+\etape{Pourquoi c’est un problème}{probleme}
+
+Un cercle ne peut pas rendre compte de cette distribution : les résultats ne sont pas identiques ; la répartition n’est pas circulaire ; et dans l’état fondamental le moment cinétique est \textbf{nul} ($l = 0$), alors qu’un électron qui tourne en a un. Il faut abandonner l’idée de trajectoire.
+
+\etape{La nouvelle idée}{idee}
+
+L’électron est décrit par une \textbf{fonction d’onde} $\psi(\vec r)$, solution de l’équation de Schrödinger. La \textbf{règle de Born} donne la \textbf{densité de probabilité} de le trouver autour du point $\vec r$ : $|\psi(\vec r)|^2$. Un état est caractérisé par trois nombres entiers $(n, l, m)$ :
+
+\begin{itemize}
+\item $n$ fixe l’énergie ;
+\item $l = 0, 1, 2, \dots$ fixe la forme ($s, p, d, \dots$) ;
+\item $m$ fixe l’orientation.
+\end{itemize}
+
+Les « nuages » que l’on dessine représentent $|\psi|^2$. Ce n’est \textbf{pas} un nuage matériel : c’est une carte de probabilités, qui n’a de sens qu’en regard d’une \textbf{mesure}.
+
+\begin{maths}{3}{Fonction d’onde de l’état fondamental}
+$$\psi_{100}(r) = \frac{1}{\sqrt{\pi a_0^3}}\,e^{-r/a_0}, \qquad |\psi|^2 = \frac{1}{\pi a_0^3}\,e^{-2r/a_0}.$$
+La probabilité de trouver l’électron entre $r$ et $r + dr$ est $P(r)\,dr = 4\pi r^2|\psi|^2\,dr$ : elle présente un maximum à $r = a_0$.
+\end{maths}
+
+\begin{maths}{4}{Pourquoi l’atome a-t-il cette taille ? (argument d’incertitude)}
+Si l’on confine l’électron dans une région de taille $a$, l’incertitude sur sa quantité de mouvement vaut au moins $\hbar/a$, donc son énergie cinétique est de l’ordre de $\hbar^2/(2ma^2)$. L’énergie totale $E(a) \approx \dfrac{\hbar^2}{2ma^2} - \dfrac{e^2}{4\pi\varepsilon_0 a}$ est minimale pour $a = a_0$ avec $E_{\min} = -13{,}6\ \text{eV}$. L’atome ne s’effondre pas car \textbf{resserrer l’électron coûte de l’énergie cinétique}.
+\end{maths}
+
+\etape{Attention aux raccourcis}{attention}
+
+\textbf{Pourquoi des orbites circulaires dans les manuels ?} C’est le modèle de Bohr (1913) qui a popularisé cette image ; elle est utile pour \textbf{ranger les énergies} mais fausse pour la position. L’orbitale 1s est sphérique avec un moment cinétique nul ; l’électron n’est pas « sur » une sphère, et le « nuage » n’est pas fait de matière étalée : chaque mesure donne \textbf{un point}.
+
+\begin{center}\animategraphics[loop,autoplay,controls,poster=last,width=0.95\textwidth]{4}{python/exports/orbitale_2p/frame_}{0}{21}\\[1mm]{\footnotesize\color{grey}Animation (Acrobat Reader ou Okular) : mesures successives de la position de l’électron (orbitale 2p) : la forme apparaît point par point}\end{center}
+
+\begin{center}\includegraphics[width=0.85\textwidth]{python/exports/orbitales.png}\end{center}
+
+\begin{center}\small\emph{coupes des orbitales 1s, 2s, 2p, 3d}\end{center}
+
+\etape{À toi de jouer}{app}
+
+\begin{labo}{Orbitales de l’hydrogène en 3D}{apps/hydrogene.html\#tab=orb\&n=2\&orb=2pz}
+1) Choisis $n=2$, orbitale 2pz : combien de lobes ? Que remarques-tu sur leur signe (orange/bleu) ? 2) Diminue le nombre de mesures à 200 puis augmente-le : à quel moment la forme apparaît-elle ? 3) Règle « X \% » à 50 \% : que représente la région restante ? 4) Compare la 1s à la 2s : y a-t-il une sphère vide à l’intérieur ? 5) Regarde la courbe du bas : où est le rayon de Bohr ?
+
+\end{labo}
+
+\etape{Classique et quantique}{comparaison}
+
+\begin{center}\small\renewcommand{\arraystretch}{1.35}\begin{tabularx}{\textwidth}{XXX}\toprule
+\textbf{Notion} & \textbf{Trajectoire classique} & \textbf{État quantique}\\\midrule
+Position & définie à chaque instant & distribution $|\psi|^2$ ; un résultat par mesure\\
+Image & orbite circulaire ou elliptique & orbitale ($s$, $p$, $d$\ldots{})\\
+Moment cinétique de l’état fondamental & non nul & $l = 0$\\
+Stabilité & instable & stable (état de plus basse énergie)\\\bottomrule\end{tabularx}\end{center}
+
+\etape{Pour vérifier ta compréhension}{texte}
+
+\begin{qpdf}{1}{Découverte}{Prédiction}
+On mesure la position de l’électron d’un atome d’hydrogène dans l’état 1s, 1000 fois (atomes identiques). Que trouve-t-on ?
+\begin{enumerate}[label=\Alph*.,nosep,leftmargin=*]
+\item Toujours le même point
+\item Des points différents qui dessinent une boule dense près du noyau
+\item Un cercle parfait
+\item Uniquement le noyau
+\end{enumerate}
+\end{qpdf}
+
+\begin{qpdf}{2}{Découverte}{QCM}
+Que représente un « nuage d’électron » ?
+\begin{enumerate}[label=\Alph*.,nosep,leftmargin=*]
+\item Une matière étalée
+\item La densité de probabilité de présence $|\psi|^2$
+\item Une trajectoire rapide
+\item Un champ électrique
+\end{enumerate}
+\end{qpdf}
+
+\begin{qpdf}{3}{Compréhension}{QCM}
+Combien de lobes a une orbitale $2p_z$ ?
+\begin{enumerate}[label=\Alph*.,nosep,leftmargin=*]
+\item 1
+\item 2
+\item 3
+\item 4
+\end{enumerate}
+\end{qpdf}
+
+\begin{qpdf}{4}{Compréhension}{Question piège}
+Dans l’état fondamental de l’hydrogène, le moment cinétique orbital vaut\ldots{}
+\begin{enumerate}[label=\Alph*.,nosep,leftmargin=*]
+\item $\hbar$
+\item $0$
+\item $2\hbar$
+\item Cela n’a pas de sens
+\end{enumerate}
+\end{qpdf}
+
+\begin{qpdf}{5}{Approfondissement}{Question ouverte}
+Explique pourquoi l’argument d’incertitude empêche l’électron de tomber sur le noyau.
+\vspace{2.2em}
+\end{qpdf}
+
+\etape{À faire à la maison}{texte}
+
+\textbf{Mesure de position avec des dés}\par
+Prépare une cible circulaire et un jeu de fléchettes (ou des dés pour tirer $x$ et $y$) : place 200 points selon une loi donnée (plus de points au centre). Compare ensuite avec la boule de points de l’application.
+
+\begin{synthese}
+\item un état quantique n’est pas une trajectoire ; il donne des probabilités de résultats de mesure
+\item $|\psi|^2$ est la densité de probabilité de présence
+\item les orbitales s, p, d ont des formes caractéristiques ; l’état fondamental a $l = 0$
+\item les orbites circulaires de Bohr servent à classer les énergies mais ne décrivent pas la position
+\end{synthese}

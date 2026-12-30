@@ -1,0 +1,192 @@
+\seance{11}{Le spin et l’expérience de Stern–Gerlach}{Pourquoi un faisceau d’atomes se sépare-t-il en deux tas, et pas en une bande continue ?}
+
+\begin{objectifs}
+\item décrire l’expérience de Stern et Gerlach (1922) et ce que prédisait la physique classique
+\item comprendre que le spin 1/2 donne deux résultats selon n’importe quel axe
+\item introduire la notation $|\uparrow\rangle$, $|\downarrow\rangle$ et les superpositions
+\end{objectifs}
+
+\etape{La question}{question}
+
+Un petit aimant a une orientation quelconque. Si on envoie beaucoup de petits aimants dans un champ magnétique non uniforme, ils sont déviés plus ou moins selon leur orientation. \textbf{Quelle figure attends-tu sur l’écran d’arrivée ?} Dessine-la avant de lire.
+
+\etape{L’expérience}{experience}
+\textbf{Frankfurt, 1922}\par
+
+Otto Stern et Walther Gerlach chauffent de l’argent dans un four ; un faisceau d’atomes traverse un \textbf{champ magnétique fortement non uniforme}, puis se dépose sur une plaque de verre. La force sur un atome est $F_z = \mu_z\,\partial B_z/\partial z$ : elle dépend de la composante $\mu_z$ du moment magnétique de l’atome.
+
+\etape{Ce que prédit la physique classique}{classique}
+
+Les atomes sortent du four avec des orientations \textbf{aléatoires}, comme des aiguilles de boussole lancées dans toutes les directions. $\mu_z$ prend \textbf{toutes les valeurs} entre $-\mu$ et $+\mu$. On attend donc un \textbf{étalement continu} sur la plaque, une bande étalée.
+
+\etape{Ce qu’on observe}{observation}
+
+Stern et Gerlach observent \textbf{deux dépôts distincts}, séparés, au-dessus et en dessous du centre, et \textbf{aucun} entre les deux. Le résultat est quantifié : seules \textbf{deux} valeurs de $\mu_z$ sont obtenues.
+
+Remarque historique : à l’époque on y voyait la « quantisation spatiale » de Bohr–Sommerfeld. La bonne explication (spin de l’électron) date de 1925 (Uhlenbeck, Goudsmit) ; le moment cinétique orbital de l’électron externe de l’argent étant nul, c’est bien le \textbf{spin} qui dévie les atomes.
+
+\etape{Pourquoi c’est un problème}{probleme}
+
+Une distribution continue de moments magnétiques n’explique pas deux taches. Et, plus surprenant encore (séance suivante), cette quantification vaut \textbf{pour n’importe quelle direction} du champ : on obtient toujours deux résultats.
+
+\etape{La nouvelle idée}{idee}
+\textbf{Le spin 1/2}\par
+
+L’électron (et d’autres particules) possède un \textbf{moment cinétique intrinsèque}, le \textbf{spin}, de valeur $\hbar/2$. Mesuré le long d’un axe quelconque, il ne peut donner que \textbf{deux résultats} : $+\hbar/2$ (« haut ») ou $-\hbar/2$ (« bas »). On note les deux états $|\uparrow\rangle$ et $|\downarrow\rangle$ ; un état général est une \textbf{superposition} $\alpha|\uparrow\rangle + \beta|\downarrow\rangle$.
+
+\begin{maths}{3}{Notation de Dirac}
+$|\psi\rangle = \alpha|\uparrow\rangle + \beta|\downarrow\rangle$ avec $|\alpha|^2 + |\beta|^2 = 1$. Selon la règle de Born, $|\alpha|^2$ est la probabilité de mesurer « haut », $|\beta|^2$ celle de mesurer « bas ». L’état « haut selon $x$ » est $\frac{1}{\sqrt2}(|\uparrow\rangle + |\downarrow\rangle)$ : un état \textbf{déterminé} selon $x$ est une \textbf{superposition} selon $z$.
+\end{maths}
+
+\begin{maths}{4}{Matrices de Pauli et sphère de Bloch}
+On représente les états par des vecteurs de $\mathbb{C}^2$ et les mesures par les matrices
+$$\sigma_x = \begin{pmatrix}0&1\\1&0\end{pmatrix},\ \sigma_y = \begin{pmatrix}0&-i\\i&0\end{pmatrix},\ \sigma_z = \begin{pmatrix}1&0\\0&-1\end{pmatrix}.$$
+Mesurer le spin selon l’axe $\vec n$ revient à l’observable $\vec n\cdot\vec\sigma$ ; ses \textbf{valeurs propres} sont $\pm1$ (en unités de $\hbar/2$). Tout état pur correspond à un point de la \textbf{sphère de Bloch}.
+\end{maths}
+
+\etape{Un peu d’histoire}{histoire}
+\textbf{Mais l’atome d’argent est neutre ! Et le spin n’est pas une charge\ldots{}}\par
+
+\textbf{1. Neutre ne veut pas dire « sans aimant ».} La force de Lorentz $q\vec v\times\vec B$ est nulle pour un atome sans charge nette. Mais un atome peut être un \textbf{petit aimant} (un dipôle magnétique $\vec\mu$) : dans un champ \textbf{uniforme} les deux « pôles » sont tirés avec la même force en sens opposés (force totale nulle, il ne fait que s’orienter) ; dans un champ \textbf{non uniforme} les deux forces diffèrent et il reste $F_z = \mu_z\,\partial B_z/\partial z$. C’est ce qui dévie l’atome : environ 0,1 mm, comme dans l’expérience.
+
+\textbf{2. Qui porte ce moment magnétique ?} L’argent a 47 électrons : 46 sont \textbf{appariés} (spins opposés, moments qui s’annulent) et le dernier, dans l’orbitale 5s (moment orbital nul), a un \textbf{spin ½}. C’est \textbf{le spin de cet électron} qui fait la déviation. Le noyau d’argent a aussi un spin (½), mais son moment magnétique est environ \textbf{10 000 fois plus faible} : invisible ici.
+
+\textbf{3. Le spin est intrinsèque : une « carte d’identité ».} La \textbf{masse}, la \textbf{charge} et la \textbf{valeur du spin} sont des propriétés de l’\textbf{espèce} de particule : tous les électrons ont exactement $m_e$, $-e$ et spin $\tfrac12$. Ce qui change d’un électron à l’autre, c’est son \textbf{état} (position, vitesse, \textbf{direction} du spin). Un spin « haut » n’est ni une charge, ni une rotation qu’on pourrait accélérer : c’est un \textbf{moment cinétique intrinsèque}, qui existe même pour une particule ponctuelle, et qui se manifeste par un moment magnétique $\vec\mu = -g\dfrac{e}{2m}\vec S$.
+
+\begin{maths}{3}{Le lien entre spin et moment magnétique}
+$\mu_z = -g\,\mu_B\,m_s$ avec $m_s = \pm\tfrac12$, $g \approx 2{,}0023$ et $\mu_B = \dfrac{e\hbar}{2m_e} = 9{,}274\times10^{-24}\ \text{J/T}$.
+\end{maths}
+
+\etape{À toi de jouer}{app}
+
+\begin{labo}{Pourquoi un atome neutre est-il dévié ?}{apps/stern\_gerlach.html\#tab=why}
+1) Compare le dipôle en champ uniforme et non uniforme. 2) Regarde les ordres de grandeur de la déviation. 3) Qui porte le moment magnétique de l’atome d’argent ?
+
+\end{labo}
+
+\etape{Attention aux raccourcis}{attention}
+
+Le spin n’est \textbf{pas} une petite boule qui tourne sur elle-même : un électron ponctuel qui tournerait à la vitesse nécessaire aurait une surface supérieure à $c$, et surtout le spin ne prend que \textbf{deux valeurs} quelle que soit la direction. Il se comporte comme un moment cinétique, mais il n’a pas d’image mécanique classique.
+
+\etape{À toi de jouer}{app}
+
+\begin{labo}{Stern–Gerlach}{apps/stern\_gerlach.html\#s=simple}
+1) Un seul analyseur : combien de taches ? Compare avec la prédiction classique (pointillés). 2) Change l’axe : toujours deux taches ? 3) Passe au scénario « z $\to$ z » : que mesure-t-on au 2\textsuperscript{e} analyseur ?
+
+\end{labo}
+
+\etape{Classique et quantique}{comparaison}
+
+\begin{center}\small\renewcommand{\arraystretch}{1.35}\begin{tabularx}{\textwidth}{XXX}\toprule
+\textbf{Aspect} & \textbf{Classique} & \textbf{Spin 1/2}\\\midrule
+Résultat & continu entre $-\mu$ et $+\mu$ & deux valeurs $\pm\mu$\\
+Direction du champ & n’importe laquelle & toujours deux résultats\\
+Image & aiguille orientée & état à deux composantes\\\bottomrule\end{tabularx}\end{center}
+
+\etape{Pour vérifier ta compréhension}{texte}
+
+\begin{qpdf}{1}{Découverte}{Prédiction}
+Des atomes d’orientation aléatoire traversent un champ non uniforme. Que prédit la physique classique sur l’écran ?
+\begin{enumerate}[label=\Alph*.,nosep,leftmargin=*]
+\item Deux taches
+\item Une bande continue
+\item Une seule tache au centre
+\item Quatre taches
+\end{enumerate}
+\end{qpdf}
+
+\corrige{Réponse B — $\mu_z$ prend toutes les valeurs : étalement continu.}
+
+\begin{qpdf}{2}{Découverte}{QCM}
+Que mesure-t-on réellement sur l’écran d’un Stern–Gerlach pour des atomes d’argent ?
+\begin{enumerate}[label=\Alph*.,nosep,leftmargin=*]
+\item Deux valeurs possibles de la composante du spin
+\item Toutes les valeurs entre deux bornes
+\item Leur vitesse
+\item Leur masse
+\end{enumerate}
+\end{qpdf}
+
+\corrige{Réponse A — Deux dépôts distincts correspondent à $\pm\hbar/2$.}
+
+\begin{qpdf}{3}{Compréhension}{QCM}
+Un état « haut selon $z$ » est mesuré selon $x$. Quelle probabilité d’obtenir « haut selon $x$ » ?
+\begin{enumerate}[label=\Alph*.,nosep,leftmargin=*]
+\item 0
+\item 1/2
+\item 1
+\item 1/4
+\end{enumerate}
+\end{qpdf}
+
+\corrige{Réponse B — $|\uparrow\rangle_z = (|+\rangle_x + |-\rangle_x)/\sqrt2$ : probabilité $1/2$.}
+
+\begin{qpdf}{4}{Compréhension}{Question piège}
+« Le spin est une rotation de l’électron sur lui-même. » Quelle est la meilleure réponse ?
+\begin{enumerate}[label=\Alph*.,nosep,leftmargin=*]
+\item C’est exact
+\item C’est une image trompeuse : le spin est un moment cinétique intrinsèque sans analogue mécanique classique
+\item C’est exact mais seulement pour les protons
+\item Le spin n’existe pas
+\end{enumerate}
+\end{qpdf}
+
+\corrige{Réponse B — Le spin a des effets d’un moment cinétique mais ne se réduit pas à une rotation.}
+
+\begin{qpdf}{5}{Approfondissement}{Question ouverte}
+Pourquoi dit-on que l’état « haut selon $x$ » est une superposition ?
+\vspace{2.2em}
+\end{qpdf}
+
+\corrige{Parce que, exprimé sur la base des états « haut/bas selon $z$ », il s’écrit $(|\uparrow\rangle + |\downarrow\rangle)/\sqrt2$. Il est parfaitement déterminé selon $x$ mais indéterminé selon $z$. La notion de superposition dépend donc de la base (de la grandeur) qu’on mesure.}
+
+\begin{qpdf}{6}{Compréhension}{QCM}
+Un atome d’argent est électriquement neutre. Pourquoi est-il pourtant dévié par un champ magnétique non uniforme ?
+\begin{enumerate}[label=\Alph*.,nosep,leftmargin=*]
+\item Parce qu’il garde une petite charge électrique
+\item Parce qu’il possède un moment magnétique (dipôle) : une force F = $\mu$ dB/dz s’exerce sur lui
+\item Parce que le champ magnétique attire toutes les masses
+\item Parce qu’il tourne sur lui-même comme une toupie chargée
+\end{enumerate}
+\end{qpdf}
+
+\corrige{Réponse B — Un dipôle dans un champ non uniforme subit une force nette ; le moment vient du spin de son électron externe.}
+
+\begin{qpdf}{7}{Approfondissement}{Question piège}
+Dans l’expérience de Stern et Gerlach avec de l’argent, le spin responsable de la déviation est celui\ldots{}
+\begin{enumerate}[label=\Alph*.,nosep,leftmargin=*]
+\item Du noyau, car il est le plus lourd
+\item Du 47\textsuperscript{e} électron non apparié (les 46 autres s’annulent deux à deux)
+\item Des 47 électrons, ajoutés
+\item Du champ magnétique
+\end{enumerate}
+\end{qpdf}
+
+\corrige{Réponse B — Configuration [Kr] 4d\textsuperscript{1}\textsuperscript{0} 5s\textsuperscript{1} : un seul électron non apparié, de moment orbital nul.}
+
+\etape{Atelier Python}{texte}
+Les charges des quarks du proton et du neutron (carte d’identité des particules) : modifie le programme pour calculer la charge d’un pion.
+\lstinputlisting{python/ateliers/atelier_10.py}
+
+\etape{À faire à la maison}{texte}
+
+\textbf{Les dés à trois axes}\par
+Prends trois dés couleur $x$, $y$, $z$ qui ne donnent chacun que $+1$ ou $-1$. Peut-on imaginer des dés qui ont des valeurs bien définies pour les trois axes en même temps ? Réfléchis aux résultats de la séance suivante.
+
+\begin{synthese}
+\item classiquement, on attend une bande continue ; on observe deux taches
+\item le spin est intrinsèque et vaut $\hbar/2$ ; il donne deux résultats selon tout axe
+\item un état se note $\alpha|\uparrow\rangle + \beta|\downarrow\rangle$
+\item le spin n’est pas une petite boule qui tourne
+\end{synthese}
+
+\etape{Pour aller plus loin (facultatif)}{texte}
+\begin{itemize}
+\item \textbf{Vidéo de ScienceClic sur le spin (collaboration « Le Spin »)} — ScienceClic. \url{https://www.youtube.com/watch?v=M2OxySiJh3g}
+\item \textbf{Le Spin (avec ScienceClic et Scientia Egregia)} — Thomaths. \url{https://www.youtube.com/watch?v=-dDUta-Jrwc}
+\item \textbf{Vidéo de Scientia Egregia sur le spin (collaboration « Le Spin »)} — Scientia Egregia. \url{https://www.youtube.com/watch?v=pJ604HIhFOU}
+\end{itemize}
+
+\begin{notprof}
+Les atomes d’argent ont un seul électron de valence en 5s (moment orbital nul), c’est pourquoi on mesure bien le spin. Dans l’application, les atomes sont préparés avec une orientation aléatoire ; le modèle quantique est simulé avec la règle de Born et la projection de l’état.
+\end{notprof}

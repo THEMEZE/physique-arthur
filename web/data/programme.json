@@ -1,0 +1,248 @@
+{
+ "parties": [
+  {
+   "id": "p1",
+   "numero": "I",
+   "titre": "Pourquoi la physique classique ne suffit plus",
+   "resume": "Les expériences qui ont fait craquer les certitudes du XIXᵉ siècle.",
+   "seances": [
+    "s01",
+    "s02",
+    "s03",
+    "s16",
+    "s04",
+    "s17",
+    "s05"
+   ]
+  },
+  {
+   "id": "p2",
+   "numero": "II",
+   "titre": "Construire la mécanique quantique",
+   "resume": "Ondes de matière, amplitudes, tunnel, spin, mesure, intrication, téléportation.",
+   "seances": [
+    "s18",
+    "s06",
+    "s19",
+    "s07",
+    "s08",
+    "s21",
+    "s09",
+    "s22",
+    "s10"
+   ]
+  },
+  {
+   "id": "p3",
+   "numero": "III",
+   "titre": "Relativité, gravitation et trous noirs",
+   "resume": "Espace, temps, géodésiques, horizons, rotation de Kerr.",
+   "seances": [
+    "s11",
+    "s12",
+    "s23",
+    "s24"
+   ]
+  },
+  {
+   "id": "p4",
+   "numero": "IV",
+   "titre": "Électromagnétisme et entropie",
+   "resume": "La genèse des équations de Maxwell ; compter les états pour comprendre le temps.",
+   "seances": [
+    "s25",
+    "s26"
+   ]
+  },
+  {
+   "id": "p5",
+   "numero": "V",
+   "titre": "Noyaux et énergie",
+   "resume": "Radioactivité, fission, fusion et tokamak.",
+   "seances": [
+    "s13",
+    "s14",
+    "s15"
+   ]
+  },
+  {
+   "id": "p6",
+   "numero": "VI",
+   "titre": "Particules, interactions et masse",
+   "resume": "Forces fondamentales, diagrammes de Feynman, origine de la masse.",
+   "seances": [
+    "s27",
+    "s28"
+   ]
+  },
+  {
+   "id": "p7",
+   "numero": "VII",
+   "titre": "Quand la théorie prédit : symétries et au-delà",
+   "resume": "Dirac et l’antimatière, symétries et particules prédites, Poincaré et le spin, gravité quantique.",
+   "seances": [
+    "s29",
+    "s30",
+    "s31",
+    "s32"
+   ]
+  }
+ ],
+ "seances": {
+  "s01": {
+   "titre": "La lumière, onde ou particule ?",
+   "numero": 1,
+   "nqcm": 5
+  },
+  "s02": {
+   "titre": "Le corps noir et la catastrophe ultraviolette",
+   "numero": 2,
+   "nqcm": 5
+  },
+  "s03": {
+   "titre": "L’effet photoélectrique",
+   "numero": 3,
+   "nqcm": 5
+  },
+  "s04": {
+   "titre": "L’atome et ses niveaux d’énergie",
+   "numero": 5,
+   "nqcm": 5
+  },
+  "s05": {
+   "titre": "Pourquoi les électrons ne tournent-ils pas comme des planètes ?",
+   "numero": 7,
+   "nqcm": 5
+  },
+  "s06": {
+   "titre": "Deux fentes, des électrons et des amplitudes",
+   "numero": 9,
+   "nqcm": 5
+  },
+  "s07": {
+   "titre": "Le spin et l’expérience de Stern–Gerlach",
+   "numero": 11,
+   "nqcm": 7
+  },
+  "s08": {
+   "titre": "La mesure quantique",
+   "numero": 12,
+   "nqcm": 5
+  },
+  "s09": {
+   "titre": "L’intrication I — le problème d’Einstein et l’appareil de Mermin",
+   "numero": 14,
+   "nqcm": 4
+  },
+  "s10": {
+   "titre": "La téléportation quantique",
+   "numero": 16,
+   "nqcm": 5
+  },
+  "s11": {
+   "titre": "La relativité restreinte",
+   "numero": 17,
+   "nqcm": 5
+  },
+  "s12": {
+   "titre": "La relativité générale et la gravitation",
+   "numero": 18,
+   "nqcm": 8
+  },
+  "s13": {
+   "titre": "Le noyau et la radioactivité",
+   "numero": 23,
+   "nqcm": 5
+  },
+  "s14": {
+   "titre": "La fission nucléaire",
+   "numero": 24,
+   "nqcm": 5
+  },
+  "s15": {
+   "titre": "La fusion nucléaire et le tokamak",
+   "numero": 25,
+   "nqcm": 5
+  },
+  "s16": {
+   "titre": "L’effet Compton",
+   "numero": 4,
+   "nqcm": 4
+  },
+  "s17": {
+   "titre": "L’expérience de Franck et Hertz",
+   "numero": 6,
+   "nqcm": 4
+  },
+  "s18": {
+   "titre": "Davisson–Germer et les ondes de matière",
+   "numero": 8,
+   "nqcm": 4
+  },
+  "s19": {
+   "titre": "L’effet tunnel",
+   "numero": 10,
+   "nqcm": 4
+  },
+  "s21": {
+   "titre": "La carte d’identité d’une particule : masse, charge, spin",
+   "numero": 13,
+   "nqcm": 4
+  },
+  "s22": {
+   "titre": "L’intrication II — CHSH, expériences et pas de signal",
+   "numero": 15,
+   "nqcm": 4
+  },
+  "s23": {
+   "titre": "Trous noirs de Schwarzschild et diagrammes de Penrose",
+   "numero": 19,
+   "nqcm": 4
+  },
+  "s24": {
+   "titre": "Trous noirs en rotation : Kerr, ergorégion et « machine à remonter le temps » de Carter",
+   "numero": 20,
+   "nqcm": 4
+  },
+  "s25": {
+   "titre": "La genèse des équations de Maxwell",
+   "numero": 21,
+   "nqcm": 4
+  },
+  "s26": {
+   "titre": "L’entropie et la flèche du temps",
+   "numero": 22,
+   "nqcm": 4
+  },
+  "s27": {
+   "titre": "Les interactions fondamentales et les diagrammes de Feynman",
+   "numero": 26,
+   "nqcm": 4
+  },
+  "s28": {
+   "titre": "D’où vient la masse ? Le proton, l’électron et le boson de Higgs",
+   "numero": 27,
+   "nqcm": 4
+  },
+  "s29": {
+   "titre": "Dirac — quand relativité et quantique prédisent l’antimatière",
+   "numero": 28,
+   "nqcm": 4
+  },
+  "s30": {
+   "titre": "Les symétries prédisent des particules (Gell-Mann, jauge, Higgs)",
+   "numero": 29,
+   "nqcm": 4
+  },
+  "s31": {
+   "titre": "Poincaré, spin, bosons et fermions — ce qu’est une particule",
+   "numero": 30,
+   "nqcm": 4
+  },
+  "s32": {
+   "titre": "Au-delà du modèle standard : gravité quantique, supersymétrie, cordes et théorie M",
+   "numero": 31,
+   "nqcm": 4
+  }
+ }
+}

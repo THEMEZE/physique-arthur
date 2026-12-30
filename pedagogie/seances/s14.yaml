@@ -1,0 +1,139 @@
+id: s14
+numero: 14
+titre: La fission nucléaire
+question: Comment casser un noyau libère-t-il tant d’énergie — et comment empêche-t-on la réaction de s’emballer ?
+duree: 60
+prerequis: séance 13, énergie de liaison, $E = mc^2$
+apps: [fission]
+videos: []
+objectifs:
+  - raconter la découverte de la fission (1938–1939)
+  - expliquer la réaction en chaîne et la criticité ($k$)
+  - décrire le principe d’un réacteur et le rôle des barres de contrôle
+etapes:
+  - type: question
+    texte: |
+      Quand un noyau d’uranium capture un neutron, que se passe-t-il ? Fermi pensait en 1934 qu’il se transformait en un élément plus lourd. **Qu’attends-tu comme produits ?** Quelle énergie libérée par noyau, selon toi : celle d’une réaction chimique (quelques eV) ou beaucoup plus ?
+  - type: experience
+    titre: Berlin, décembre 1938
+    texte: |
+      Otto Hahn et Fritz Strassmann bombardent de l’uranium avec des neutrons et analysent chimiquement les produits : ils identifient du **baryum** (numéro atomique 56), un élément bien plus léger que l’uranium (92). Lise Meitner et Otto Frisch interprètent le résultat début 1939 : le noyau **s’est coupé en deux** (fission) en libérant environ **200 MeV**. Fermi réalise la première réaction en chaîne contrôlée à Chicago le 2 décembre 1942.
+  - type: classique
+    texte: |
+      Pour la physique de l’époque, le noyau est un édifice très stable : un neutron lent ne devrait pas pouvoir le casser, tout au plus le rendre un peu plus lourd (instable, il se transmuterait par radioactivité bêta). Les énergies nucléaires imaginées étaient celles de chocs de particules.
+  - type: observation
+    texte: |
+      L’uranium 235 qui capture un neutron lent se scinde en **deux noyaux de masses comparables** (par exemple baryum 141 et krypton 92) plus **2 ou 3 neutrons** (≈ 2,4 en moyenne), et libère environ **200 MeV**, soit **dix millions de fois** l’énergie d’une réaction chimique par atome. La masse totale des produits est inférieure à celle de départ ; la différence vaut $\Delta m\,c^2$.
+  - type: probleme
+    texte: |
+      Pourquoi un noyau lourd se casse-t-il par un choc aussi doux ? D’où vient l’énergie ? Et si les neutrons émis cassent à leur tour d’autres noyaux, il y a un risque d’**emballement**.
+  - type: idee
+    titre: Énergie de liaison et réaction en chaîne
+    texte: |
+      Bohr et Wheeler (1939) décrivent le noyau comme une **goutte liquide** : le neutron absorbé la déforme jusqu’à ce que la répulsion électrique des protons l’emporte sur la tension de surface (la force forte). Les noyaux de masse moyenne (fer) sont les plus liés : en se scindant, le noyau lourd donne deux noyaux **mieux liés**, et la différence d’énergie est libérée.
+
+      Les neutrons émis peuvent provoquer d’autres fissions : une **réaction en chaîne**. Le **facteur de multiplication** $k$ compare le nombre de neutrons d’une génération à la précédente : $k < 1$ la chaîne s’éteint, $k = 1$ elle est entretenue (**critique**), $k > 1$ elle croît exponentiellement.
+    math:
+      - niveau: 2
+        titre: Énergie d’un kilogramme d’uranium 235
+        texte: |
+          Une fission libère $\approx 200\ \text{MeV} = 3{,}2\times10^{-11}\ \text{J}$. Un kilogramme contient $\approx 2{,}6\times10^{24}$ noyaux : si tous fissionnaient, $E \approx 8\times10^{13}\ \text{J} \approx 23\ \text{GWh}$.
+      - niveau: 3
+        titre: Criticité
+        texte: |
+          $k = \dfrac{\text{neutrons produits}}{\text{neutrons perdus (absorption, fuite)}}$. En pratique, les **neutrons retardés** (≈ 0,65 % des neutrons de fission) ralentissent la réponse du réacteur à une variation de $k$ de quelques secondes : c’est ce qui permet de le piloter.
+  - type: attention
+    texte: |
+      Un réacteur **n’est pas une bombe** : le combustible est peu enrichi (quelques %), la chaîne est maintenue à $k \approx 1$ par des barres de contrôle absorbantes (bore, cadmium) et un modérateur (eau) qui ralentit les neutrons. L’énergie est récupérée sous forme de chaleur puis convertie en électricité. Les déchets radioactifs et la sûreté constituent des défis réels, qui se traitent avec des faits et des chiffres, pas avec des images.
+  - type: texte
+    figure:
+      tex: tex/figures/fission
+      png: energie_liaison.png
+      legende: fission de l’uranium 235 ; courbe d’énergie de liaison par nucléon
+  - type: app
+    app:
+      id: fission
+      hash:
+      titre: Réaction en chaîne et barres de contrôle
+      consigne: |
+        1) Injecte quelques neutrons avec les réglages initiaux : le nombre augmente-t-il ou diminue-t-il ? Quelle est la valeur de $k$ ? 2) Insère les barres progressivement : trouve le réglage qui donne $k \approx 1$. 3) Diminue l’enrichissement : pour quelle valeur la chaîne ne s’entretient plus ?
+  - type: comparaison
+    tableau:
+      entetes: [Idée, Attente de l’époque, Observation]
+      lignes:
+        - [Capture d’un neutron par l’uranium, "noyau plus lourd", "noyau coupé en deux"]
+        - [Énergie libérée, "énergie de choc", "≈ 200 MeV par fission"]
+        - [Neutrons émis, "aucun", "2 ou 3 : réaction en chaîne"]
+qcm:
+  - niveau: decouverte
+    type: prediction
+    justification: true
+    enonce: Un réacteur fonctionne en régime stable. Que vaut $k$ ?
+    choix:
+      - 'Moins de 1'
+      - 'Exactement 1 en moyenne'
+      - 'Beaucoup plus que 1'
+      - '0'
+    bonne: 1
+    explications:
+      - 'La chaîne s’éteindrait.'
+      - 'Critique : chaque fission produit en moyenne un neutron qui provoque une nouvelle fission.'
+      - 'La puissance croîtrait exponentiellement.'
+      - 'Il n’y aurait pas de fission.'
+  - niveau: decouverte
+    type: qcm
+    enonce: Quel élément a révélé la fission à Hahn et Strassmann ?
+    choix:
+      - 'Le baryum'
+      - 'L’hélium'
+      - 'Le carbone'
+      - 'L’or'
+    bonne: 0
+    explications:
+      - 'Ils ont identifié chimiquement du baryum parmi les produits.'
+      - 'Il est produit par radioactivité alpha, pas par cette expérience.'
+      - 'Non.'
+      - 'Non.'
+  - niveau: comprehension
+    type: qcm
+    enonce: À quoi servent les barres de contrôle ?
+    choix:
+      - 'À produire de la chaleur'
+      - 'À absorber des neutrons pour régler $k$'
+      - 'À ralentir les neutrons'
+      - 'À refroidir le coeur'
+    bonne: 1
+    explications:
+      - 'Elles n’en produisent pas.'
+      - 'Elles contiennent un absorbant de neutrons (bore, cadmium).'
+      - 'C’est le rôle du modérateur.'
+      - 'C’est le rôle du fluide caloporteur.'
+  - niveau: comprehension
+    type: piege
+    enonce: « Un réacteur est une bombe qui explose lentement. » Pourquoi est-ce faux ?
+    choix:
+      - 'Il est trop petit'
+      - 'Le combustible est peu enrichi et $k$ est maintenu à 1 ; une explosion nucléaire exigerait des conditions très différentes'
+      - 'Il ne contient pas d’uranium'
+      - 'Il n’y a pas de neutrons'
+    bonne: 1
+    explications:
+      - 'La taille n’est pas le critère.'
+      - 'Enrichissement, géométrie et temps de réponse sont incompatibles avec une explosion nucléaire.'
+      - 'Il en contient.'
+      - 'Il y en a.'
+  - niveau: approfondissement
+    type: ouverte
+    enonce: Pourquoi les neutrons retardés sont-ils essentiels au pilotage d’un réacteur ?
+    corrige: Les neutrons prompts apparaissent en ≈ $10^{-14}$ s : s’ils étaient seuls, une petite augmentation de $k$ provoquerait une croissance en une fraction de milliseconde, impossible à contrôler. Les neutrons retardés (≈ 0,65 %), émis par des produits de fission en quelques secondes à minutes, allongent le temps caractéristique de la réponse au point de permettre un contrôle mécanique des barres.
+maison:
+  - titre: Jouer à la chaîne avec des dominos ou des pièces
+    texte: |
+      Place des dominos : si chaque domino en renverse en moyenne 1, la chaîne est entretenue ; si 0,8, elle s’éteint ; si 1,2, elle s’emballe. Compte le nombre de dominos tombés à chaque « génération ».
+synthese:
+  - un neutron lent peut couper l’uranium 235 en deux : $\approx 200$ MeV, 2 à 3 neutrons
+  - réaction en chaîne : $k<1$, $k=1$, $k>1$
+  - un réacteur maintient $k \approx 1$ avec des barres de contrôle
+  - les neutrons retardés rendent le pilotage possible
+notes_enseignant: |
+  Sujet sensible : rester factuel (chiffres, mécanismes). L’application est un modèle stochastique illustratif (pas un code de neutronique) ; la criticité est calculée par un bilan de neutrons sur une fenêtre. Mentionner, si Arthur le demande, le réacteur naturel d’Oklo (Gabon, il y a ≈ 1,7 milliard d’années).

@@ -1,0 +1,11 @@
+% Source de paires + deux détecteurs
+\begin{tikzpicture}
+  \node[circle,fill=violet!80,minimum size=9mm,text=white,font=\bfseries] (S) at (0,0) {S};
+  \node[etiquette,gris] at (0,-0.9) {source};
+  \node[proton,minimum size=4mm,fill=bleu] (A) at (-3.2,0) {};
+  \node[proton,minimum size=4mm,fill=orange] (B) at (3.2,0) {};
+  \draw[-{Stealth},bleu,thick] (S)--(A); \draw[-{Stealth},orange,thick] (S)--(B);
+  \node[draw=bleu,thick,rounded corners,minimum width=1.6cm,minimum height=1.3cm,fill=bleu!8] at (-4.7,0) {Alice};
+  \node[draw=orange,thick,rounded corners,minimum width=1.6cm,minimum height=1.3cm,fill=orange!8] at (4.7,0) {Bob};
+  \draw[violet,dashed,<->] (-3.2,0.9) to[bend left=25] node[above,font=\footnotesize] {corrélées} (3.2,0.9);
+\end{tikzpicture}

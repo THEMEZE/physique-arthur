@@ -1,0 +1,130 @@
+id: s23
+numero: 23
+titre: Trous noirs de Schwarzschild et diagrammes de Penrose
+question: Qu’est-ce que l’horizon d’un trou noir — et qu’arrive-t-il à celui qui le franchit ?
+duree: 60
+prerequis: séances 11 et 12 (relativité restreinte et générale)
+apps: [trous_noirs]
+videos: [egregia_trous_noirs]
+objectifs:
+  - expliquer ce qu’est un horizon des événements et pourquoi r = 2GM/c² n’est pas une singularité de la géométrie
+  - lire un diagramme de Kruskal et un diagramme de Penrose
+  - distinguer trou noir, trou blanc et « autre univers » (idéalisations) du trou noir réel
+etapes:
+  - type: question
+    texte: |
+      Imagine un objet si dense qu’**aucune lumière ne peut en sortir**. Tu t’approches. **Que vois-tu ? Que ressens-tu en tombant ? Et que voit quelqu’un qui te regarde de loin ?** Écris ce que tu attends.
+  - type: histoire
+    titre: Des « étoiles obscures » à Schwarzschild
+    texte: |
+      **1783** : John Michell, puis **Laplace (1796)**, remarquent qu’avec la gravitation de Newton un astre assez dense aurait une **vitesse de libération** supérieure à $c$ : la condition $\sqrt{2GM/r} = c$ donne $r = 2GM/c^2$, un résultat qui se retrouvera **par hasard** en relativité générale. **1916** : quelques semaines après les équations d’Einstein, **Karl Schwarzschild** trouve la solution exacte à l’extérieur d’une masse sphérique.
+  - type: classique
+    titre: Ce que dit la gravitation de Newton
+    texte: |
+      Dans le cadre newtonien, la lumière émise à $r < 2GM/c^2$ monte, **ralentit**, s’arrête et **retombe** ; on peut **sortir** avec une fusée assez puissante ; le temps s’écoule partout de la même façon.
+  - type: observation
+    texte: |
+      En relativité générale, au **rayon de Schwarzschild** $r_s = 2GM/c^2$ (≈ 3 km pour le Soleil, ≈ 9 mm pour la Terre) il y a un **horizon des événements** : une surface à partir de laquelle **aucun** signal ne peut revenir. On l’observe indirectement : **2015**, LIGO détecte l’onde gravitationnelle de la fusion de deux trous noirs de ≈ 36 et ≈ 29 masses solaires (GW150914) ; **2019**, image de l’« ombre » du trou noir de M87 (Event Horizon Telescope) ; **2022**, celle de Sagittarius A* ; **2020**, prix Nobel à Penrose (théorèmes de singularité) et à Genzel et Ghez (étoiles en orbite autour de Sgr A*).
+  - type: probleme
+    texte: |
+      La métrique de Schwarzschild écrite avec la coordonnée $t$ de l’observateur éloigné **semble diverger** en $r = 2m$ ($m = GM/c^2$). Est-ce une vraie singularité ? Selon l’observateur éloigné, celui qui tombe ne franchit **jamais** l’horizon (son image se fige et rougit) ; selon lui-même, il le franchit en un **temps propre fini**, sans rien remarquer de spécial.
+  - type: idee
+    titre: Changer de coordonnées : Eddington–Finkelstein, Kruskal, Penrose
+    texte: |
+      **$r = 2m$ n’est pas une vraie singularité** : c’est un défaut des coordonnées $(t, r)$ (comme la longitude au pôle Nord). Avec les coordonnées d’**Eddington–Finkelstein** (1924, 1958), la métrique reste régulière à l’horizon. Avec celles de **Kruskal–Szekeres** (1960), **tous** les rayons lumineux radiaux sont à 45° : le diagramme se lit comme en relativité restreinte. En **comprimant** l’infini (arctan), on obtient le **diagramme de Penrose** : un losange où **le temps monte** et la lumière est à 45°.
+
+      **Lire le diagramme** : la région I est « notre univers » ; l’horizon est la diagonale ; **à l’intérieur (II)**, tout futur mène à la singularité $r = 0$, qui est une **ligne horizontale** : un **instant**, pas un endroit où s’arrêter. Les régions III (autre univers) et IV (**trou blanc**) n’apparaissent que dans l’**extension maximale** (trou noir éternel, vide parfait).
+    math:
+      - niveau: 3
+        titre: La métrique de Schwarzschild
+        texte: |
+          $$ds^2 = -\left(1 - \frac{2m}{r}\right)dt^2 + \left(1 - \frac{2m}{r}\right)^{-1}dr^2 + r^2\,d\Omega^2.$$
+          Pour les rayons radiaux, $v = t + r_*$ avec $r_* = r + 2m\ln|r/2m - 1|$ donne $ds^2 = -(1 - 2m/r)dv^2 + 2\,dv\,dr + r^2d\Omega^2$, régulière en $r = 2m$.
+      - niveau: 4
+        titre: Kruskal et temps propre
+        texte: |
+          Avec $U = -e^{-u/4m}$, $V = e^{v/4m}$, $T = (U+V)/2$, $X = (V-U)/2$ : $X^2 - T^2 = e^{r/2m}(r/2m - 1)$ ; horizon $T = \pm X$, singularité $T^2 - X^2 = 1$. Pour une chute libre depuis le repos à $r_0$, le temps propre jusqu’à $r = 0$ vaut $\tau = \dfrac{\pi}{2}\sqrt{\dfrac{r_0^3}{2m}}$ (en $G = c = 1$) : **fini**.
+  - type: attention
+    titre: Idéalisations à ne pas oublier
+    texte: |
+      Les régions III et IV n’existent que pour un trou noir **éternel**, en **vide parfait**. Un trou noir formé par l’**effondrement d’une étoile** n’a ni région III ni trou blanc. Le **pont d’Einstein–Rosen** (« trou de ver ») n’est **pas traversable**. Et la « spaghettification » est violente pour un petit trou noir, **négligeable** à l’horizon d’un trou noir supermassif.
+  - type: animation
+    animation:
+      dossier: infall
+      n: 28
+      fps: 5
+      legende: chute libre dans un trou noir de Schwarzschild, dans les diagrammes de Kruskal (à gauche) et de Penrose (à droite)
+  - type: app
+    app:
+      id: trous_noirs
+      hash: tab=schw
+      titre: Chute dans un trou noir
+      consigne: |
+        1) Lance la chute : l’observateur (rouge) franchit-il l’horizon avec un rayon lumineux à 45° ? 2) Change $r_0$ : le temps propre jusqu’à l’horizon change-t-il ? 3) Dans la région II, y a-t-il un chemin pour ressortir ? 4) Pourquoi III et IV sont-elles absentes d’un trou noir réel d’effondrement ?
+  - type: comparaison
+    tableau:
+      entetes: ["Question", "Newton (étoile obscure)", "Relativité générale"]
+      lignes:
+        - ["La lumière peut-elle monter ?", "oui, puis elle retombe", "non : tout futur pointe vers $r = 0$"]
+        - ["Que ressent celui qui tombe ?", "—", "rien de spécial à l’horizon (marée mise à part)"]
+        - ["Vu de loin", "—", "l’image se fige et rougit"]
+        - ["$r = 2m$", "vitesse de libération égale à $c$", "horizon des événements (pas une singularité)"]
+qcm:
+  - niveau: decouverte
+    type: prediction
+    justification: true
+    enonce: Un astronaute tombe vers un trou noir supermassif. En franchissant l’horizon, que ressent-il localement ?
+    choix:
+      - 'Une douleur intense'
+      - 'Rien de particulier : l’horizon n’est pas un mur'
+      - 'Un arrêt brutal'
+      - 'Il voit le temps s’arrêter'
+    bonne: 1
+    explications:
+      - 'Pour un trou noir supermassif, la marée à l’horizon est faible.'
+      - 'Il franchit l’horizon en un temps propre fini, sans événement local.'
+      - 'Il n’y a pas de surface solide.'
+      - 'Son horloge continue ; c’est l’observateur éloigné qui le voit se figer.'
+  - niveau: comprehension
+    type: qcm
+    enonce: Pourquoi dit-on que $r = 2m$ n’est pas une singularité de la géométrie ?
+    choix:
+      - 'Parce qu’avec d’autres coordonnées (Eddington–Finkelstein, Kruskal) la métrique est régulière à l’horizon'
+      - 'Parce que la masse est nulle'
+      - 'Parce que la lumière s’y arrête'
+      - 'Parce que le rayon est constant'
+    bonne: 0
+    explications:
+      - 'La divergence disparaît avec de bonnes coordonnées : c’est un artefact.'
+      - 'Elle ne l’est pas.'
+      - 'Elle ne s’y arrête pas pour un observateur en chute.'
+      - 'Sans rapport.'
+  - niveau: comprehension
+    type: piege
+    enonce: « Dans la région II, l’astronaute peut ralentir pour éviter la singularité. » ?
+    choix:
+      - 'Vrai avec une fusée assez puissante'
+      - 'Faux : dans II, r joue le rôle du temps ; aller vers r = 0 est aussi inévitable que d’aller vers le futur'
+      - 'Vrai si l’astronaute tourne'
+      - 'Vrai pour les petits trous noirs'
+    bonne: 1
+    explications:
+      - 'Aucune accélération ne permet de remonter r.'
+      - 'La singularité est dans le futur de tout point de II.'
+      - 'La rotation est traitée dans la séance suivante (Kerr).'
+      - 'Valable pour toute masse.'
+  - niveau: approfondissement
+    type: ouverte
+    enonce: Pourquoi un trou noir formé par l’effondrement d’une étoile n’a-t-il pas de trou blanc ni d’« autre univers » ?
+    corrige: Les régions III et IV de l’extension maximale existent pour un trou noir éternel, vide, sans passé fini. Un trou noir créé par effondrement n’est vide que depuis l’effondrement : la matière de l’étoile occupe le passé, et la géométrie de Schwarzschild n’est valable qu’à l’extérieur de l’étoile. Les régions III et IV sont remplacées par le cœur de l’étoile qui s’effondre.
+maison:
+  - titre: Rayon de Schwarzschild
+    texte: |
+      Calcule $r_s = 2GM/c^2$ pour le Soleil ($2\times10^{30}$ kg), la Terre ($6\times10^{24}$ kg) et un trou noir de $10^9$ masses solaires. Compare avec le rayon de la Terre et la distance Terre–Soleil.
+synthese:
+  - l’horizon est la surface à partir de laquelle rien ne peut sortir ; ce n’est pas un mur
+  - $r = 2m$ est une singularité des coordonnées ; la singularité réelle est $r = 0$
+  - dans la région II, tout futur conduit à $r = 0$ (un instant, pas un lieu)
+  - les régions III et IV de l’extension maximale n’existent pas pour un trou noir d’effondrement
+notes_enseignant: |
+  Le diagramme est construit avec les formules de Kruskal (exactes) ; la chute libre depuis le repos est intégrée en coordonnées d’Eddington–Finkelstein (dv/dτ = 1/(E + s), dr/dτ = −s). Le document de l’enseignant (Kerr_biblio, en annexe) développe l’extension maximale.

@@ -1,0 +1,133 @@
+id: s24
+numero: 24
+titre: Trous noirs en rotation : Kerr, ergorégion et « machine à remonter le temps » de Carter
+question: Que change la rotation d’un trou noir — et une machine à remonter le temps est-elle possible ?
+duree: 60
+prerequis: séance 23
+apps: [trous_noirs]
+videos: [egregia_trous_noirs, egregia_gravite_quantique]
+objectifs:
+  - décrire l’ergorégion, les deux horizons et la singularité en anneau d’un trou noir de Kerr
+  - lire le diagramme de Penrose de l’extension maximale de Kerr
+  - expliquer, avec toutes ses réserves, la région à courbes fermées de genre temps de Carter
+etapes:
+  - type: question
+    texte: |
+      Un trou noir peut **tourner**. La rotation change-t-elle la façon dont il déforme l’espace-temps ? Peut-on y rester immobile ? Et peut-on en ressortir « ailleurs » — voire **avant** d’y être entré ? Note tes intuitions.
+  - type: experience
+    titre: Entraînement de l’espace-temps, mesuré autour de la Terre
+    texte: |
+      La relativité générale prévoit que **tout corps en rotation** « entraîne » l’espace-temps autour de lui (**effet Lense–Thirring**, 1918). Autour de la Terre l’effet est minuscule : **LAGEOS** (Ciufolini, 2004) l’a mesuré à environ 10 %, et **Gravity Probe B** (2011) à environ 20 %, avec des gyroscopes en orbite. Pour un trou noir en rotation rapide l’effet est **énorme**.
+  - type: classique
+    texte: |
+      Pour Newton, la gravitation d’un astre ne dépend que de sa **masse** : sa **rotation** ne change rien au champ. Un trou noir « de Newton » n’aurait ni sens privilégié ni entraînement.
+  - type: observation
+    texte: |
+      En relativité générale, la rotation ajoute un terme dans la métrique : l’espace-temps est **entraîné**. La solution de **Kerr** (Roy Kerr, 1963) décrit un trou noir en rotation de masse $m$ et de moment cinétique $J = ma$, avec $0 \le a \le m$. Des observations d’astrophysique de haute énergie estiment la rotation de trous noirs, parfois élevée, avec des méthodes et incertitudes variables.
+  - type: probleme
+    texte: |
+      Comment décrire l’entraînement ? Quelle différence avec Schwarzschild dans les horizons, la singularité et la structure globale ?
+  - type: idee
+    titre: Ergorégion, deux horizons, anneau
+    texte: |
+      Pour $a < m$, il y a **deux horizons** $r_\pm = m \pm \sqrt{m^2 - a^2}$. À l’extérieur de $r_+$ se trouve l’**ergorégion**, limitée par la surface de stationnarité $g_{tt} = 0$ (qui touche l’horizon aux pôles et se trouve à $r = 2m$ à l’équateur). **Dans l’ergorégion, rien ne peut rester immobile** par rapport aux étoiles lointaines : l’espace est entraîné plus vite que la lumière ne peut remonter à contre-courant. On peut cependant **en sortir** ; **Penrose (1969)** a montré qu’on peut y extraire de l’énergie de rotation. La **singularité** n’est plus un point mais un **anneau** de rayon $a$, de **genre temps** : on peut **l’éviter** et même le **traverser par son centre**, de l’autre côté duquel $r$ devient négatif.
+    math:
+      - niveau: 3
+        titre: Horizons et ergosphères
+        texte: |
+          Avec $\rho^2 = r^2 + a^2\cos^2\theta$, $\Delta = r^2 - 2mr + a^2$ : horizons en $\Delta = 0$, soit $r_\pm = m \pm\sqrt{m^2 - a^2}$ ; surfaces limites de stationnarité en $g_{tt} = 0$, soit $r_{E\pm}(\theta) = m \pm \sqrt{m^2 - a^2\cos^2\theta}$. Vitesse angulaire du trou noir : $\Omega_H = \dfrac{a}{r_+^2 + a^2}$.
+  - type: histoire
+    titre: Carter et la « machine à remonter le temps »
+    texte: |
+      Brandon Carter (1968) étudie la structure globale de Kerr. Au-delà de l’horizon interne, on traverse le disque intérieur à l’anneau et l’on débouche dans une région où $r < 0$. Dans une partie de cette région, la quantité $g_{\varphi\varphi}$ — le « carré de la longueur » du cercle qui fait le tour de l’axe — devient **négative** : ce cercle est alors de **genre temps**. Un objet qui le suit **revient à son point de départ dans l’espace et dans le temps** : une **courbe fermée de genre temps** (CTC) : la **région de Carter**.
+
+      **Que faut-il en penser ?** Mathématiquement, c’est un fait de la solution de Kerr. Physiquement, il faut se méfier : (1) la région est **derrière l’horizon interne** et ne s’atteint qu’en passant tout près de l’anneau ; (2) l’**horizon interne est instable** : la moindre perturbation le transforme (« inflation de masse », Poisson et Israel, 1990) ; (3) un trou noir formé par **effondrement** ne contient pas cette région ; (4) **Hawking** a proposé (1992) la « **conjecture de protection de la chronologie** ». On n’a **aucune preuve** qu’un tel voyage soit possible ; c’est ce que la relativité générale **autorise formellement** sans que la nature l’offre.
+    math:
+      - niveau: 3
+        titre: Où g_φφ devient-il négatif ?
+        texte: |
+          $g_{\varphi\varphi} = \dfrac{\Sigma^2\sin^2\theta}{\rho^2}$ avec $\Sigma^2 = (r^2 + a^2)^2 - a^2\Delta\sin^2\theta$. La condition $g_{\varphi\varphi} < 0$ équivaut à $(r^2 + a^2)(r^2 + a^2\cos^2\theta) + 2a^2 m r\sin^2\theta < 0$. Pour $r > 0$ elle n’est **jamais** vérifiée ; elle l’est seulement pour $r < 0$ et $|r|$ petit, près de l’équateur : une « lunule » autour de l’anneau, du côté $r < 0$.
+  - type: attention
+    texte: |
+      Les diagrammes de Penrose de Schwarzschild et de Kerr sont des **extensions analytiques maximales** : des constructions mathématiques qui prolongent la solution aussi loin que possible, **pas** des prévisions sur ce que verrait un astronaute réel. « Voyager dans un autre univers » n’est pas observé ni jugé plausible ; l’intérêt est de **comprendre la structure** de la théorie.
+  - type: app
+    app:
+      id: trous_noirs
+      hash: tab=kerr
+      titre: Coupe de Kerr : horizons, ergorégion, anneau, région de Carter
+      consigne: |
+        1) Mets $a/m = 0$ : retrouves-tu Schwarzschild ? 2) Monte $a/m$ à 0,9 puis 0,99 : que deviennent les deux horizons et l’ergorégion ? 3) À droite ($r < 0$), repère la zone jaune : c’est là que $g_{\varphi\varphi} < 0$. Pourquoi n’apparaît-elle pas à gauche ?
+  - type: app
+    app:
+      id: trous_noirs
+      hash: tab=kerrp
+      titre: Diagramme de Penrose de l’extension maximale de Kerr
+      consigne: |
+        Suis le chemin rouge : par quels horizons passe-t-il ? Pourquoi ne peut-on le parcourir que « vers le haut » ? Quelle région contient la singularité en anneau ?
+  - type: comparaison
+    tableau:
+      entetes: ["Propriété", "Schwarzschild", "Kerr"]
+      lignes:
+        - ["Horizons", "un ($r = 2m$)", "deux ($r_\\pm$)"]
+        - ["Singularité", "$r = 0$ : de genre espace (un instant)", "anneau : de genre temps (évitable)"]
+        - ["Ergorégion", "aucune", "oui (entre $r_+$ et la surface limite)"]
+        - ["Courbes fermées de genre temps", "non", "oui, dans $r < 0$ (idéalisation)"]
+qcm:
+  - niveau: decouverte
+    type: prediction
+    justification: true
+    enonce: Dans l’ergorégion d’un trou noir de Kerr, un vaisseau avec des fusées…
+    choix:
+      - 'Peut rester immobile par rapport aux étoiles lointaines'
+      - 'Ne peut pas rester immobile : l’espace est entraîné ; mais il peut en ressortir'
+      - 'Est piégé pour toujours'
+      - 'Voyage dans le passé'
+    bonne: 1
+    explications:
+      - 'Dans l’ergorégion, $g_{tt} > 0$ : rester immobile est impossible.'
+      - 'Il est forcé de tourner avec le trou noir mais n’est pas piégé : l’horizon est plus à l’intérieur.'
+      - 'Le piège, c’est l’horizon.'
+      - 'Pas à ce stade.'
+  - niveau: comprehension
+    type: qcm
+    enonce: Pourquoi la singularité de Kerr peut-elle être « évitée » alors que celle de Schwarzschild ne le peut pas ?
+    choix:
+      - 'Parce qu’elle est un anneau de genre temps, que l’on peut contourner ou traverser par son centre'
+      - 'Parce qu’elle est plus petite'
+      - 'Parce qu’elle est invisible'
+      - 'Parce que le trou noir tourne trop vite'
+    bonne: 0
+    explications:
+      - 'Elle est dans le plan équatorial, en $r = 0$, $\theta = \pi/2$ : un anneau de rayon $a$.'
+      - 'La taille n’est pas le critère.'
+      - 'Elle est invisible mais ce n’est pas la raison.'
+      - 'La rotation modifie la géométrie, pas cette propriété.'
+  - niveau: comprehension
+    type: piege
+    enonce: « La région de Carter prouve qu’on peut voyager dans le temps. » Que répondre ?
+    choix:
+      - 'C’est une preuve'
+      - 'Non : c’est une propriété d’une solution idéalisée, derrière un horizon interne instable et absente d’un trou noir d’effondrement'
+      - 'Oui mais seulement pour les photons'
+      - 'Oui si l’on dépasse la vitesse de la lumière'
+    bonne: 1
+    explications:
+      - 'Une propriété mathématique d’une solution ne vaut pas preuve physique.'
+      - 'Inflation de masse, effondrement réel, conjecture de protection de la chronologie.'
+      - 'Aucune preuve de voyage.'
+      - 'On ne dépasse jamais $c$.'
+  - niveau: approfondissement
+    type: ouverte
+    enonce: Pourquoi $g_{\varphi\varphi} < 0$ signifie-t-il qu’une courbe fermée est de genre temps ?
+    corrige: Le vecteur $\partial_\varphi$ est tangent aux cercles qui entourent l’axe ; son carré vaut $g_{\varphi\varphi}$. Si $g_{\varphi\varphi} < 0$, ce vecteur est de genre temps : le cercle correspondant (en $r$, $\theta$, $t$ constants) est une trajectoire permise pour un observateur, qui revient à son point de départ en espace-temps.
+maison:
+  - titre: Comparer les deux ergosphères
+    texte: |
+      Pour $a/m = 0{,}5$ et $a/m = 0{,}99$, calcule $r_+$, $r_-$ et le rayon équatorial de l’ergosphère ($r = 2m$). Que remarques-tu ?
+synthese:
+  - un trou noir de Kerr possède deux horizons, une ergorégion et une singularité en anneau de genre temps
+  - dans l’ergorégion, rien ne reste immobile ; on peut en extraire de l’énergie de rotation (Penrose)
+  - la région de Carter ($r < 0$, $g_{\varphi\varphi} < 0$) contient des courbes fermées de genre temps
+  - c’est une idéalisation instable, absente des trous noirs réels (conjecture de protection de la chronologie)
+notes_enseignant: |
+  Cette séance s’appuie sur le document Kerr_biblio (en annexe sur le site) : métrique, coordonnées de Kerr–Schild, extension maximale, ergorégion, « Carter time machine ». L’application dessine la coupe méridienne en coordonnées de Kerr–Schild ($x = \sqrt{r^2 + a^2}\sin\theta$, $z = r\cos\theta$) : horizons = ellipsoïdes, anneau en $x = \pm a$, région $g_{\varphi\varphi} < 0$ calculée point par point du côté $r < 0$. L’instabilité de l’horizon interne (blue-shift de Penrose, inflation de masse) est le principal argument contre l’accessibilité de ces régions.

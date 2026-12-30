@@ -1,0 +1,144 @@
+id: s09
+numero: 9
+titre: L’intrication I — le problème d’Einstein et l’appareil de Mermin
+question: Peut-on expliquer les corrélations quantiques par des « instructions » écrites à l’avance dans chaque particule ?
+duree: 60
+prerequis: séances 7 et 8 (spin et mesure)
+apps: [mermin]
+videos: [egregia_intrication, photons_jumeaux]
+atelier:
+  fichier: atelier_06
+  consigne: Le programme teste les 16 stratégies classiques du jeu d’Alice et Bob et compare avec la valeur quantique. Pourquoi y en a-t-il 16 ? Modifie la règle de victoire.
+objectifs:
+  - comprendre le raisonnement d’Einstein, Podolsky et Rosen (1935) et l’idée de « variables cachées »
+  - démontrer, avec l’appareil de Mermin, qu’aucune instruction préparée à l’avance ne peut reproduire 1/4
+  - voir précisément ce que l’intrication ne permet pas (pas de signal)
+etapes:
+  - type: question
+    texte: |
+      Tu as deux gants, un gauche et un droit, dans deux boîtes fermées. Je t’envoie une boîte à l’autre bout du monde. Tu ouvres la tienne : gant gauche. Tu sais **aussitôt** que l’autre est un gant droit. Surprenant ? Non : l’information était **dans la boîte depuis le début**.
+
+      **Question de la séance : les corrélations entre deux particules intriquées sont-elles du même genre que celles des gants ?** Écris ton avis et tes raisons.
+  - type: histoire
+    titre: 1935 : Einstein, Podolsky, Rosen
+    texte: |
+      Einstein n’aime pas le hasard fondamental de la mécanique quantique. En 1935, avec Podolsky et Rosen, il remarque que la théorie prévoit des paires de particules dont les résultats de mesure sont **parfaitement corrélés**. Si deux particules sont loin l’une de l’autre, pense-t-il, une mesure ici ne peut pas **changer** quoi que ce soit là-bas (principe de **localité**). Donc le résultat là-bas était **déjà déterminé** : la particule emportait une **instruction cachée**, comme le gant dans la boîte. La mécanique quantique serait **incomplète**. Pendant près de trente ans, la question reste philosophique.
+  - type: experience
+    titre: Bell, 1964 : transformer la philosophie en expérience
+    texte: |
+      John Bell comprend qu’on peut **tester** cette idée en mesurant les particules **dans plusieurs directions** et en comparant. Une version simple, due à David Mermin (1981), est l’**appareil à trois réglages** :
+
+      - une **source** émet deux particules, une vers Alice, une vers Bob ;
+      - chaque boîte a un **sélecteur à 3 positions** (1, 2, 3) et **deux lampes** : rouge ou verte ; à chaque paire, le sélecteur est mis au hasard ;
+      - **règle observée** : si les deux sélecteurs sont **au même réglage**, les deux boîtes montrent **toujours la même couleur**.
+
+      On regarde alors les cas où les réglages sont **différents**. Quelle fraction montre la même couleur ?
+  - type: classique
+    titre: Ce que prévoient les « instructions cachées »
+    texte: |
+      Pour que les boîtes donnent **toujours** la même couleur au même réglage, la source doit donner aux deux particules **la même instruction** : une couleur pour chaque réglage, par exemple « 1 → rouge, 2 → rouge, 3 → verte ». Il n’y a que **8 instructions possibles**.
+
+      Pour « rouge-rouge-verte », seul le couple de réglages (1,2) donne la même couleur : **1 couple sur 3**. Pour « rouge-rouge-rouge », **3 sur 3**. Aucune instruction ne fait **moins d’un tiers**. Quelle que soit la façon dont la source mélange les 8 instructions, la fraction moyenne est **au moins 1/3**.
+    math:
+      - niveau: 2
+        titre: Le calcul en une ligne
+        texte: |
+          Parmi les trois réglages 1, 2, 3 et deux couleurs, au moins deux réglages ont la même couleur (principe des tiroirs). Donc au moins un des trois couples (1,2), (1,3), (2,3) donne la même couleur : $P_{\text{même}} \ge \tfrac13$.
+  - type: observation
+    texte: |
+      Avec des particules **intriquées** (par exemple des spins préparés dans l’état singulet) et trois axes de mesure à 120° : même réglage → **toujours** la même couleur ; réglages différents → **1/4** seulement. Ce n’est pas un petit écart : $1/4 < 1/3$. Les expériences réelles (séance suivante) le confirment avec des polariseurs et des détecteurs de photons.
+  - type: probleme
+    texte: |
+      La physique quantique donne **1/4**, les instructions cachées imposent **au moins 1/3**. **Aucune** instruction préparée à l’avance, fixée à la source et lue localement par chaque boîte, ne reproduit la nature. Pour garder une théorie classique, il faudrait que la boîte d’Alice « sache » quel réglage a choisi Bob (communication plus rapide que la lumière), ou que le choix des réglages soit **déjà lié** à la source (« super-déterminisme »), ou que les résultats ne soient pas définis avant la mesure.
+  - type: idee
+    titre: Un état à deux particules
+    texte: |
+      Pour la mécanique quantique, les deux particules n’ont **pas chacune** une instruction : elles forment **un seul système**, dans un état **intriqué** (le singulet : $\tfrac{1}{\sqrt2}(|\uparrow\downarrow\rangle - |\downarrow\uparrow\rangle)$). Quand Alice mesure son spin, elle obtient « haut » ou « bas » **au hasard** (50/50). Quand Bob mesure selon un axe tourné de $\theta$, la probabilité d’obtenir la même couleur (en inversant la correspondance chez Bob) vaut $\cos^2(\theta/2)$ : $1$ pour $\theta = 0$, $1/4$ pour $\theta = 120^\circ$.
+    math:
+      - niveau: 3
+        titre: Calcul quantique pour le singulet
+        texte: |
+          Si Alice trouve « haut selon $\vec a$ », le spin de Bob est dans l’état « bas selon $\vec a$ ». La probabilité que Bob trouve « haut selon $\vec b$ » vaut $\sin^2(\theta/2)$, où $\theta$ est l’angle entre $\vec a$ et $\vec b$. Après inversion des couleurs chez Bob, la probabilité de même couleur est $\cos^2(\theta/2)$.
+  - type: attention
+    titre: Ce que ça ne dit pas
+    texte: |
+      Ces corrélations **ne permettent pas d’envoyer un message** : Alice voit toujours des couleurs aléatoires 50/50, quel que soit le réglage de Bob. La corrélation n’apparaît qu’**après** avoir comparé les deux listes, par un canal ordinaire. Et « les particules se parlent instantanément » n’est pas une explication : c’est une façon de dire qu’aucune explication locale simple ne marche.
+  - type: animation
+    animation:
+      dossier: mermin
+      n: 26
+      fps: 6
+      legende: l’appareil de Mermin avec des paires intriquées ; la fraction de même couleur à réglages différents tend vers 1/4, sous la borne 1/3
+  - type: app
+    app:
+      id: mermin
+      hash: tab=appareil
+      titre: L’appareil de Mermin
+      consigne: |
+        1) Avec des paires **intriquées**, lance 5000 paires : quelle fraction de même couleur à réglages différents ? 2) Passe à « Instructions cachées » : même question. 3) Dans l’onglet « Instructions cachées », essaie d’atteindre 1/4 : est-ce possible ? 4) Joue au jeu CHSH.
+  - type: comparaison
+    tableau:
+      entetes: ["Situation", "Instructions cachées", "Physique quantique"]
+      lignes:
+        - ["Même réglage", "même couleur (toujours)", "même couleur (toujours)"]
+        - ["Réglages différents", "même couleur dans au moins 1/3 des cas", "même couleur dans 1/4 des cas"]
+        - ["Message possible ?", "non", "non (statistiques de chaque côté 50/50)"]
+qcm:
+  - niveau: decouverte
+    type: prediction
+    justification: true
+    enonce: Dans l’appareil de Mermin, si le comportement vient d’instructions écrites à l’avance, quelle fraction minimale de « même couleur » obtient-on quand les réglages sont différents ?
+    choix:
+      - '0'
+      - '1/4'
+      - '1/3'
+      - '1/2'
+    bonne: 2
+    explications:
+      - 'Impossible : parmi trois réglages et deux couleurs, deux réglages ont toujours la même couleur.'
+      - 'C’est la valeur quantique, plus basse que ce que permettent les instructions.'
+      - 'Au moins un des trois couples de réglages a la même couleur : au moins 1/3.'
+      - 'C’est possible mais ce n’est pas le minimum.'
+  - niveau: comprehension
+    type: qcm
+    enonce: Avec des particules intriquées, on mesure 1/4 de « même couleur » à réglages différents. Que peut-on conclure ?
+    choix:
+      - 'Les instructions cachées sont possibles si la source est assez précise'
+      - 'Aucune instruction écrite à l’avance et lue localement ne peut reproduire ce résultat'
+      - 'Les boîtes communiquent plus vite que la lumière'
+      - 'Le résultat est dû à une erreur de mesure'
+    bonne: 1
+    explications:
+      - 'Le calcul des 8 instructions est exact : 1/4 est inaccessible, quelle que soit la source.'
+      - 'C’est le contenu du théorème de Bell : localité et valeurs préexistantes ne tiennent pas ensemble.'
+      - 'La corrélation n’est pas un signal ; aucun message n’est transmis.'
+      - 'L’écart 1/4 contre 1/3 est confirmé par des millions de mesures.'
+  - niveau: comprehension
+    type: piege
+    enonce: « Quand Alice mesure sa particule, elle envoie une information instantanée à Bob. » Que répondre ?
+    choix:
+      - 'C’est exactement ce qu’on observe'
+      - 'Faux : les résultats de Bob seul sont 50/50 quoi qu’Alice fasse ; la corrélation n’apparaît qu’en comparant les listes'
+      - 'Vrai, mais seulement si les boîtes sont proches'
+      - 'Vrai pour les photons uniquement'
+    bonne: 1
+    explications:
+      - 'On observe des corrélations, pas la transmission d’un message contrôlable.'
+      - 'Théorème de non-communication : Alice ne peut pas choisir ce que verra Bob.'
+      - 'La distance ne change rien.'
+      - 'Le raisonnement vaut pour tous les systèmes quantiques.'
+  - niveau: approfondissement
+    type: ouverte
+    enonce: Explique avec tes mots pourquoi 8 instructions possibles impliquent « au moins 1/3 » de même couleur à réglages différents.
+    corrige: Chaque instruction attribue une couleur à chacun des trois réglages. Avec deux couleurs et trois réglages, deux au moins ont la même couleur (principe des tiroirs). Parmi les trois couples de réglages différents, il y en a donc au moins un de même couleur, soit au moins 1/3 des couples ; la moyenne sur des instructions mélangées ne peut pas passer sous 1/3.
+maison:
+  - titre: Le jeu des gants et des cartes
+    texte: |
+      Prépare 8 papiers avec les 8 instructions (R/V pour 1, 2, 3). Tire-en un au hasard pour « Alice et Bob » (même papier), choisis deux réglages au hasard, compare. Répète 60 fois : tu dois trouver une fraction de même couleur ≥ 1/3 pour les réglages différents. Pourquoi ?
+synthese:
+  - les « instructions cachées » imposent au moins 1/3 de même couleur à réglages différents (appareil de Mermin)
+  - l’intrication donne 1/4 : aucune instruction écrite à l’avance et locale ne reproduit la nature
+  - Bell (1964) a transformé un débat philosophique en expérience
+  - les corrélations n’envoient aucun message : seuls les résultats comparés les révèlent
+notes_enseignant: |
+  Séance centrale : 60 minutes sans hâte. Ordre conseillé : gants (10 min) → EPR (10 min) → appareil de Mermin avec la simulation (20 min) → calcul des 8 instructions (10 min) → QCM (10 min). Le jeu CHSH (onglet 3) prépare la séance 22 (intrication II). Hypothèses du théorème de Bell : localité, réalisme, liberté de choix des réglages, résultats uniques ; on peut en abandonner une, aucune explication simple ne les conserve toutes.

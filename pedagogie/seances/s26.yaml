@@ -1,0 +1,130 @@
+id: s26
+numero: 26
+titre: L’entropie et la flèche du temps
+question: Pourquoi le temps a-t-il un sens, alors que les lois de la mécanique fonctionnent aussi à l’envers ?
+duree: 60
+prerequis: température, énergie, probabilités (pièces, dés)
+apps: [entropie]
+atelier:
+  fichier: atelier_08
+  consigne: Simulation de la désintégration (hasard) : modifie le programme pour simuler l’urne d’Ehrenfest (deux boîtes) et observe le retour vers l’équilibre.
+objectifs:
+  - décrire des expériences d’irréversibilité (détente de Joule, mélange, conduction)
+  - comprendre l’entropie comme le logarithme du nombre de façons de réaliser un état ($S = k\ln\Omega$)
+  - voir pourquoi le second principe est statistique et ce que « flèche du temps » veut dire
+etapes:
+  - type: question
+    texte: |
+      Tu filmes une goutte d’encre qui se diffuse dans l’eau, une tasse de café qui refroidit, un verre qui tombe et se brise. Tu passes le film **à l’envers** : **tu sais immédiatement qu’il est à l’envers**. **Pourquoi ?** Les lois du mouvement (Newton, Maxwell) sont pourtant les mêmes dans les deux sens du temps. Écris une hypothèse.
+  - type: experience
+    titre: Trois expériences et une idée
+    texte: |
+      **Carnot (1824)** : une machine thermique ne transforme pas toute la chaleur en travail. **Joule (1845)** : un gaz qui se détend dans le vide ne change pas de température, mais on ne le **voit jamais** revenir dans la moitié initiale. **Clausius (1865)** invente l’**entropie** : $dS = \delta Q/T$ ; elle ne **diminue jamais** pour un système isolé. **À la maison** : mélange d’encre ou de sucre, deux verres d’eau chaude et froide en contact, 100 pièces lancées au hasard.
+  - type: classique
+    texte: |
+      Pour la mécanique de Newton : si on **inverse toutes les vitesses** des particules d’un gaz, il reconstitue exactement sa configuration passée. Les molécules d’un gaz étalé pourraient **tout aussi bien** revenir dans la moitié d’origine. La mécanique **n’interdit** ni la compression spontanée ni le transfert de chaleur du froid vers le chaud.
+  - type: observation
+    texte: |
+      Pourtant, **jamais** : un gaz ne se concentre dans un coin, la chaleur passe du chaud au froid, l’encre se répand mais ne se rassemble pas. Les phénomènes macroscopiques sont **irréversibles** : le **second principe** dit que l’entropie d’un système isolé **ne diminue pas**.
+  - type: probleme
+    texte: |
+      D’où vient l’irréversibilité ? Les lois microscopiques sont **réversibles**, les phénomènes macroscopiques **ne le sont pas** (Loschmidt, 1876 : si on inverse les vitesses, le gaz devrait se recomprimer).
+  - type: idee
+    titre: Boltzmann, 1877 : compter les façons
+    texte: |
+      Un **état macroscopique** (« 50 particules à gauche, 50 à droite ») est réalisé par un nombre $\Omega$ de **configurations microscopiques**. « Toutes à gauche » n’en a qu’**une**, « moitié-moitié » un nombre colossal. Si le système explore les configurations **au hasard**, il passe presque tout son temps dans les états les plus nombreux, donc **évolue vers eux**. L’entropie $S = k_B\ln\Omega$ mesure ce nombre. L’irréversibilité est **statistique** : revenir en arrière n’est pas impossible, c’est **absurdement improbable**. La flèche du temps vient d’une **condition initiale** de très basse entropie (l’Univers primordial).
+    math:
+      - niveau: 2
+        titre: Probabilité de revenir
+        texte: |
+          Pour $N$ particules qui peuvent être à gauche ou à droite, la probabilité qu’elles soient **toutes** à gauche est $2^{-N}$ : $N = 10$ : 1 chance sur 1000 ; $N = 100$ : $10^{-30}$ ; $N = 10^{23}$ : pratiquement $10^{-3\times10^{22}}$.
+      - niveau: 3
+        titre: Entropie et température
+        texte: |
+          $S = k_B\ln\Omega$ avec $\Omega(N, q) = \binom{q + N - 1}{q}$ pour un solide d’Einstein ($N$ oscillateurs, $q$ quanta). La **température** se définit par $\dfrac1T = \dfrac{\partial S}{\partial U}$. Deux corps en contact échangent de l’énergie jusqu’à maximiser $S_A + S_B$, c’est-à-dire jusqu’à l’égalité des températures.
+      - niveau: 4
+        titre: Information et entropie (Landauer)
+        texte: |
+          **Maxwell (1867)** imagine un « démon » qui trie les molécules sans travail apparent. **Landauer (1961)** : effacer un bit coûte au minimum $k_BT\ln 2$ d’énergie dissipée ; une expérience de 2012 (Bérut et al.) a vérifié cette limite. L’entropie de Shannon $-\sum p_i\ln p_i$ a la même forme que celle de Gibbs.
+  - type: attention
+    texte: |
+      L’entropie n’est **pas** « le désordre » au sens du rangement d’une chambre : c’est le **logarithme du nombre de micro-états** compatibles avec ce que l’on sait du système. Elle **peut diminuer localement** (congélateur, être vivant) si elle augmente davantage ailleurs. Avec 10 particules on voit des retours, avec $10^{23}$ jamais. Un **trou noir** a une entropie proportionnelle à l’aire de son horizon ($S = kc^3A/4G\hbar$ ; Bekenstein, Hawking) : le lien entre gravitation, quantique et thermodynamique est un sujet de recherche.
+  - type: animation
+    animation:
+      dossier: gaz
+      n: 26
+      fps: 6
+      legende: détente d’un gaz initialement dans la moitié gauche ; le nombre de particules à gauche tend vers N/2 et fluctue
+  - type: app
+    app:
+      id: entropie
+      hash:
+      titre: Détente, solides en contact, entropie des trous noirs
+      consigne: |
+        1) Gaz : règle $N = 10$ puis $N = 200$ : le gaz revient-il à gauche ? 2) Deux solides : l’énergie circule-t-elle de A (chaud) vers B (froid) ? Quand s’arrête-t-elle ? 3) Trou noir : de combien l’entropie augmente-t-elle quand on multiplie la masse par 10 ?
+  - type: comparaison
+    tableau:
+      entetes: ["Point de vue", "Mécanique microscopique", "Thermodynamique macroscopique"]
+      lignes:
+        - ["Sens du temps", "réversible", "irréversible (entropie croissante)"]
+        - ["Retour à l’état initial", "possible en principe", "extrêmement improbable pour $N$ grand"]
+        - ["Entropie", "—", "$S = k_B\\ln\\Omega$"]
+qcm:
+  - niveau: decouverte
+    type: prediction
+    justification: true
+    enonce: On lâche 8 pièces au hasard plusieurs fois. Quelle répartition « pile/face » sera la plus fréquente ?
+    choix:
+      - 'Les 8 piles'
+      - '4 piles et 4 faces'
+      - '7 piles et 1 face'
+      - 'Toutes les répartitions sont équiprobables'
+    bonne: 1
+    explications:
+      - 'Une seule configuration : probabilité 1/256.'
+      - '$\binom{8}{4} = 70$ configurations sur 256 : la plus probable.'
+      - '8 configurations sur 256.'
+      - 'Leurs nombres de configurations diffèrent.'
+  - niveau: comprehension
+    type: qcm
+    enonce: Pourquoi la chaleur va-t-elle du chaud vers le froid ?
+    choix:
+      - 'Une loi interdit le contraire'
+      - 'Parce qu’il y a beaucoup plus de façons de répartir l’énergie quand elle est partagée : c’est l’état le plus probable'
+      - 'Parce que le froid attire la chaleur'
+      - 'Parce que la chaleur est un fluide'
+    bonne: 1
+    explications:
+      - 'Aucune loi microscopique ne l’interdit absolument.'
+      - 'L’entropie (nombre de micro-états) est maximale quand les températures sont égales.'
+      - 'Il n’y a pas d’attraction.'
+      - 'La théorie du calorique est abandonnée.'
+  - niveau: comprehension
+    type: piege
+    enonce: « L’entropie est le désordre : un bureau en désordre a une entropie plus grande. » Cette phrase est…
+    choix:
+      - 'Exacte'
+      - 'Trompeuse : l’entropie compte les micro-états compatibles avec l’état macroscopique'
+      - 'Exacte seulement pour les gaz'
+      - 'Sans rapport avec l’entropie'
+    bonne: 1
+    explications:
+      - 'Un ordre ou un désordre « visuel » n’est pas l’entropie.'
+      - 'Ce sont les configurations microscopiques qui comptent.'
+      - 'Le principe est général.'
+      - 'Le lien est le comptage, pas le rangement.'
+  - niveau: approfondissement
+    type: ouverte
+    enonce: Pourquoi un congélateur ou un être vivant ne violent-ils pas le second principe alors que leur entropie diminue ?
+    corrige: Ce ne sont pas des systèmes isolés. L’entropie d’un système peut diminuer si elle augmente d’au moins autant dans son environnement (chaleur rejetée, déchets). Le second principe s’applique à l’ensemble isolé : l’entropie totale ne diminue pas.
+maison:
+  - titre: L’expérience des 100 pièces
+    texte: |
+      Pose 100 pièces face visible. Retourne au hasard 5 pièces par tour pendant 50 tours : combien de piles à la fin ? Pourquoi le nombre se stabilise-t-il autour de 50 sans jamais revenir à 100 ? Calcule $2^{-100}$.
+synthese:
+  - les lois microscopiques sont réversibles ; les phénomènes macroscopiques ne le sont pas
+  - $S = k_B\ln\Omega$ : l’entropie compte les façons de réaliser un état
+  - le second principe est statistique : le retour en arrière est possible mais absurdement improbable
+  - la flèche du temps vient d’une condition initiale de basse entropie
+notes_enseignant: |
+  Demande du père d’Arthur : aborder l’entropie par les expériences (Joule, mélange, conduction, pièces). L’application simule : (1) un gaz de $N$ particules rebondissant dans une boîte, (2) deux solides d’Einstein en contact (multiplicités exactes), (3) l’entropie de Bekenstein–Hawking. Prolongements : démon de Maxwell, principe de Landauer, entropie de Shannon, entropie des trous noirs (lien avec la séance 23).

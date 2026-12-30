@@ -1,0 +1,122 @@
+id: s16
+numero: 16
+titre: L’effet Compton
+question: Un photon peut-il pousser un électron comme une bille, en lui donnant de la quantité de mouvement ?
+duree: 60
+prerequis: séances 1 à 3 (photons, $E = hf$), conservation de l’énergie et de la quantité de mouvement
+apps: [compton]
+atelier:
+  fichier: atelier_02
+  consigne: Fréquence et énergie d’un photon selon sa couleur. Calcule l’énergie d’un photon X de 7,1 pm (avec $\lambda = hc/E$) et compare avec l’énergie de liaison d’un électron de valence.
+objectifs:
+  - décrire l’expérience de Compton (1923) et la prédiction classique de Thomson
+  - utiliser la conservation de l’énergie et de la quantité de mouvement pour un photon
+  - calculer le décalage $\Delta\lambda = \dfrac{h}{m_e c}(1-\cos\theta)$
+etapes:
+  - type: question
+    texte: |
+      Tu sais que la lumière échange son énergie par paquets $E = hf$. Mais un paquet d’énergie a-t-il aussi une **quantité de mouvement** ? **Un rayon X qui frappe un électron fait-il comme une boule de billard ?** Que devient alors sa longueur d’onde ? Écris ta prédiction.
+  - type: experience
+    titre: Compton, Washington University, 1923
+    texte: |
+      Arthur Compton envoie un faisceau de **rayons X** de longueur d’onde connue ($\lambda \approx 71$ pm) sur un bloc de **graphite** et mesure la longueur d’onde de la lumière **diffusée** dans différentes directions avec un spectromètre à cristal.
+  - type: classique
+    titre: Ce que prédit l’onde électromagnétique classique
+    texte: |
+      Pour Thomson : une onde de fréquence $f$ fait **osciller** un électron libre à la **même fréquence** $f$, et l’électron **rayonne** à $f$ dans toutes les directions. La lumière diffusée a donc **exactement la même longueur d’onde**, quel que soit l’angle ($\Delta\lambda = 0$).
+  - type: observation
+    texte: |
+      Compton observe deux raies dans la lumière diffusée : l’une à la **longueur d’onde incidente**, l’autre **plus grande**. L’écart $\Delta\lambda$ **dépend de l’angle** $\theta$ (nul vers l’avant, maximal vers l’arrière) et **pas** de la longueur d’onde incidente ni de l’intensité. Pour $\theta = 90^\circ$ : $\Delta\lambda \approx 2{,}43$ pm.
+  - type: probleme
+    texte: |
+      Une onde classique ne peut pas expliquer un changement de fréquence qui dépend de l’**angle**. Et il faut comprendre pourquoi l’électron **recule** : il a reçu de l’énergie et de la quantité de mouvement.
+  - type: idee
+    titre: Le photon a une quantité de mouvement $p = h/\lambda$
+    texte: |
+      Compton traite la diffusion comme un **choc entre deux particules** : un photon (énergie $hf$, quantité de mouvement $p = h/\lambda$) et un électron au repos. Il écrit la conservation de l’**énergie** et de la **quantité de mouvement** (vectorielle, comme au billard). Le photon cède de l’énergie : sa longueur d’onde **augmente**. Le calcul redonne exactement le décalage observé. **Les photons portent de l’énergie *et* de la quantité de mouvement.**
+    math:
+      - niveau: 2
+        titre: Le résultat
+        texte: |
+          $$\Delta\lambda = \lambda' - \lambda = \frac{h}{m_e c}\,(1-\cos\theta),\qquad \frac{h}{m_e c} = 2{,}426\ \text{pm}.$$
+          $\theta = 0$ : $0$ ; $\theta = 90^\circ$ : $2{,}43$ pm ; $\theta = 180^\circ$ : $4{,}85$ pm.
+      - niveau: 3
+        titre: Démonstration
+        texte: |
+          Énergie : $\dfrac{hc}{\lambda} + m_ec^2 = \dfrac{hc}{\lambda'} + E_e$, avec $E_e = \sqrt{p_e^2c^2 + m_e^2c^4}$. Quantité de mouvement : $\vec p_\gamma = \vec p'_\gamma + \vec p_e$, donc $p_e^2 = p_\gamma^2 + p_\gamma'^2 - 2p_\gamma p'_\gamma\cos\theta$. En éliminant $\vec p_e$ et $E_e$ : $\dfrac{1}{E'} - \dfrac{1}{E} = \dfrac{1-\cos\theta}{m_ec^2}$, soit $\Delta\lambda = \dfrac{h}{m_ec}(1-\cos\theta)$.
+  - type: attention
+    texte: |
+      La raie **non décalée** vient des photons diffusés sur des électrons **fortement liés** : le choc est avec l’**atome entier**, bien plus lourd ($m \to M$, $\Delta\lambda \to 0$). Et l’effet est **imperceptible pour la lumière visible** : à 500 nm, $\Delta\lambda/\lambda \approx 5\times10^{-6}$ (il faut des rayons X ou $\gamma$).
+  - type: app
+    app:
+      id: compton
+      hash:
+      titre: Choc photon-électron
+      consigne: |
+        1) Mets $\theta = 90^\circ$ : $\Delta\lambda$ ? 2) Change la longueur d’onde incidente : $\Delta\lambda$ change-t-il ? 3) « Mesures simulées » : vers quelle courbe tendent-elles ? Que prédit la théorie classique ?
+  - type: comparaison
+    tableau:
+      entetes: ["Observation", "Onde classique (Thomson)", "Photon (Compton)"]
+      lignes:
+        - ["Longueur d’onde diffusée", "identique à l’incidente", "plus grande : $\\lambda' = \\lambda + \\Delta\\lambda$"]
+        - ["Dépendance en $\\theta$", "aucune", "$\\Delta\\lambda \\propto 1 - \\cos\\theta$"]
+        - ["Électron", "oscille", "recule avec énergie et quantité de mouvement"]
+qcm:
+  - niveau: decouverte
+    type: prediction
+    justification: true
+    enonce: Un rayon X est rétrodiffusé à 180° sur un électron au repos. La longueur d’onde diffusée est…
+    choix:
+      - 'Plus petite que l’incidente'
+      - 'Égale à l’incidente'
+      - 'Plus grande d’environ 4,85 pm'
+      - 'Infinie'
+    bonne: 2
+    explications:
+      - 'Le photon cède de l’énergie à l’électron : sa longueur d’onde augmente.'
+      - 'C’est la prédiction classique (Thomson), contredite par l’expérience.'
+      - '$\Delta\lambda = 2 \times 2{,}426 = 4{,}85$ pm : la valeur maximale.'
+      - 'Elle reste finie.'
+  - niveau: comprehension
+    type: qcm
+    enonce: Pourquoi l’effet Compton est-il invisible avec de la lumière visible ?
+    choix:
+      - 'Les électrons n’interagissent pas avec la lumière visible'
+      - 'Le décalage est fixe (2,43 pm) et négligeable devant 500 nm'
+      - 'La lumière visible n’est pas faite de photons'
+      - 'Il n’existe que pour les neutrons'
+    bonne: 1
+    explications:
+      - 'Elle interagit, mais l’effet n’est pas mesurable.'
+      - '$\Delta\lambda/\lambda \approx 5\times10^{-6}$ à 500 nm.'
+      - 'Elle en est faite.'
+      - 'Il concerne les électrons.'
+  - niveau: comprehension
+    type: piege
+    enonce: Pourquoi la raie non décalée existe-t-elle aussi dans le spectre de Compton ?
+    choix:
+      - 'Parce que le photon n’a parfois pas de quantité de mouvement'
+      - 'Parce que certains photons diffusent sur des électrons fortement liés : le choc est avec l’atome entier, beaucoup plus lourd'
+      - 'Parce que la conservation de l’énergie est violée'
+      - 'C’est une erreur de mesure'
+    bonne: 1
+    explications:
+      - 'Tout photon a $p = h/\lambda$.'
+      - 'Avec une masse $M \gg m_e$, $\Delta\lambda = h(1-\cos\theta)/(Mc)$ est très petit.'
+      - 'L’énergie est conservée.'
+      - 'Elle est réelle et prévue.'
+  - niveau: approfondissement
+    type: ouverte
+    enonce: Pourquoi la conservation de la quantité de mouvement (et pas seulement de l’énergie) est-elle indispensable pour trouver la formule de Compton ?
+    corrige: L’énergie seule ne fixe pas l’angle de diffusion (deux inconnues). La quantité de mouvement, vectorielle, fournit deux équations supplémentaires et relie le décalage à l’angle $\theta$. Sans elle, on ne retrouve pas la dépendance en $1 - \cos\theta$.
+maison:
+  - titre: Un choc à deux billes
+    texte: |
+      Avec deux billes de billard (une cible au repos), mesure l’angle de diffusion de la bille incidente et compare avec la conservation de l’énergie et de la quantité de mouvement. Quelle analogie avec le choc photon-électron ?
+synthese:
+  - l’onde classique prévoit une diffusion sans changement de longueur d’onde
+  - Compton mesure $\Delta\lambda = (h/m_ec)(1-\cos\theta)$ : le photon a une quantité de mouvement $p = h/\lambda$
+  - le choc photon-électron conserve énergie et quantité de mouvement
+  - effet visible seulement pour des rayons X ou $\gamma$
+notes_enseignant: |
+  Compton (prix Nobel 1927). Avec l’effet photoélectrique, c’est l’un des arguments historiques les plus convaincants en faveur du photon. L’application simule la raie décalée avec un bruit gaussien de 0,12 pm ; l’angle de recul est calculé par les formules de conservation.

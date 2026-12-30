@@ -1,0 +1,123 @@
+id: s30
+numero: 30
+titre: Les symétries prédisent des particules (Gell-Mann, jauge, Higgs)
+question: Comment une symétrie peut-elle faire prédire une particule qu’on n’a jamais vue ?
+duree: 60
+prerequis: séance 21 (carte d’identité), séance 27 (interactions), séance 28 (masse et Higgs)
+apps: [symetries]
+objectifs:
+  - énoncer le théorème de Noether (symétrie ⇒ conservation)
+  - raconter la prédiction de l’Ω⁻ par Gell-Mann (1962) et vérifier le calcul de sa masse
+  - comprendre le principe de la brisure de symétrie qui donne leur masse à W, Z et aux fermions
+etapes:
+  - type: question
+    texte: |
+      Tu as une grille avec neuf cases remplies et une dixième vide, et tu sais que la grille doit suivre un motif régulier. **Peux-tu dire ce qui manque dans la dixième case ?** Peux-tu même dire **combien ça pèse** ? Voilà ce qu’a fait Gell-Mann pour une particule. Écris comment tu t’y prendrais.
+  - type: experience
+    titre: Un zoo de particules (années 1950–60)
+    texte: |
+      Les accélérateurs découvrent des **centaines** de « particules » en interaction forte (hadrons) : protons, neutrons, pions, kaons, Λ, Σ, Ξ, Δ… On les croit toutes élémentaires, sans lien entre elles. Pourtant, en les rangeant selon leur **charge électrique Q** et leur **étrangeté S** (une propriété découverte en 1953), des **figures géométriques régulières** apparaissent : des **octets** (8 particules) et un **décuplet** (10 particules de spin 3/2). En 1962, il manque **un** membre du décuplet.
+  - type: classique
+    texte: |
+      Pour la physique de l’époque, les particules sont des objets indépendants, chacun avec sa masse, sa charge… sans aucune raison pour que des **motifs** apparaissent. Les **masses** doivent être mesurées une à une.
+  - type: observation
+    texte: |
+      Neuf baryons de spin 3/2 sont connus. Ils s’alignent dans le plan (I₃, S) et les masses des lignes successives (Δ : 1232, Σ* : 1385, Ξ* : 1530 MeV) sont **régulièrement espacées** (≈ 150 MeV). **Février 1964, Brookhaven** : une chambre à bulles montre la trace d’une particule de charge −1, d’étrangeté −3 et de **masse 1672 MeV** : l’**Ω⁻**, exactement à la place prévue.
+  - type: probleme
+    texte: |
+      Pourquoi ces motifs ? Pourquoi la masse prédite est-elle bonne à 1 % près ? Et plus généralement : **que prédit une symétrie ?**
+  - type: idee
+    titre: Symétrie ⇒ multiplets, conservation, interactions
+    texte: |
+      **Noether (1918)** : toute symétrie continue donne une loi de conservation (énergie, quantité de mouvement, moment cinétique, charge électrique…). **Gell-Mann et Zweig (1964)** : les hadrons sont faits de **quarks** (u, d, s à l’époque) ; la symétrie SU(3) de **saveur** (u, d, s presque équivalents) range les hadrons en octets et décuplets, et relie leurs masses. **Jauge** : si l’on exige qu’une symétrie soit valable **localement** (en chaque point indépendamment), il faut ajouter des champs qui la compensent : ce sont les **bosons d’interaction**. U(1) donne le **photon**, SU(2) × U(1) les **W, Z et le photon**, SU(3) de couleur les **huit gluons**. **Brisure** : si le **vide** n’a pas la symétrie des lois (comme un crayon en équilibre sur sa pointe qui tombe d’un côté), les particules acquièrent une masse : c’est le **mécanisme de Higgs** (1964), qui donne aux **W et Z** leur masse mais pas au photon. Il prédit un boson : le **Higgs**, trouvé en **2012**.
+    math:
+      - niveau: 2
+        titre: Prédire la masse de l’Ω⁻
+        texte: |
+          Les trois premières lignes du décuplet : 1232, 1385, 1530 MeV. L’espacement moyen est $(1530 - 1232)/2 = 149$ MeV. Quatrième ligne : $1530 + 149 = 1679$ MeV. Mesure : $1672{,}45$ MeV : écart de $0{,}4\,\%$. Charge : $Q = I_3 + (B + S)/2 = 0 + (1 - 3)/2 = -1$.
+      - niveau: 3
+        titre: Dix états, huit états
+        texte: |
+          Trois saveurs de quarks : $3\otimes3\otimes3 = 10_S \oplus 8_{MS} \oplus 8_{MA} \oplus 1_A$. Les baryons de spin 3/2 (symétrie complète) forment le décuplet à 10 états ; ceux de spin ½ forment l’octet. Relation de **Gell-Mann–Nishijima** : $Q = I_3 + (B+S)/2$.
+      - niveau: 4
+        titre: Le potentiel de Higgs
+        texte: |
+          $V(\phi) = \mu^2|\phi|^2 + \lambda|\phi|^4$ avec $\mu^2 < 0$ : le minimum n’est pas en $\phi = 0$ mais sur un cercle (« chapeau mexicain ») de rayon $v/\sqrt2$, avec $v = 246$ GeV. Choisir un point du cercle **brise** spontanément la symétrie SU(2) × U(1) ; la masse du W vaut $m_W = g\,v/2 \approx 0{,}65 \times 246/2 \approx 80$ GeV (mesurée : 80,4 GeV).
+  - type: attention
+    titre: Prédire n’est pas toujours réussir
+    texte: |
+      Toutes les symétries proposées n’ont pas été confirmées : la **désintégration du proton** prédite par les théories de grande unification les plus simples n’a **jamais été observée** (durée de vie > $10^{34}$ ans) ; la **supersymétrie** n’a pas été vue au LHC. Une théorie scientifique **prend des risques** : c’est sa force. Distinguer ce qui est **établi** (Ω⁻, W, Z, Higgs), ce qui est **prédit mais non vu** (désintégration du proton, partenaires supersymétriques) et ce qui est **spéculatif** (cordes), c’est le travail d’un physicien honnête.
+  - type: app
+    app:
+      id: symetries
+      hash: tab=decuplet
+      titre: Noether, décuplet, chronologie des prédictions
+      consigne: |
+        1) Onglet 1 : relie chaque symétrie à sa grandeur conservée. 2) Onglet 2 : cache l’Ω⁻, lis la masse prédite, puis « révèle la découverte ». 3) Onglet 3 : quel délai entre prédiction et découverte pour chaque objet ? Lequel a attendu le plus longtemps ?
+  - type: comparaison
+    tableau:
+      entetes: ["Objet", "Prédit par", "Découvert"]
+      lignes:
+        - ["Positron", "Dirac (1931)", "Anderson (1932)"]
+        - ["Ω⁻", "Gell-Mann (1962)", "Brookhaven (1964)"]
+        - ["W et Z", "Glashow, Weinberg, Salam (1967–68)", "CERN (1983)"]
+        - ["Higgs", "Englert, Brout, Higgs (1964)", "CERN (2012)"]
+qcm:
+  - niveau: decouverte
+    type: prediction
+    justification: true
+    enonce: Un physicien constate que les lois de la physique sont les mêmes aujourd’hui et demain. Quelle grandeur se conserve, d’après Noether ?
+    choix:
+      - 'La charge électrique'
+      - 'L’énergie'
+      - 'Le moment cinétique'
+      - 'La quantité de mouvement'
+    bonne: 1
+    explications:
+      - 'La charge correspond à une symétrie de phase.'
+      - 'Symétrie par translation dans le temps ⟹ conservation de l’énergie.'
+      - 'Il correspond à l’invariance par rotation.'
+      - 'Elle correspond à l’invariance par translation dans l’espace.'
+  - niveau: comprehension
+    type: qcm
+    enonce: Pourquoi la prédiction de l’Ω⁻ a-t-elle été considérée comme un grand succès ?
+    choix:
+      - 'La particule, de masse prévue à 1 % près, a été trouvée deux ans après, avec la charge et l’étrangeté annoncées'
+      - 'Elle avait déjà été observée avant la prédiction'
+      - 'Elle était la plus légère des particules'
+      - 'Elle a été trouvée par hasard'
+    bonne: 0
+    explications:
+      - 'Prédiction (1962) puis découverte (1964) avec les propriétés annoncées.'
+      - 'Elle manquait justement au décuplet.'
+      - 'Sa masse est supérieure à celle du proton.'
+      - 'On la cherchait précisément.'
+  - niveau: comprehension
+    type: piege
+    enonce: « Le boson de Higgs a été inventé en 2012. » Que répondre ?
+    choix:
+      - 'Vrai : il n’existait pas avant'
+      - 'Faux : il a été prédit en 1964 ; en 2012, on l’a observé'
+      - 'Vrai : c’est une particule fabriquée en laboratoire'
+      - 'Faux : il n’a jamais été observé'
+    bonne: 1
+    explications:
+      - 'La découverte n’est pas l’invention.'
+      - 'Prédiction : 1964 (Englert, Brout, Higgs) ; observation : 2012 (ATLAS, CMS).'
+      - 'Il est produit en collisions mais il appartient à la nature.'
+      - 'Il a été observé avec une masse de 125 GeV.'
+  - niveau: approfondissement
+    type: ouverte
+    enonce: Pourquoi dit-on que les interactions « viennent d’une symétrie » ?
+    corrige: Si l’on exige qu’une symétrie interne soit valable indépendamment en chaque point de l’espace-temps (symétrie locale ou de jauge), les équations ne sont cohérentes qu’en ajoutant un champ de jauge (un boson sans masse au départ) : U(1) donne le photon, SU(2) × U(1) les W, Z et le photon, SU(3) les gluons. L’interaction est donc la conséquence de la symétrie locale.
+maison:
+  - titre: Refaire la prédiction
+    texte: |
+      Avec $m_\Delta = 1232$, $m_{\Sigma^*} = 1385$, $m_{\Xi^*} = 1530$ MeV, calcule l’espacement moyen puis la masse de l’Ω⁻ prédite. Compare avec 1672 MeV. Pourquoi ce « calcul de coin de table » est-il spectaculaire ?
+synthese:
+  - Noether : une symétrie continue ⟹ une grandeur conservée
+  - les symétries de saveur rangent les hadrons en octets et décuplets ; l’Ω⁻ est prédite (1962) et trouvée (1964)
+  - une symétrie locale impose des bosons d’interaction (photon, W, Z, gluons)
+  - la brisure spontanée de symétrie (Higgs) donne leur masse aux W, Z et aux fermions ; boson trouvé en 2012
+notes_enseignant: |
+  La séance donne à Arthur le fil « symétrie → particule → expérience ». L’espacement régulier est la règle de l’équidistance des lignes du décuplet (conséquence de la brisure de SU(3) au premier ordre, relation de Gell-Mann–Okubo). L’application calcule l’espacement à partir des trois premières lignes. La valeur mesurée de l’Ω⁻ est 1672,45 MeV ; Gell-Mann avait annoncé ≈ 1685 MeV.

@@ -1,0 +1,113 @@
+id: s17
+numero: 17
+titre: L’expérience de Franck et Hertz
+question: Un atome peut-il absorber n’importe quelle quantité d’énergie, ou seulement des paquets bien précis ?
+duree: 60
+prerequis: séances 3 et 4 (photons, niveaux d’énergie)
+apps: [franck_hertz]
+objectifs:
+  - décrire le montage de Franck et Hertz (1914) et la courbe de courant obtenue
+  - expliquer pourquoi des creux espacés de 4,9 V prouvent des niveaux d’énergie discrets
+  - relier les 4,9 eV à la raie ultraviolette du mercure à 254 nm
+etapes:
+  - type: question
+    texte: |
+      Pour Bohr (1913) les atomes ont des **niveaux d’énergie** discrets, mais personne n’a encore vu un atome absorber de l’énergie par **paquets** quand on le bombarde avec des **électrons**. Tu bombardes de la vapeur de mercure avec des électrons d’énergie croissante. **Que prédis-tu pour le courant d’électrons qui traversent la vapeur ?**
+  - type: experience
+    titre: Berlin, 1914 — James Franck et Gustav Hertz
+    texte: |
+      Un tube contient de la **vapeur de mercure** à basse pression. Une cathode chauffée émet des électrons ; une **grille** portée à la tension $U$ leur donne l’énergie $eU$ ; derrière la grille, une plaque collectrice est légèrement **plus négative** (contre-tension d’environ 1,5 V) : seuls les électrons qui ont encore assez d’énergie la rejoignent. On mesure le **courant** $I$ de la plaque en fonction de $U$.
+  - type: classique
+    texte: |
+      Pour un atome **sans niveaux**, chaque choc électron-atome retire une **fraction quelconque** de l’énergie de l’électron. Plus on accélère, plus il en reste à l’arrivée : le courant doit **augmenter régulièrement** avec $U$, sans structure.
+  - type: observation
+    texte: |
+      Le courant augmente jusqu’à $U \approx 4{,}9$ V, puis **chute brutalement**, remonte, chute de nouveau vers **9,8 V**, puis **14,7 V**… Les creux sont **régulièrement espacés de 4,9 V**. Le tube émet de la **lumière ultraviolette** de longueur d’onde 253,7 nm.
+  - type: probleme
+    texte: |
+      Le courant ne devrait pas avoir de creux. Que signifie l’espacement **constant** de 4,9 V ? Pourquoi une chute brutale ? Et pourquoi une raie UV précise ?
+  - type: idee
+    titre: Des niveaux d’énergie : des paquets de 4,9 eV
+    texte: |
+      Un atome de mercure ne peut absorber **que** $\Delta E = 4{,}9$ eV (passage du niveau fondamental au premier niveau excité), ou rien. Tant que $eU < 4{,}9$ eV, les chocs sont **élastiques** : le courant monte. Dès que $eU \ge 4{,}9$ eV, un électron peut **exciter** un atome et perd **d’un coup 4,9 eV** : il ne vainc plus la contre-tension : le courant **chute**. À $9{,}8$ V il peut exciter **deux fois**, etc. L’atome excité revient en émettant un photon de 4,9 eV, soit $\lambda = hc/\Delta E = 1240/4{,}9 \approx 253$ nm : **exactement la raie UV observée**.
+    math:
+      - niveau: 2
+        titre: Vérification numérique
+        texte: |
+          $\lambda = \dfrac{hc}{\Delta E} = \dfrac{1239{,}8\ \text{eV·nm}}{4{,}9\ \text{eV}} \approx 253\ \text{nm}$, contre $253{,}7$ nm mesuré : deux expériences (collision d’électrons, émission de lumière) mesurent **la même énergie**.
+  - type: attention
+    texte: |
+      Les creux ne sont pas exactement à 4,9 V, 9,8 V… à cause du **potentiel de contact** et de la dispersion en énergie des électrons : on mesure surtout **l’écart** entre creux. L’application simule des électrons indépendants (Monte-Carlo) : elle illustre le mécanisme, pas les détails d’un tube réel.
+  - type: app
+    app:
+      id: franck_hertz
+      hash:
+      titre: Franck–Hertz
+      consigne: |
+        1) Balaie la tension : repère les creux ; quel est l’écart moyen ? 2) Change le libre parcours moyen (pression de vapeur). 3) Compare avec la prévision « atome sans niveaux » (pointillés).
+  - type: comparaison
+    tableau:
+      entetes: ["Courbe I(U)", "Atome sans niveaux", "Atome à niveaux"]
+      lignes:
+        - ["Allure", "croissante, sans creux", "creux régulièrement espacés"]
+        - ["Écart entre creux", "—", "4,9 V (énergie d’excitation)"]
+        - ["Lumière émise", "continue", "raie à 253,7 nm"]
+qcm:
+  - niveau: decouverte
+    type: prediction
+    justification: true
+    enonce: On accélère des électrons à 3 V dans de la vapeur de mercure. Peuvent-ils exciter un atome ?
+    choix:
+      - 'Oui, avec une probabilité faible'
+      - 'Non : 3 eV < 4,9 eV, le choc est élastique'
+      - 'Oui, mais ils perdent seulement 3 eV'
+      - 'Oui, à condition de chauffer le tube'
+    bonne: 1
+    explications:
+      - 'Il n’existe aucun niveau accessible à 3 eV.'
+      - 'L’atome ne peut absorber que 4,9 eV (ou rien).'
+      - 'Il n’absorbe pas une fraction.'
+      - 'La température n’y change rien.'
+  - niveau: comprehension
+    type: qcm
+    enonce: Pourquoi le courant chute-t-il juste au-dessus de 4,9 V ?
+    choix:
+      - 'Les électrons sont absorbés par la grille'
+      - 'Après avoir excité un atome, l’électron n’a plus assez d’énergie pour franchir la contre-tension'
+      - 'Le mercure devient solide'
+      - 'La vapeur devient transparente'
+    bonne: 1
+    explications:
+      - 'La grille ne change pas de comportement à 4,9 V.'
+      - 'Il perd 4,9 eV d’un coup et ne peut plus rejoindre la plaque.'
+      - 'Aucun changement d’état.'
+      - 'La vapeur est justement efficace pour exciter.'
+  - niveau: comprehension
+    type: piege
+    enonce: Les creux sont séparés de 4,9 V, mais le premier n’est pas exactement à 4,9 V. Cela remet-il en cause l’interprétation ?
+    choix:
+      - 'Oui, l’énergie d’excitation vaut donc autre chose'
+      - 'Non : le potentiel de contact et la dispersion d’énergie décalent la courbe ; c’est l’écart entre creux qui mesure ΔE'
+      - 'Oui, le modèle de Bohr est faux'
+      - 'Cela dépend de la couleur de la lumière'
+    bonne: 1
+    explications:
+      - 'On mesure l’écart, pas la position absolue.'
+      - 'Les décalages communs à tous les creux disparaissent dans l’écart.'
+      - 'Au contraire, c’est une confirmation.'
+      - 'Sans rapport.'
+  - niveau: approfondissement
+    type: ouverte
+    enonce: Pourquoi l’émission lumineuse à 253,7 nm confirme-t-elle l’interprétation par des niveaux d’énergie ?
+    corrige: Parce que $\Delta E = hc/\lambda = 1240/253{,}7 = 4{,}89$ eV est exactement l’énergie perdue par les électrons. Deux manières indépendantes de mesurer (collision et émission de lumière) donnent la même énergie : l’atome ne passe que d’un niveau fondamental à un niveau excité et en revient.
+maison:
+  - titre: Énergie sur des marches
+    texte: |
+      Fais descendre une bille sur un escalier : elle ne peut s’arrêter que sur une marche. Dessine l’escalier des niveaux du mercure avec des écarts de 4,9 eV.
+synthese:
+  - un atome sans niveaux donnerait un courant croissant sans creux
+  - les creux espacés de 4,9 V prouvent que le mercure n’absorbe que des paquets de 4,9 eV
+  - la lumière émise à 253,7 nm correspond à $hc/\Delta E$
+  - les niveaux d’énergie existent, même sans lumière incidente (électrons)
+notes_enseignant: |
+  Prix Nobel 1925. À l’époque, Franck et Hertz croyaient mesurer un potentiel d’ionisation ; l’interprétation par excitation (Bohr) vient ensuite. L’application simule des électrons indépendants ; la courbe a des creux espacés de ≈ 4,9 V.

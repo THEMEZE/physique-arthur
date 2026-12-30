@@ -1,0 +1,142 @@
+id: s10
+numero: 10
+titre: La téléportation quantique
+question: Qu’est-ce qui est « téléporté » — et pourquoi cela ne va-t-il pas plus vite que la lumière ?
+duree: 60
+prerequis: séance 9 (intrication) et notions de qubit
+apps: [teleportation]
+videos: []
+objectifs:
+  - décrire le protocole de téléportation de Bennett et al. (1993)
+  - expliquer le rôle des deux bits classiques et de la mesure de Bell
+  - comprendre le théorème de non-clonage et pourquoi ce n’est pas une copie
+etapes:
+  - type: question
+    texte: |
+      Alice veut envoyer à Bob l’état exact d’un qubit qu’elle possède, **sans connaître cet état** et sans lui envoyer le qubit. Elle partage avec Bob une paire de qubits intriqués. **Peut-elle y arriver ? À quelle condition ?** Et Bob peut-il savoir, de lui-même, si « ça a marché » ?
+  - type: experience
+    titre: Du protocole aux expériences
+    texte: |
+      **Bennett, Brassard, Crépeau, Jozsa, Peres et Wootters (1993)** proposent le protocole. Les premières réalisations expérimentales datent de 1997 (Innsbruck, Rome) avec des photons. Depuis, la téléportation a été réalisée entre atomes, ions, circuits supraconducteurs, et sur de grandes distances : ≈ 1400 km entre le sol et un satellite en 2017 (expérience chinoise Micius).
+  - type: classique
+    texte: |
+      En physique classique, copier un état est simple : on le **mesure** puis on envoie le résultat. Un état quantique **inconnu**, en revanche, ne peut pas être connu par une mesure unique : mesurer un qubit ne donne qu’**un bit** d’information, et détruit l’état. Il faudrait donc envoyer une infinité de nombres réels pour décrire un qubit. Et copier est interdit :
+    math:
+      - niveau: 3
+        titre: Théorème de non-clonage (Wootters–Zurek, Dieks, 1982)
+        texte: |
+          Il n’existe aucune opération unitaire $U$ telle que $U\,|\psi\rangle|0\rangle = |\psi\rangle|\psi\rangle$ pour **tous** les états $|\psi\rangle$. Par linéarité, si cela marchait pour $|0\rangle$ et $|1\rangle$, on aurait pour $\alpha|0\rangle + \beta|1\rangle$ un état $\alpha|00\rangle + \beta|11\rangle$, différent de $(\alpha|0\rangle + \beta|1\rangle)^{\otimes2}$.
+  - type: observation
+    texte: |
+      Le protocole **fonctionne** : après correction, le qubit de Bob est dans l’état de départ d’Alice, avec une fidélité qui tend vers 1 ; mais **sans** les deux bits envoyés par Alice, le qubit de Bob est **complètement aléatoire** (aucune information sur l’état).
+  - type: probleme
+    texte: |
+      Si Alice agit sur sa moitié de la paire et que le qubit de Bob se « recale » aussitôt, cela ressemble à une communication instantanée. Or **aucune information** ne passe : tant que Bob n’a pas les deux bits, il ne peut ni savoir quelle correction appliquer, ni détecter quoi que ce soit.
+  - type: idee
+    titre: Le protocole en quatre étapes
+    points:
+      - '**Paire intriquée** : Alice et Bob partagent deux qubits dans l’état $|\Phi^+\rangle = (|00\rangle + |11\rangle)/\sqrt2$.'
+      - '**Mesure de Bell** : Alice mesure ensemble son qubit $\psi$ et sa moitié de la paire dans la base de Bell : résultat parmi 4, équiprobables, codé par **deux bits classiques**. Cette mesure **détruit** l’état original chez Alice.'
+      - '**Envoi des deux bits** par un canal ordinaire, à une vitesse $\le c$.'
+      - '**Correction** : selon les bits, Bob applique $I$, $X$, $Z$ ou $ZX$ à son qubit, qui devient exactement $|\psi\rangle$.'
+    math:
+      - niveau: 3
+        titre: Pourquoi cela marche
+        texte: |
+          Avec $|\psi\rangle = \alpha|0\rangle + \beta|1\rangle$, l’état à trois qubits se réécrit comme somme de quatre termes (états de Bell d’Alice)$\otimes$(état de Bob égal à $|\psi\rangle$ transformé par $I, X, Z$ ou $ZX$). La mesure d’Alice sélectionne un terme ; Bob inverse la transformation grâce aux deux bits.
+      - niveau: 4
+        titre: Transformations de Pauli
+        texte: |
+          Pour le résultat $(m_0, m_1)$ d’Alice, Bob applique $Z^{m_0}X^{m_1}$. Les quatre états possibles de Bob avant correction sont $|\psi\rangle$, $X|\psi\rangle$, $Z|\psi\rangle$, $XZ|\psi\rangle$ ; en moyenne, ils forment un état maximalement mélangé (matrice densité $I/2$), donc sans information.
+  - type: attention
+    titre: À propos de l’argument « il faut un signal pour savoir que ça a marché »
+    texte: |
+      L’idée est proche, mais précisons : **ce n’est pas pour vérifier le succès** que Bob a besoin des deux bits ; c’est pour **réaliser** la téléportation (appliquer la bonne correction). Sans eux, son qubit est un état complètement aléatoire. Et Bob ne peut pas vérifier par lui-même que son qubit « est bien ψ » : pour un état inconnu, une mesure unique ne le dit pas. Enfin, ce n’est **pas une copie** : l’état d’Alice est détruit par sa mesure ; il y a toujours **un seul** exemplaire. Et on ne téléporte pas de matière : seulement l’**état** (l’information quantique).
+  - type: app
+    app:
+      id: teleportation
+      hash:
+      titre: Téléportation, pas à pas
+      consigne: |
+        1) Exécute les étapes une par une et regarde le qubit de Bob. À quelle étape est-il complètement mélangé ? 2) Utilise « +500 téléportations » : la fidélité avec les bits vaut-elle 1 ? Et sans les bits ? 3) Les quatre couples de bits sont-ils équiprobables ? Que cela implique-t-il ? 4) Augmente la distance : à partir de quand le message met-il plus d’une milliseconde ?
+  - type: comparaison
+    tableau:
+      entetes: [Idée, Téléportation quantique, Copie classique]
+      lignes:
+        - [Original, "détruit chez Alice", "conservé"]
+        - [Ce qui voyage, "2 bits classiques (≤ c) + intrication préexistante", "tout le contenu (ou le support)"]
+        - [Connaissance de l’état, "inutile (état inconnu)", "mesure complète nécessaire"]
+        - [Clonage, "impossible", "possible"]
+qcm:
+  - niveau: decouverte
+    type: prediction
+    justification: true
+    enonce: Sans recevoir les deux bits d’Alice, que peut faire Bob de son qubit ?
+    choix:
+      - 'Il retrouve toujours l’état ψ'
+      - 'Il a un état complètement aléatoire : aucune information'
+      - 'Il retrouve ψ une fois sur deux'
+      - 'Il peut deviner ψ en répétant sa mesure'
+    bonne: 1
+    explications:
+      - 'Sans correction, son état est l’un de quatre états transformés.'
+      - 'Moyenné sur les quatre résultats équiprobables, il est maximalement mélangé.'
+      - 'La fidélité moyenne vaut 1/2, mais cela ne permet pas de l’identifier.'
+      - 'Il n’a qu’un seul exemplaire et ne peut pas le répéter.'
+  - niveau: decouverte
+    type: qcm
+    enonce: Que devient le qubit d’Alice après la mesure de Bell ?
+    choix:
+      - 'Il reste intact'
+      - 'Il est détruit : il n’est plus dans l’état ψ'
+      - 'Il est copié chez Bob en plus'
+      - 'Il devient Bob'
+    bonne: 1
+    explications:
+      - 'Le clonage serait alors réalisé.'
+      - 'La mesure projette son qubit sur un état de base ; l’état original disparaît.'
+      - 'Ce serait un clonage, interdit.'
+      - 'Aucune matière n’est déplacée.'
+  - niveau: comprehension
+    type: qcm
+    enonce: Combien de bits classiques faut-il envoyer pour téléporter un qubit ?
+    choix:
+      - '1'
+      - '2'
+      - '4'
+      - 'Une infinité'
+    bonne: 1
+    explications:
+      - 'Il y a quatre résultats possibles à la mesure de Bell.'
+      - 'Quatre résultats = deux bits.'
+      - 'Quatre résultats se codent sur deux bits.'
+      - 'C’est ce qu’il faudrait pour décrire un état quantique par des nombres réels : la téléportation évite cela grâce à l’intrication.'
+  - niveau: comprehension
+    type: piege
+    enonce: « La téléportation quantique permet de transmettre de l’information plus vite que la lumière. » Que répondre ?
+    choix:
+      - 'C’est vrai grâce à l’intrication'
+      - 'Faux : les deux bits traversent un canal classique, limité par c'
+      - 'Vrai pour de courtes distances'
+      - 'Vrai mais pas pour des photons'
+    bonne: 1
+    explications:
+      - 'L’intrication seule ne transmet aucun message.'
+      - 'Tant que les bits ne sont pas arrivés, Bob ne peut rien lire.'
+      - 'L’argument est indépendant de la distance.'
+      - 'Le raisonnement vaut pour tous les systèmes quantiques.'
+  - niveau: approfondissement
+    type: ouverte
+    enonce: Pourquoi la téléportation ne viole-t-elle pas le théorème de non-clonage ?
+    corrige: Parce qu’à la fin il n’existe qu’un seul exemplaire de l’état : celui d’Alice est détruit par sa mesure de Bell. La téléportation transfère l’état d’un système à un autre sans créer de copie ; le clonage consisterait à obtenir deux exemplaires indépendants.
+maison:
+  - titre: Raconte le protocole
+    texte: |
+      Écris, avec tes mots, une histoire courte où Alice et Bob téléportent un état. Précise ce qui est détruit, ce qui voyage et ce qui est impossible. Compare avec l’application.
+synthese:
+  - on téléporte un état inconnu, pas de la matière
+  - l’intrication préexistante et deux bits classiques sont indispensables
+  - l’état d’Alice est détruit : pas de clonage
+  - sans les deux bits, Bob n’a aucune information : pas de signalisation plus rapide que la lumière
+notes_enseignant: |
+  Retour sur la discussion avec Arthur : sa formulation « on copie » est à corriger (il n’y a pas de copie), et « pour savoir si ça marche il faut un signal lent » doit être précisée : le signal est nécessaire pour effectuer la correction, pas pour la vérification. L’application simule exactement trois qubits (vecteur d’état complexe) ; la fidélité sans les bits vaut en moyenne 1/2.

@@ -1,0 +1,81 @@
+\seance{10}{Les particules élémentaires}{Peut-on toujours trouver plus petit ?}
+
+\bloc{1. Les protons et les neutrons ne sont pas élémentaires}
+Dans les années 1960-1970, des expériences envoient des électrons à très haute énergie sur des protons. Certains rebondissent de façon surprenante : le proton contient des « grains » plus petits, les \textbf{quarks}. Aujourd'hui, on sait que :
+\begin{center}\input{tex/figures/proton_neutron}\end{center}
+Un proton est fait de deux quarks \emph{up} et d'un \emph{down} ; un neutron d'un \emph{up} et de deux \emph{down}. Les quarks sont liés par des \textbf{gluons} et on n'a jamais pu en isoler un seul (c'est le \emph{confinement}).
+
+\bloc{2. Le modèle standard}
+\begin{center}\input{tex/figures/modele_standard}\end{center}
+\begin{itemize}
+  \item \textbf{Quarks} (6 sortes) : ils forment les protons, neutrons et bien d'autres particules.
+  \item \textbf{Leptons} : l'électron, ses deux « cousins » plus lourds (muon, tau) et trois \textbf{neutrinos}.
+  \item \textbf{Bosons} : les « messagers » des forces (photon, gluon, W, Z) et le \textbf{boson de Higgs}, découvert au CERN en 2012.
+\end{itemize}
+La matière ordinaire n'utilise que trois particules : les quarks up et down, et l'électron. Les autres n'apparaissent que dans des collisions ou des rayons cosmiques.
+
+\bloc{3. Les quatre interactions fondamentales}
+\begin{center}\renewcommand{\arraystretch}{1.35}
+\begin{tabular}{llll}
+\hline \textbf{Interaction} & \textbf{Messager} & \textbf{Rôle} & \textbf{Portée}\\\hline
+Forte & gluons & quarks, noyaux & $\sim10^{-15}$ m\\
+Électromagnétique & photon & électrons, lumière, chimie & infinie\\
+Faible & $W,Z$ & radioactivité $\beta$, Soleil & $\sim10^{-18}$ m\\
+Gravitation & (graviton ?) & planètes, étoiles, galaxies & infinie\\\hline
+\end{tabular}
+\end{center}
+La gravitation n'est pas dans le modèle standard : on ne sait pas encore la décrire de façon quantique.
+
+\begin{question}
+La radioactivité $\beta^-$ transforme un neutron ($udd$) en proton ($uud$). Quel quark a changé ? Que sort-il en plus (un électron et un antineutrino) ?
+\end{question}
+
+\begin{experience}[Expérience : le jeu des échelles]
+Construis, avec des feuilles de papier (une par échelle), la suite : \emph{objet} $\to$ \emph{molécule} $\to$ \emph{atome} $\to$ \emph{noyau} $\to$ \emph{proton} $\to$ \emph{quark}. Indique la taille de chacun : $1$ m, $10^{-9}$, $10^{-10}$, $10^{-14}$, $10^{-15}$, $<10^{-18}$ m.
+\end{experience}
+
+\begin{retenir}
+\begin{itemize}
+  \item Protons et neutrons sont faits de quarks ; les électrons semblent élémentaires.
+  \item Le modèle standard classe les particules connues et trois des quatre interactions.
+  \item Il y a aussi des antiparticules, de même masse mais de charge opposée.
+\end{itemize}
+\end{retenir}
+
+\begin{savoir}
+Chaque seconde, environ 60 milliards de neutrinos solaires traversent chaque centimètre carré de ton corps\ldots{} et presque aucun n'interagit. On a dû construire d'énormes détecteurs souterrains pour les attraper !
+\end{savoir}
+
+
+\bloc{Pour réviser : le vocabulaire}
+quark, lepton, boson, gluon, neutrino, antiparticule, modèle standard.
+
+\bloc{Exercices}
+\begin{enumerate}
+  \item Vérifie la charge du proton ($uud$) et du neutron ($udd$) avec $u=+2/3$ et $d=-1/3$.
+  \item Combien y a-t-il de quarks ? Lesquels forment la matière ordinaire ?
+  \item Un pion positif est fait d'un quark $u$ et d'un antiquark $\bar d$ (charge $+1/3$). Quelle est sa charge ?
+  \item \emph{Défi.} Les masses de $u,u,d$ ne font qu'environ 1\,\% de celle du proton. D'où vient le reste ?
+\end{enumerate}
+
+\bloc{Vrai ou faux ?}
+\begin{itemize}[label={},leftmargin=0pt]
+  \vf{Le proton est une particule élémentaire.}
+  \vf{Les neutrinos traversent la Terre presque sans interagir.}
+  \vf{Le boson de Higgs a été découvert en 2012.}
+  \vf{La gravitation fait partie du modèle standard.}
+\end{itemize}
+
+\bloc{Atelier Python}
+\begin{atelier}
+Lance le programme \texttt{python/ateliers/atelier\_10.py} :
+\lstinputlisting{python/ateliers/atelier_10.py}
+\textbf{À toi :} Calcule la charge d'un pion positif ($u\bar d$) et d'un pion négatif ($d\bar u$). Écris-les en Python avec des fractions.
+\end{atelier}
+
+\prof{%
+Durée : 15 min quarks, 20 min modèle standard, 10 min interactions, 15 min discussion. \par
+Question ouverte à aborder honnêtement : « Les quarks sont-ils eux-mêmes faits de quelque chose ? » On n'en a aucune preuve à ce jour. \par
+Ne pas surcharger le tableau : mentionner d'abord les trois particules de la matière ordinaire.}
+\profreponses{Un quark \emph{down} devient un quark \emph{up}. Sortent un électron et un antineutrino électronique (la charge totale est conservée : $0 \to +1 + (-1)$).}
+\profreponses{\textbf{Exercices.} 1) $+1$ et $0$. 2) 6 quarks ; $u$ et $d$ (avec l'électron). 3) $+2/3+1/3=+1$. 4) De l'énergie d'interaction des quarks et des gluons ($E=mc^2$). \textbf{V/F :} F, V, V, F.\par Déroulé conseillé d'une séance d'une heure : cours ($\approx40$ min), exercices et vrai/faux ($\approx10$ min), atelier Python ($\approx10$ min).}

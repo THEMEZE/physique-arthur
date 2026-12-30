@@ -1,0 +1,12 @@
+\begin{tikzpicture}[x=1cm,y=1cm]
+  \node[circle,fill=gris,inner sep=1.6pt] (n) at (0,0) {}; \node[etiquette] at (0,-0.5) {neutron};
+  \draw[-{Stealth},thick,gris] (0.1,0)--(1.8,0);
+  \node[circle,draw=rouge,thick,fill=rouge!15,minimum size=1.7cm] (U) at (2.8,0) {$^{235}$U};
+  \draw[-{Stealth},very thick] (4,0)--(5,0);
+  \node[circle,draw=orange,thick,fill=orange!15,minimum size=1.1cm,font=\small] (Ba) at (6.2,1.0) {$^{141}$Ba};
+  \node[circle,draw=bleu,thick,fill=bleu!15,minimum size=1.0cm,font=\small] (Kr) at (6.2,-1.0) {$^{92}$Kr};
+  \foreach \y in {-0.35,0,0.35}
+    \draw[-{Stealth},gris,thick] (6.8,\y)--(8.3,\y*3);
+  \node[etiquette,gris,right] at (8.4,0) {3 neutrons\\ + énergie};
+  \node[etiquette,gris] at (3,-1.9) {Un noyau lourd, frappé par un neutron, se casse en deux morceaux.};
+\end{tikzpicture}

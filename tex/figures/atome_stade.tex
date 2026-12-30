@@ -1,0 +1,10 @@
+% Atome / noyau : proportions (1 : 100 000)
+\begin{tikzpicture}
+  \draw[bleu,very thick,fill=bleu!8] (0,0) circle (3cm);
+  \fill[rouge] (0,0) circle (0.5pt);
+  \draw[-{Stealth},gris] (0.9,0.6)--(0.05,0.03);
+  \node[etiquette,rouge,anchor=west] at (0.9,0.7) {noyau\\ (un point !)};
+  \foreach \a in {25,150,265} \node[electron] at (\a:2.1) {};
+  \node[etiquette,bleu] at (0,-1.7) {nuage d'électrons};
+  \node[etiquette,gris] at (0,-3.4) {Si l'atome était un stade de 100 m de large,\\ le noyau serait une bille d'environ 1 mm au centre.};
+\end{tikzpicture}

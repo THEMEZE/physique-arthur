@@ -1,0 +1,29 @@
+\thispagestyle{empty}
+\begin{tikzpicture}[remember picture,overlay]
+  \shade[top color=bleu!90!black,bottom color=violet!85!black] (current page.south west) rectangle (current page.north east);
+  \foreach \i in {1,...,60} {
+    \pgfmathsetmacro{\px}{mod(\i*37,100)/100*21}
+    \pgfmathsetmacro{\py}{mod(\i*61,100)/100*29.7}
+    \fill[white,opacity=0.5] ($(current page.south west)+(\px cm,\py cm)$) circle (0.5pt+0.01*\i pt);}
+  \node[white,align=center,font=\bfseries\fontsize{40}{46}\selectfont] at ($(current page.center)+(0,3)$) {Physique\\ avec Arthur};
+  \node[white,align=center,font=\Large] at ($(current page.center)+(0,-0.5)$) {À la découverte de l'Univers\\[2mm]\large de l'infiniment petit à l'infiniment grand};
+  \node[white,align=center,font=\large] at ($(current page.center)+(0,-5)$) {12 séances\\[1mm]\normalsize Quantique · Nucléaire · Relativité · Cosmologie};
+  \ifdefined\profmode
+    \node[white,draw=white,rounded corners,inner sep=6pt,font=\bfseries] at ($(current page.south)+(0,2.5)$) {Version du professeur};
+  \fi
+\end{tikzpicture}
+\clearpage
+\vspace*{1cm}
+{\Large\bfseries\color{bleu}Comment utiliser ce livret ?}\par\medskip
+Chaque séance suit le même plan : une \textbf{question} de départ, des \textbf{explications} illustrées, des \textbf{expériences} à faire à la maison, des \textbf{animations} (à lire dans Acrobat Reader ou Okular), et un encadré \textbf{À retenir}. Des questions et des encadrés « Pour aller plus loin » invitent à creuser.
+
+\begin{center}
+\begin{tabular}{ll}
+\textcolor{bleu}{\textbf{I.\ Matière et lumière}} & séances 1 à 3\\
+\textcolor{violet}{\textbf{II.\ La physique quantique}} & séances 4 à 6\\
+\textcolor{orange}{\textbf{III.\ La physique nucléaire}} & séances 7 à 9\\
+\textcolor{vert}{\textbf{IV.\ Ouvrir les horizons}} & séances 10 à 12\\
+\end{tabular}
+\end{center}
+\vspace{1cm}
+\bigskip

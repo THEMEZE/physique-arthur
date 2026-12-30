@@ -1,0 +1,78 @@
+\seance{12}{Les frontières de la physique}{Que reste-t-il à découvrir ?}
+
+\bloc{1. Une histoire de l'Univers}
+\begin{center}\resizebox{\textwidth}{!}{\input{tex/figures/univers_frise}}\end{center}
+L'Univers observable a environ 13,8 milliards d'années. Il était à l'origine incroyablement chaud et dense, puis s'est dilaté et refroidi. En quelques minutes, les premiers noyaux légers se sont formés (c'est la physique nucléaire de la séance~9 !), et après 380\,000 ans les atomes se sont formés (séance~4) : la lumière a pu voyager librement. Nous la recevons encore : c'est le \textbf{rayonnement fossile}.
+
+\bloc{2. De quoi l'Univers est-il fait ?}
+On ne connaît bien que $5\,\%$ de son contenu :
+\begin{center}
+\begin{tikzpicture}
+  \pgfmathsetmacro{\a}{0.05*12} \pgfmathsetmacro{\b}{0.27*12}
+  \fill[orange] (0,0) rectangle (\a,0.8);
+  \fill[violet] (\a,0) rectangle (\a+\b,0.8);
+  \fill[gris!60] (\a+\b,0) rectangle (12,0.8);
+  \node[white,font=\small\bfseries] at (\a+\b/2,0.4) {matière noire 27\,\%};
+  \node[white,font=\small\bfseries] at (\a+\b+0.68*6,0.4) {énergie noire 68\,\%};
+  \draw[-{Stealth},orange] (\a/2,1.35)--(\a/2,0.85);
+  \node[orange,font=\small\bfseries,anchor=west] at (\a/2+0.1,1.5) {matière ordinaire : 5\,\% (atomes, étoiles, nous)};
+\end{tikzpicture}
+\end{center}
+\begin{itemize}
+  \item La \textbf{matière noire} attire gravitationnellement mais n'émet ni n'absorbe de lumière.
+  \item L'\textbf{énergie noire} accélère l'expansion de l'Univers (découverte en 1998, Nobel 2011).
+\end{itemize}
+Nous ne savons pas ce qu'elles sont !
+
+\bloc{3. Les trous noirs}
+Un trou noir est une région de l'espace où la gravitation est si forte que rien, pas même la lumière, ne peut s'en échapper. Sa frontière s'appelle l'\textbf{horizon}. En 2019, on a obtenu la première image d'un trou noir (M87*), grâce à un réseau de télescopes répartis sur la planète.
+
+\bloc{4. Les grandes questions ouvertes}
+\begin{itemize}
+  \item Comment concilier relativité générale et physique quantique (gravitation quantique) ?
+  \item Qu'est-ce que la matière noire ? l'énergie noire ?
+  \item Pourquoi y a-t-il plus de matière que d'antimatière ?
+  \item Comment l'Univers a-t-il commencé ? A-t-il un « avant » ?
+  \item Peut-on construire un ordinateur quantique utile ?
+\end{itemize}
+
+\begin{question}[À ton tour]
+Quelle est \emph{ta} question favorite parmi toutes celles qu'on a rencontrées depuis le début ? Écris-la sur une feuille, avec une idée sur la façon d'y répondre : c'est ainsi que commence un projet de recherche.
+\end{question}
+
+\begin{retenir}
+La physique est une aventure : chaque réponse ouvre de nouvelles questions. Les grands progrès sont venus de personnes qui ont osé poser des questions « simples » (« pourquoi l'atome est-il stable ? », « que se passe-t-il si on court après la lumière ? »).
+\end{retenir}
+
+
+\bloc{Pour réviser : le vocabulaire}
+Big Bang, rayonnement fossile, matière noire, énergie noire, trou noir, horizon, année-lumière.
+
+\bloc{Exercices}
+\begin{enumerate}
+  \item Pourquoi la lumière a-t-elle pu voyager librement $380\,000$ ans après le Big Bang ?
+  \item Pourquoi dit-on « noire » pour la matière noire ?
+  \item Proxima du Centaure est à $4{,}24$ années-lumière. Quelle est cette distance en km ? ($1$ al $\approx9{,}46\times10^{12}$ km)
+  \item \emph{Projet.} Choisis une question ouverte de la séance et propose une expérience ou une observation qui pourrait aider à y répondre.
+\end{enumerate}
+
+\bloc{Vrai ou faux ?}
+\begin{itemize}[label={},leftmargin=0pt]
+  \vf{On connaît bien la nature de la matière noire.}
+  \vf{L'Univers a environ 13,8 milliards d'années.}
+  \vf{L'expansion de l'Univers s'accélère.}
+  \vf{On a obtenu une image d'un trou noir.}
+\end{itemize}
+
+\bloc{Atelier Python}
+\begin{atelier}
+Lance le programme \texttt{python/ateliers/atelier\_12.py} :
+\lstinputlisting{python/ateliers/atelier_12.py}
+\textbf{À toi :} Ajoute d'autres objets : l'étoile Sirius ($8{,}6$ al), le centre de la Voie lactée ($26\,000$ al). Quelle est la plus grande valeur de la liste ?
+\end{atelier}
+
+\prof{%
+Durée : 15 min histoire de l'Univers, 15 min contenu, 10 min trous noirs, 15 min questions ouvertes + bilan du parcours. \par
+Proposer à Arthur de choisir un thème pour un mini-exposé ou une expérience à la maison. Valoriser les questions plus que les réponses.}
+\profreponses{Pas de réponse unique : l'objectif est la formulation d'une question et d'une démarche.}
+\profreponses{\textbf{Exercices.} 1) Les atomes se forment : plus d'électrons libres qui bloquent la lumière. 2) Elle n'émet ni n'absorbe de lumière. 3) $4{,}24\times9{,}46\times10^{12}\approx4\times10^{13}$ km. 4) Réponse libre. \textbf{V/F :} F, V, V, V.\par Déroulé conseillé d'une séance d'une heure : cours ($\approx40$ min), exercices et vrai/faux ($\approx10$ min), atelier Python ($\approx10$ min).}

@@ -1,0 +1,127 @@
+id: s28
+numero: 28
+titre: D’où vient la masse ? Le proton, l’électron et le boson de Higgs
+question: Qu’est-ce que la masse — et d’où vient celle du proton, celle de l’électron ?
+duree: 60
+prerequis: séance 14 (fission, énergie de liaison), séance 21 (carte d’identité), séance 27 (interactions)
+apps: [feynman]
+atelier:
+  fichier: atelier_09
+  consigne: Défaut de masse et énergie de liaison de l’hélium 4 ($E = \Delta m\,c^2$). Calcule l’énergie de liaison par nucléon et compare avec le fer 56.
+objectifs:
+  - comprendre que la masse d’un système composé n’est pas la somme des masses de ses constituants
+  - expliquer pourquoi la masse du proton vient presque entièrement de l’énergie de l’interaction forte
+  - décrire le mécanisme de Higgs et le couplage qui donne sa masse à un électron
+etapes:
+  - type: question
+    texte: |
+      Un proton est fait de trois quarks. Si tu pèses les trois quarks séparément, puis le proton, que trouves-tu ? Et l’**électron**, qui n’a (à notre connaissance) aucun constituant : **d’où vient sa masse** ? Écris deux hypothèses.
+  - type: experience
+    titre: Peser les quarks et chercher le Higgs
+    texte: |
+      Des **calculs numériques de la théorie de l’interaction forte** et les mesures donnent les masses des quarks légers : $m_u \approx 2{,}2$ MeV, $m_d \approx 4{,}7$ MeV. La masse du **proton** est de **938 MeV**. Le **Higgs** est recherché pendant près de 50 ans ; le **4 juillet 2012**, ATLAS et CMS (CERN) annoncent la découverte d’un boson de masse ≈ **125 GeV** ; Englert et Higgs reçoivent le prix Nobel 2013.
+  - type: classique
+    texte: |
+      Intuitivement, la **masse s’additionne** : un objet pèse la somme de ses parties. Un électron massif a une masse **intrinsèque** sans explication. Dans le modèle classique de l’électron (Lorentz, Abraham), toute sa masse pourrait venir de l’**énergie électrique** de sa charge répartie sur une petite boule de rayon $r_e = e^2/(4\pi\varepsilon_0m_ec^2) \approx 2{,}8$ fm.
+  - type: observation
+    texte: |
+      (1) Les trois quarks du proton **ne pèsent ensemble que ≈ 9 MeV**, soit **≈ 1 %** de 938 MeV. (2) Les collisions d’électrons à haute énergie ne trouvent **aucune structure** à l’électron jusqu’à environ $10^{-18}$ m : il est **bien plus petit** que $r_e$. (3) Les masses des particules élémentaires sont **très différentes** : neutrino (< 1 eV), électron (0,511 MeV), quark top (173 GeV) ; photon et gluon n’ont **pas** de masse, W et Z sont très massifs.
+  - type: probleme
+    texte: |
+      Si la masse du proton n’est pas la somme des masses des quarks, d’où vient le reste (99 %) ? Si l’électron n’a pas de taille, sa masse n’est pas l’énergie électrique d’une boule : qu’est-ce qui la lui donne ? Pourquoi le photon est-il sans masse et le W si lourd ?
+  - type: idee
+    titre: Deux origines de la masse
+    texte: |
+      **1. Le proton : $E = mc^2$.** À l’intérieur du proton, les quarks se déplacent très vite et sont retenus par le champ de gluons : l’**énergie cinétique** des quarks et l’**énergie du champ de gluons** représentent **environ 99 %** de la masse. La **masse** d’un système est son **énergie au repos** divisée par $c^2$ : tout ce qui contribue à l’énergie interne **pèse**. (C’est aussi pourquoi un noyau est plus léger que la somme de ses nucléons : le défaut de masse est l’énergie de liaison.)
+
+      **2. L’électron, les quarks, W et Z : le champ de Higgs.** Dans le modèle standard, l’espace est rempli d’un **champ de Higgs** dont la valeur moyenne n’est pas nulle ($v = 246$ GeV). Une particule élémentaire qui se couple à ce champ avec une force $y$ (**couplage de Yukawa**) acquiert une **masse $m = y\,v/\sqrt2$** : $y \approx 2{,}9\times10^{-6}$ pour l’électron, $\approx 1$ pour le quark top. Les W et Z acquièrent leur masse par le **mécanisme de Brout–Englert–Higgs** ; le **photon** ne se couple pas à la valeur moyenne du champ : masse nulle. **Le boson de Higgs** de 2012 est l’**excitation** de ce champ ; c’est le **champ** qui donne la masse.
+    math:
+      - niveau: 2
+        titre: Le budget de masse du proton
+        texte: |
+          $m_p c^2 = 938{,}3$ MeV. Quarks de valence ($u$, $u$, $d$) : $2\times2{,}2 + 4{,}7 \approx 9$ MeV, soit $\approx 1\,\%$. Le reste, $\approx 929$ MeV, est de l’énergie de mouvement et d’interaction. Selon la manière de découper (la décomposition n’est pas unique), la contribution directe des masses des quarks va de $1\,\%$ à environ $10\,\%$ (en incluant les paires quark-antiquark de la « mer »).
+      - niveau: 3
+        titre: Couplage de Yukawa
+        texte: |
+          $m = \dfrac{y\,v}{\sqrt2}$ avec $v = 246$ GeV : $y_e = \dfrac{\sqrt2\times0{,}511\ \text{MeV}}{246\,000\ \text{MeV}} = 2{,}9\times10^{-6}$ ; $y_t = \dfrac{\sqrt2\times173\ \text{GeV}}{246\ \text{GeV}} \approx 0{,}99$. Le modèle standard **ne prédit pas** ces valeurs : ce sont des paramètres mesurés. D’où vient la hiérarchie ? Question ouverte.
+      - niveau: 4
+        titre: Invariance de la masse
+        texte: |
+          La masse invariante d’un système est $m^2c^4 = E^2 - p^2c^2$. Pour deux photons d’énergies $E_1$, $E_2$ de directions opposées, $m c^2 = 2\sqrt{E_1E_2}$ : un système de particules **sans masse** peut avoir une masse.
+  - type: attention
+    texte: |
+      Deux phrases fausses à éviter : « le Higgs donne la masse à **tout** » (pas au proton, dont 99 % vient de l’interaction forte) et « le Higgs est une particule qui colle aux autres » (c’est le **champ** qui est partout). Les neutrinos ont une masse (oscillations, prix Nobel 2015), mais son origine n’est pas établie. Pour les **constituants de l’électron** : il n’en a pas ; on explique sa masse par son **couplage au champ de Higgs**, et ses propriétés fines (g − 2) par ses interactions avec le champ électromagnétique.
+  - type: app
+    app:
+      id: feynman
+      hash: tab=masse
+      titre: D’où vient la masse ?
+      consigne: |
+        1) Lis le « budget de masse » du proton : quelle part pour les quarks ? 2) Déplace le curseur de masse : comment varie le couplage $y$ ? 3) Compare électron, muon, quark top : quelle est la plus grande différence de couplage ?
+  - type: comparaison
+    tableau:
+      entetes: ["Objet", "D’où vient sa masse ?", "Part principale"]
+      lignes:
+        - ["Proton", "énergie des quarks et des gluons ($E = mc^2$)", "≈ 99 %"]
+        - ["Électron, quarks", "couplage au champ de Higgs ($m = yv/\\sqrt2$)", "100 % (pour l’électron)"]
+        - ["W, Z", "mécanisme de Higgs", "100 %"]
+        - ["Photon, gluon", "pas de couplage au Higgs : masse nulle", "—"]
+qcm:
+  - niveau: decouverte
+    type: prediction
+    justification: true
+    enonce: Les trois quarks d’un proton pèsent ensemble environ 9 MeV. Le proton pèse 938 MeV. D’où vient le reste ?
+    choix:
+      - 'De quarks cachés'
+      - 'De l’énergie du mouvement des quarks et du champ de gluons ($E = mc^2$)'
+      - 'Du boson de Higgs'
+      - 'D’une erreur de mesure'
+    bonne: 1
+    explications:
+      - 'Aucun quark supplémentaire n’est nécessaire.'
+      - 'L’énergie interne d’un système compte dans sa masse.'
+      - 'Le Higgs ne représente qu’une petite fraction.'
+      - 'Les masses sont connues avec précision.'
+  - niveau: comprehension
+    type: qcm
+    enonce: Comment le modèle standard explique-t-il la masse de l’électron ?
+    choix:
+      - 'L’électron est fait de trois petits constituants massifs'
+      - 'L’électron se couple au champ de Higgs (couplage de Yukawa $y \approx 3\times10^{-6}$)'
+      - 'Elle est due à son énergie électrique sur un rayon de 2,8 fm'
+      - 'Elle n’a pas d’explication'
+    bonne: 1
+    explications:
+      - 'L’électron est élémentaire (aucune structure connue).'
+      - '$m_e = y_e v/\sqrt2$.'
+      - 'Les collisions ne montrent aucune structure à cette échelle : l’électron est bien plus petit.'
+      - 'Il y a une explication, mais la valeur de $y_e$ est un paramètre mesuré.'
+  - niveau: comprehension
+    type: piege
+    enonce: « Le boson de Higgs donne la masse à toute la matière ordinaire. » Que répondre ?
+    choix:
+      - 'C’est exact'
+      - 'Faux : 99 % de la masse des protons et neutrons vient de l’interaction forte ; le champ de Higgs donne leur masse aux particules élémentaires'
+      - 'Vrai uniquement pour les protons'
+      - 'Faux : il ne donne de masse à rien'
+    bonne: 1
+    explications:
+      - 'Cette formule est trop forte.'
+      - 'Le champ (valeur moyenne non nulle) donne la masse ; le boson est son excitation.'
+      - 'Au contraire, ce n’est pas le cas pour les protons.'
+      - 'Il y a un lien causal pour les particules élémentaires.'
+  - niveau: approfondissement
+    type: ouverte
+    enonce: Pourquoi le modèle de la « masse électromagnétique » de l’électron (Lorentz, Abraham) est-il contredit par l’expérience ?
+    corrige: Si toute la masse était de l’énergie électrique de la charge répartie, le rayon de l’électron serait de l’ordre du rayon classique $r_e \approx 2{,}8$ fm. Or les collisions à haute énergie ne montrent aucune structure jusqu’à environ $10^{-18}$ m, des millions de fois plus petit : l’énergie électrique d’une charge confinée à une telle taille dépasserait de loin la masse mesurée. La masse de l’électron ne vient donc pas (classiquement) de son champ.
+maison:
+  - titre: Le budget de masse de l’hélium 4
+    texte: |
+      Avec $m_p = 1{,}007276$ u, $m_n = 1{,}008665$ u et $m(^4\text{He}) = 4{,}001506$ u, calcule le défaut de masse puis l’énergie de liaison par nucléon (1 u = 931,5 MeV). Compare avec 938 MeV : que pèse l’énergie de liaison ?
+synthese:
+  - la masse d’un système composé n’est pas la somme des masses de ses constituants : elle contient leur énergie interne
+  - 99 % de la masse du proton vient de l’énergie des quarks et des gluons (interaction forte)
+  - la masse des particules élémentaires vient de leur couplage au champ de Higgs : $m = y v/\sqrt2$
+  - le photon (et le gluon) ne se couplent pas : masse nulle ; le boson de Higgs (2012) est l’excitation du champ
+notes_enseignant: |
+  « Les interactions des constituants d’un électron expliquent sa masse » → l’électron n’a pas de constituants connus ; sa masse vient de son couplage de Yukawa au champ de Higgs (valeur mesurée, pas prédite). Pour le proton : décomposition de Ji de la masse (énergie cinétique des quarks, énergie des gluons, terme de masse, anomalie de trace) : non unique, elle dépend du schéma ; en première approche 99 % viennent de l’interaction forte.

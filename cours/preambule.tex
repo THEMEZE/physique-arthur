@@ -1,0 +1,90 @@
+% ============================================================
+%  Préambule — « Voyage au cœur de la physique moderne » (XeLaTeX)
+%  Compiler depuis la racine : voir cours/build_pdf.sh
+%  Mode enseignant : fichiers *_prof.tex (corrigés et notes)
+% ============================================================
+\usepackage{fontspec}
+\usepackage{polyglossia}
+\setmainlanguage{french}
+\setmainfont{Latin Modern Roman}
+\setsansfont{Latin Modern Sans}
+\usepackage[a4paper,margin=2.4cm,headheight=14pt]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{enumitem}
+\usepackage{booktabs,tabularx}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc,positioning,decorations.pathmorphing,shapes.geometric,shadings,patterns,fadings}
+\usepackage{pgfplots}\pgfplotsset{compat=1.17}
+\usepackage[most]{tcolorbox}
+\usepackage{fancyhdr}
+\usepackage{microtype}
+\usepackage{listings}
+\usepackage{hyperref}
+\usepackage{animate}
+\setlist{itemsep=2pt,topsep=3pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5.5pt}
+\linespread{1.08}
+
+% --- Palette sobre (identique au site) ---
+\definecolor{ink}{HTML}{1A2038}
+\definecolor{gold}{HTML}{8F6F2F}
+\definecolor{goldl}{HTML}{C9A864}
+\definecolor{burg}{HTML}{6E2434}
+\definecolor{teal}{HTML}{1F5F6B}
+\definecolor{navy}{HTML}{14213D}
+\definecolor{paper}{HTML}{F6F2E9}
+\definecolor{rule}{HTML}{D9D0BB}
+\definecolor{grey}{HTML}{50566B}
+\hypersetup{colorlinks=true,linkcolor=teal,urlcolor=teal,pdftitle={Voyage au coeur de la physique moderne}}
+\color{ink}
+
+% styles TikZ des figures TikZ héritées (livret de base)
+\tikzset{proton/.style={circle,draw=white,fill=burg,minimum size=5mm,inner sep=0pt},
+  neutron/.style={circle,draw=white,fill=grey,minimum size=5mm,inner sep=0pt},
+  electron/.style={circle,draw=white,fill=navy,minimum size=2.6mm,inner sep=0pt},
+  etiquette/.style={font=\footnotesize,align=center}}
+\colorlet{bleu}{navy}\colorlet{orange}{goldl}\colorlet{rouge}{burg}\colorlet{vert}{teal}\colorlet{violet}{navy}
+\colorlet{gris}{grey}\definecolor{grisc}{HTML}{F3F4F6}
+
+% --- En-têtes ---
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{grey}\rightmark}\fancyhead[R]{\small\color{grey}Voyage au cœur de la physique moderne}
+\fancyfoot[C]{\small\color{grey}\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\newcommand{\marqueseance}[1]{\markright{#1}}
+
+% --- Bannière de séance ---
+\newcommand{\seance}[3]{%
+  \clearpage\marqueseance{Séance #1}
+  \phantomsection\addcontentsline{toc}{section}{Séance #1 — #2}
+  {\color{gold}\sffamily\scshape\small\bfseries Séance #1}\par\vspace{2pt}
+  {\color{ink}\fontsize{24}{27}\selectfont #2}\par\vspace{4pt}
+  {\color{burg}\itshape\large #3}\par
+  \vspace{3pt}{\color{goldl}\rule{\linewidth}{0.8pt}}\par\vspace{4pt}}
+\definecolor{kind-question}{HTML}{8F6F2F}\definecolor{kind-experience}{HTML}{8F6F2F}
+\definecolor{kind-classique}{HTML}{6E2434}\definecolor{kind-observation}{HTML}{1F5F6B}
+\definecolor{kind-probleme}{HTML}{8A2B2B}\definecolor{kind-idee}{HTML}{8F6F2F}
+\definecolor{kind-app}{HTML}{14213D}\definecolor{kind-comparaison}{HTML}{14213D}
+\definecolor{kind-animation}{HTML}{14213D}\definecolor{kind-attention}{HTML}{8A2B2B}\definecolor{kind-histoire}{HTML}{8F6F2F}\definecolor{kind-texte}{HTML}{8F6F2F}
+\newcommand{\etape}[2]{\par\vspace{6pt}\noindent{\color{kind-#2}\sffamily\scshape\small\bfseries #1}\ \ {\color{rule}\leaders\hrule height 0.4pt\hfill\kern0pt}\par\nopagebreak\vspace{1pt}}
+
+% --- Environnements ---
+\newenvironment{objectifs}{\begin{tcolorbox}[enhanced,breakable,colback=paper,colframe=paper,boxrule=0pt,left=3mm,right=3mm,top=1mm,bottom=1mm,
+  title={\sffamily\scshape\small Ce que tu sauras à la fin},coltitle=gold,colbacktitle=paper,fonttitle=\bfseries]\begin{itemize}[leftmargin=*]}{\end{itemize}\end{tcolorbox}}
+\newtcolorbox{maths}[2]{enhanced,breakable,colback=white,colframe=white,boxrule=0pt,arc=0pt,left=3mm,right=3mm,top=0.5mm,bottom=0.5mm,overlay={\draw[dashed,grey,line width=0.4pt] (frame.south west) rectangle (frame.north east);},
+  title={\sffamily\scshape\scriptsize Niveau #1 — #2},coltitle=grey,colbacktitle=white,fonttitle=\bfseries,boxed title style={boxrule=0pt,frame empty}}
+\newtcolorbox{labo}[2]{enhanced,breakable,colback=paper,colframe=navy,boxrule=0pt,borderline west={2.2pt}{0pt}{navy},arc=0pt,left=3mm,right=3mm,top=1mm,bottom=1mm,
+  title={\sffamily\scshape\small Laboratoire — #1},coltitle=navy,colbacktitle=paper,fonttitle=\bfseries,
+  before upper={{\small\color{grey}Ouvrir : \texttt{http://localhost:8000/#2}}\par}}
+\newtcolorbox{qpdf}[3]{enhanced,breakable,colback=white,colframe=rule,boxrule=0.4pt,arc=0pt,left=3mm,right=3mm,top=0.5mm,bottom=0.5mm,
+  title={\sffamily\scriptsize\scshape Question #1 — #2 \hfill #3},coltitle=grey,colbacktitle=paper,fonttitle=\bfseries}
+\newcommand{\corrige}[1]{\par{\small\color{teal}\emph{#1}}\par}
+\newenvironment{synthese}{\begin{tcolorbox}[enhanced,breakable,colback=navy,colframe=navy,coltext=white,arc=0pt,left=4mm,right=4mm,top=1.5mm,bottom=1.5mm,
+  title={\sffamily\scshape\small Synthèse},coltitle=goldl,colbacktitle=navy,fonttitle=\bfseries]\begin{itemize}[leftmargin=*,label=\textcolor{goldl}{--}]}{\end{itemize}\end{tcolorbox}}
+\newtcolorbox{notprof}{enhanced,breakable,colback=grisc,colframe=grey,sharp corners,boxrule=0.4pt,left=3mm,right=3mm,top=1mm,bottom=1mm,
+  title={\sffamily\scshape\small Notes pour l’enseignant},coltitle=white,colbacktitle=grey,fonttitle=\bfseries}
+
+% --- Code Python des ateliers ---
+\lstset{language=Python,basicstyle=\ttfamily\footnotesize,keywordstyle=\color{navy}\bfseries,commentstyle=\color{teal},stringstyle=\color{burg},showstringspaces=false,breaklines=true,columns=fullflexible,frame=single,rulecolor=\color{rule},aboveskip=4pt,belowskip=2pt}

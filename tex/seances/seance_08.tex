@@ -1,0 +1,86 @@
+\seance{8}{La radioactivité}{Pourquoi certains noyaux se désintègrent-ils ?}
+
+\bloc{1. Des noyaux instables}
+Un noyau instable finit par se transformer en émettant un rayonnement. On ne peut \textbf{jamais} prévoir à quel moment précis un noyau donné se désintégrera : c'est un phénomène \emph{aléatoire}. Mais pour un grand nombre de noyaux, on peut prévoir très bien ce qui se passera.
+
+\bloc{2. Trois types de rayonnements}
+\begin{center}\resizebox{.85\textwidth}{!}{\input{tex/figures/rayonnements}}\end{center}
+\begin{itemize}
+  \item \textbf{Alpha} ($\alpha$) : un noyau d'hélium (2 protons + 2 neutrons). Arrêté par une feuille de papier.
+  \item \textbf{Bêta} ($\beta^-$) : un électron, créé quand un neutron se transforme en proton. Arrêté par une plaque d'aluminium.
+  \item \textbf{Gamma} ($\gamma$) : un photon très énergétique. Il faut du plomb épais ou du béton pour l'atténuer.
+\end{itemize}
+
+\bloc{3. La demi-vie}
+La \textbf{demi-vie} $T$ est le temps au bout duquel \emph{la moitié} des noyaux d'un échantillon se sont désintégrés. Après 1 demi-vie, il en reste $1/2$ ; après 2, $1/4$ ; après 3, $1/8$\ldots{}
+\[ N(t)=N_0\left(\tfrac12\right)^{t/T}. \]
+\begin{experience}[Expérience : la désintégration avec des pièces]
+Prends 64 pièces (ou 64 dés). Chaque lancer représente une demi-vie : les pièces tombées sur « face » sont désintégrées et retirées.
+\begin{center}\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{|c|c|c|c|c|c|c|c|}
+\hline Lancer & 0 & 1 & 2 & 3 & 4 & 5 & 6\\\hline Pièces restantes & 64 & & & & & & \\\hline Prévision & 64 & 32 & 16 & 8 & 4 & 2 & 1\\\hline
+\end{tabular}
+\end{center}
+Compare ton résultat avec la prévision. Pourquoi n'est-il pas exactement égal ?
+\end{experience}
+
+\animation{radioactivite}{32}{6}{0.95\textwidth}{last}
+Dans cette simulation, chaque noyau a la même chance de se désintégrer à chaque instant. On ne peut pas dire \emph{lequel} partira, mais la courbe suit la prévision.
+
+\bloc{4. Quelques demi-vies}
+\begin{center}\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{lc}
+\hline \textbf{Noyau} & \textbf{Demi-vie}\\\hline
+Polonium 214 & $\approx 0{,}16$ ms\\
+Radon 222 & 3,8 jours\\
+Carbone 14 & 5\,730 ans\\
+Uranium 238 & 4,5 milliards d'années\\\hline
+\end{tabular}
+\end{center}
+Le \textbf{carbone 14} sert à dater les objets d'origine vivante : un os qui contient $1/4$ du carbone 14 d'un être vivant a environ $2\times5\,730=11\,460$ ans.
+
+\begin{retenir}
+\begin{itemize}
+  \item La désintégration d'un noyau est aléatoire, mais celle d'un grand nombre de noyaux est prévisible.
+  \item Demi-vie : le temps pour que la moitié des noyaux se désintègrent.
+  \item Il existe des rayonnements $\alpha$, $\beta$, $\gamma$, de pouvoir de pénétration très différent.
+\end{itemize}
+\end{retenir}
+
+\begin{attention}
+La radioactivité est naturelle : le sol, l'air, certains aliments (comme la banane, riche en potassium 40) et même notre corps en contiennent un peu. Ce sont les \textbf{fortes doses} qui sont dangereuses, d'où les protections (distance, écrans, durée d'exposition).
+\end{attention}
+
+
+\bloc{Pour réviser : le vocabulaire}
+radioactivité, désintégration, demi-vie, rayonnement $\alpha,\beta,\gamma$, datation, activité.
+
+\bloc{Exercices}
+\begin{enumerate}
+  \item Une demi-vie vaut $10$ jours ; on a $800$ noyaux. Combien en reste-t-il après $30$ jours ?
+  \item Un os contient $1/8$ du carbone 14 d'un être vivant. Quel âge a-t-il ?
+  \item Pourquoi ne peut-on pas prévoir quand un noyau précis va se désintégrer ?
+  \item \emph{Défi.} Quelle fraction reste-t-il après $10$ demi-vies ?
+\end{enumerate}
+
+\bloc{Vrai ou faux ?}
+\begin{itemize}[label={},leftmargin=0pt]
+  \vf{Après deux demi-vies, tout a disparu.}
+  \vf{Un rayonnement alpha est arrêté par une feuille de papier.}
+  \vf{Un noyau « vieux » a plus de chances de se désintégrer qu'un noyau « neuf ».}
+  \vf{La radioactivité existe naturellement.}
+\end{itemize}
+
+\bloc{Atelier Python}
+\begin{atelier}
+Lance le programme \texttt{python/ateliers/atelier\_08.py} :
+\lstinputlisting{python/ateliers/atelier_08.py}
+\textbf{À toi :} Change le nombre de noyaux de départ (10, 100, 10\,000). Avec quel $N$ la série colle-t-elle le mieux à la prévision ? Que montre-t-on ?
+\end{atelier}
+
+\prof{%
+Durée : 10 min intro/hasard, 15 min rayonnements, 25 min demi-vie/pièces, 10 min exemples et sécurité. \par
+Point conceptuel : ce n'est pas un « vieillissement » ; un noyau n'a pas de mémoire. La probabilité de désintégration par seconde est constante ($\lambda=\ln2/T$). \par
+Lien avec séance 5 : le caractère probabiliste est le même qu'en mécanique quantique (effet tunnel pour $\alpha$).}
+\profreponses{Environ 32, 16, 8, 4, 2, 1 pièces (avec des écarts, surtout vers la fin). Les écarts viennent du hasard : plus on a de noyaux, plus la courbe suit la prévision.}
+\profreponses{\textbf{Exercices.} 1) $3$ demi-vies : $800/8=100$. 2) $3\times5\,730=17\,190$ ans. 3) La désintégration est aléatoire, le noyau n'a pas de mémoire. 4) $(1/2)^{10}=1/1024\approx0{,}1\,\%$. \textbf{V/F :} F, V, F, V.\par Déroulé conseillé d'une séance d'une heure : cours ($\approx40$ min), exercices et vrai/faux ($\approx10$ min), atelier Python ($\approx10$ min).}

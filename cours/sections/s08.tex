@@ -1,0 +1,132 @@
+\seance{12}{La mesure quantique}{Qu’est-ce que mesurer, quand une mesure change l’état ?}
+
+\begin{objectifs}
+\item distinguer état et résultat de mesure
+\item prédire des probabilités après plusieurs mesures successives
+\item expliquer pourquoi deux grandeurs peuvent être incompatibles
+\end{objectifs}
+
+\etape{La question}{question}
+
+On trie des atomes avec un premier analyseur selon $z$ en gardant ceux qui sont « haut ». On les fait passer dans un analyseur selon $x$, on garde ceux qui sont « haut selon $x$ », puis on les mesure de nouveau selon $z$. \textbf{Y a-t-il encore uniquement des « haut selon $z$ » ?} Note ta réponse.
+
+\etape{L’expérience}{experience}
+\textbf{Mesures successives avec Stern–Gerlach}\par
+
+On enchaîne trois analyseurs de Stern–Gerlach. On ne garde que le faisceau « haut » aux deux premiers étages. On compte ce qui sort du dernier étage.
+
+\etape{Ce que prédit la physique classique}{classique}
+
+Dans l’image classique, \textbf{mesurer révèle une propriété qui existait déjà} (idéalement sans la perturber). Si un atome a $\mu_z > 0$, on l’a trié ; mesurer $\mu_x$ ensuite n’y change rien ; remesurer $\mu_z$ redonne forcément $\mu_z > 0$. Le troisième analyseur ne devrait trouver que des « haut ».
+
+\etape{Ce qu’on observe}{observation}
+
+Au dernier étage on trouve \textbf{autant de « haut » que de « bas »} (50 \% chacun). La mesure selon $x$ a \textbf{détruit} l’information sur $z$ : l’état n’est plus « haut selon $z$ ». Si l’on enchaîne deux analyseurs selon le \textbf{même} axe, en revanche, le résultat se \textbf{répète} à coup sûr.
+
+\etape{Pourquoi c’est un problème}{probleme}
+
+Si la valeur de $\mu_z$ existait avant et pendant la mesure selon $x$, elle ne devrait pas être effacée. Il faut accepter qu’\textbf{une mesure change l’état} et que certaines grandeurs ($S_z$ et $S_x$) sont \textbf{incompatibles} : on ne peut pas connaître les deux en même temps.
+
+\etape{La nouvelle idée}{idee}
+\textbf{Un état, des probabilités, une projection}\par
+
+Avant la mesure, le système est dans un \textbf{état} (un vecteur). La mesure d’une grandeur donne un \textbf{résultat} parmi les \textbf{valeurs propres} de cette grandeur, avec une probabilité donnée par la règle de Born. Après la mesure, l’état est \textbf{projeté} sur l’état propre correspondant au résultat obtenu : c’est ce qui explique qu’une mesure répétée donne le même résultat.
+
+Pour une rotation $\theta$ entre deux axes, la probabilité de rester dans le même état vaut $\cos^2(\theta/2)$.
+
+\begin{maths}{3}{Probabilité entre deux axes}
+Si l’atome est « haut selon $\vec n_1$ » et que l’on mesure selon $\vec n_2$ (angle $\theta$ entre les deux axes), $P(\text{haut}) = \cos^2(\theta/2)$ et $P(\text{bas}) = \sin^2(\theta/2)$. Pour $\theta = 90^\circ$ : 1/2 ; pour $\theta = 0$ : 1.
+\end{maths}
+
+\begin{maths}{4}{Commutation}
+Les observables $S_z$ et $S_x$ ne \textbf{commutent pas} : $[\sigma_z, \sigma_x] = 2i\,\sigma_y \ne 0$. Deux observables qui ne commutent pas n’ont pas de base commune d’états propres : il n’existe pas d’état où les deux sont certains.
+\end{maths}
+
+\etape{Attention aux raccourcis}{attention}
+
+« C’est l’observateur humain qui change le résultat » est une mauvaise lecture. L’interaction avec l’\textbf{appareil} et son environnement joue le rôle ; la conscience n’intervient pas. La question de ce qui se passe précisément lors de la mesure reste discutée (interprétations de Copenhague, d’Everett, de Bohm\ldots{}) : les prédictions sont les mêmes, les récits diffèrent.
+
+\begin{center}\animategraphics[loop,autoplay,controls,poster=last,width=0.95\textwidth]{8}{python/exports/deux_niveaux/frame_}{0}{29}\\[1mm]{\footnotesize\color{grey}Animation (Acrobat Reader ou Okular) : système à deux états : les probabilités oscillent avant la mesure}\end{center}
+
+\etape{À toi de jouer}{app}
+
+\begin{labo}{Trois analyseurs successifs}{apps/stern\_gerlach.html\#s=zxz}
+1) Lance le scénario « z $\to$ x $\to$ z » : quel pourcentage de « haut » au dernier étage ? Que prédit la courbe classique ? 2) Passe à « z $\to$ 45° $\to$ z » : calcule d’abord $\cos^2(\theta/2)$ puis compare. 3) Avec « z $\to$ z » : que se passe-t-il ?
+
+\end{labo}
+
+\etape{Classique et quantique}{comparaison}
+
+\begin{center}\small\renewcommand{\arraystretch}{1.35}\begin{tabularx}{\textwidth}{XXX}\toprule
+\textbf{Idée} & \textbf{Classique} & \textbf{Quantique}\\\midrule
+Mesure & révèle une valeur préexistante & projette l’état et donne un résultat parmi les valeurs propres\\
+Mesures successives selon des axes différents & informations qui s’accumulent & les informations s’effacent\\
+Répétition selon le même axe & même résultat & même résultat\\\bottomrule\end{tabularx}\end{center}
+
+\etape{Pour vérifier ta compréhension}{texte}
+
+\begin{qpdf}{1}{Découverte}{Prédiction}
+Après $z$ (haut), $x$ (haut), on remesure selon $z$. Quelle fraction d’atomes est « haut » ?
+\begin{enumerate}[label=\Alph*.,nosep,leftmargin=*]
+\item 100 \%
+\item 50 \%
+\item 0 \%
+\item 25 \%
+\end{enumerate}
+\end{qpdf}
+
+\begin{qpdf}{2}{Découverte}{QCM}
+Deux mesures successives selon le même axe donnent\ldots{}
+\begin{enumerate}[label=\Alph*.,nosep,leftmargin=*]
+\item Des résultats aléatoires
+\item Le même résultat
+\item Des résultats opposés
+\item Aucun résultat
+\end{enumerate}
+\end{qpdf}
+
+\begin{qpdf}{3}{Compréhension}{QCM}
+Un spin « haut selon $z$ » est mesuré selon un axe à $60^\circ$. Quelle probabilité d’obtenir « haut » ?
+\begin{enumerate}[label=\Alph*.,nosep,leftmargin=*]
+\item $\cos^2 30^\circ = 3/4$
+\item $\cos^2 60^\circ = 1/4$
+\item 1/2
+\item 1
+\end{enumerate}
+\end{qpdf}
+
+\begin{qpdf}{4}{Compréhension}{Question piège}
+« Le spin avait une valeur selon $z$, la mesure selon $x$ l’a seulement cachée. » Peut-on l’affirmer ?
+\begin{enumerate}[label=\Alph*.,nosep,leftmargin=*]
+\item Oui, c’est démontré
+\item Non : une telle valeur préexistante conduit à des contradictions avec l’expérience (inégalités de Bell, séance 14)
+\item Oui pour les électrons seulement
+\item Cela n’a pas de sens
+\end{enumerate}
+\end{qpdf}
+
+\begin{qpdf}{5}{Approfondissement}{Question ouverte}
+Pourquoi deux observables qui ne commutent pas ne peuvent-elles pas être certaines simultanément ?
+\vspace{2.2em}
+\end{qpdf}
+
+\etape{Atelier Python}{texte}
+Une mesure donne 0 ou 1 au hasard : la fréquence révèle la probabilité (10, 100, 1000, 100 000 mesures).
+\lstinputlisting{python/ateliers/atelier_05.py}
+
+\etape{À faire à la maison}{texte}
+
+\textbf{Prédis avant de simuler}\par
+Choisis trois angles entre deux analyseurs (par exemple 30°, 90°, 150°). Prédis la probabilité à l’aide de $\cos^2(\theta/2)$, puis vérifie avec l’application sur 2000 atomes.
+
+\begin{synthese}
+\item un état donne des probabilités ; une mesure donne un résultat et projette l’état
+\item une mesure répétée selon le même axe donne le même résultat
+\item deux axes différents : les informations s’effacent ; probabilité $\cos^2(\theta/2)$
+\item la valeur n’existait pas avant la mesure au sens classique (voir Bell)
+\end{synthese}
+
+\etape{Pour aller plus loin (facultatif)}{texte}
+\begin{itemize}
+\item \textbf{Vidéo de ScienceClic sur le spin (collaboration « Le Spin »)} — ScienceClic. \url{https://www.youtube.com/watch?v=M2OxySiJh3g}
+\end{itemize}

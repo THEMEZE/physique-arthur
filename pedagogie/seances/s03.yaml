@@ -1,0 +1,146 @@
+id: s03
+numero: 3
+titre: L’effet photoélectrique
+question: Pourquoi une lumière très intense peut-elle ne rien arracher, alors qu’une faible lumière bleue y parvient ?
+duree: 60
+prerequis: énergie cinétique, électron-volt
+apps: [photoelectrique]
+atelier:
+  fichier: atelier_02
+  consigne: Énergie d’un photon selon sa couleur : compare avec le travail d’extraction du zinc (4,3 eV).
+objectifs:
+  - décrire les observations de Lenard et de Millikan
+  - montrer que le modèle ondulatoire classique ne les explique pas
+  - utiliser $K_{\max} = hf - \varphi$ et la fréquence seuil
+etapes:
+  - type: question
+    texte: |
+      On éclaire une plaque de métal avec de la lumière. **Des électrons sont-ils éjectés ?** Et que change-t-on en modifiant l’**intensité**, ou la **couleur** de la lumière ? Écris tes deux prédictions avant de poursuivre.
+  - type: experience
+    titre: Hertz (1887), Lenard (1902), Millikan (1914–1916)
+    texte: |
+      Hertz remarque que les étincelles jaillissent plus facilement quand la lumière ultraviolette éclaire ses électrodes. Lenard étudie le phénomène dans un tube à vide : une plaque métallique éclairée émet des électrons, collectés par une seconde électrode. En appliquant une tension **retardatrice** $V$, on mesure l’énergie cinétique maximale des électrons éjectés : la tension $V_0$ qui annule le courant vérifie $eV_0 = K_{\max}$.
+
+      Millikan, d’abord sceptique, reprend les mesures avec un grand soin : il les trouve conformes à l’équation d’Einstein et en tire la valeur de $h$.
+  - type: classique
+    texte: |
+      Si la lumière est une **onde** qui apporte son énergie de façon continue à la surface, alors :
+
+      - une lumière plus **intense** transporte plus d’énergie et doit éjecter des électrons **plus rapides** ;
+      - toute **fréquence** doit marcher, pourvu qu’on attende assez longtemps pour que l’électron accumule l’énergie $\varphi$ qui l’arrache ;
+      - il doit exister un **délai** pour une lumière faible.
+    math:
+      - niveau: 2
+        titre: Quel délai classique ?
+        texte: |
+          Un électron « capte » l’énergie sur une surface atomique de l’ordre de $\sigma \approx \pi(0{,}1\ \text{nm})^2$. Avec une intensité de $10^{-3}\ \text{W/m}^2$, la puissance reçue est $P = I\sigma \approx 3\times10^{-23}\ \text{W}$ ; pour accumuler $\varphi = 2{,}3\ \text{eV} = 3{,}7\times10^{-19}\ \text{J}$, il faudrait $t = \varphi/P \approx 10^{4}\ \text{s}$, soit plusieurs heures.
+  - type: observation
+    texte: |
+      Les observations sont **toutes** contraires :
+
+      - il existe une **fréquence seuil** $f_0$, propre à chaque métal : en dessous, **aucun** électron, même avec une lumière très intense ;
+      - au-dessus du seuil, l’énergie cinétique maximale ne dépend **que de la fréquence**, pas de l’intensité ;
+      - le **nombre** d’électrons est proportionnel à l’intensité ;
+      - l’émission est **quasi instantanée** (moins de $10^{-9}$ s), même pour une lumière très faible.
+  - type: probleme
+    texte: |
+      Aucun de ces faits n’est compris par le modèle ondulatoire continu. La difficulté n’est pas d’expliquer qu’il y ait un courant, mais le **seuil en fréquence** et l’**indépendance** de $K_{\max}$ vis-à-vis de l’intensité.
+  - type: idee
+    texte: |
+      Einstein (1905) propose que la lumière échange son énergie par **quanta** $E = hf$ (plus tard appelés photons). Un photon cède **toute** son énergie à **un seul** électron. Si $hf$ est inférieur au travail d’extraction $\varphi$ du métal, rien ne se passe ; sinon, l’électron emporte le reste. L’intensité ne fait que changer le **nombre** de photons.
+
+      Cette idée vaut à Einstein le prix Nobel de physique en 1921.
+    math:
+      - niveau: 2
+        titre: L’équation d’Einstein
+        texte: |
+          $$K_{\max} = hf - \varphi, \qquad f_0 = \frac{\varphi}{h}, \qquad V_0 = \frac{K_{\max}}{e} = \frac{h}{e}\,(f - f_0).$$
+          Le tracé de $V_0$ en fonction de $f$ est une **droite de pente $h/e$** : c’est ainsi que Millikan a mesuré $h$.
+  - type: app
+    app:
+      id: photoelectrique
+      hash: mat=Zn&nm=400&I=1
+      titre: Effet photoélectrique
+      consigne: |
+        1) Zinc, 400 nm : des électrons sont-ils émis ? Monte l’intensité à 10 : et maintenant ? 2) Descends à 250 nm : que se passe-t-il ? 3) Dans l’onglet « Énergie max et fréquence », trouve la fréquence seuil. 4) Change de métal : le seuil change-t-il ? 5) Fais un balayage de mesures et estime la pente de la droite.
+  - type: comparaison
+    tableau:
+      entetes: [Observation, Onde classique, Photons (Einstein)]
+      lignes:
+        - [Fréquence seuil, "pas de seuil", "$hf < \\varphi$ : aucun électron"]
+        - [Énergie max vs intensité, "croît avec l’intensité", "indépendante de l’intensité"]
+        - [Énergie max vs fréquence, "indépendante de $f$", "$K = hf - \\varphi$"]
+        - [Délai d’émission, "heures pour une lumière faible", "quasi instantané"]
+qcm:
+  - niveau: decouverte
+    type: prediction
+    justification: true
+    enonce: Une lumière rouge très intense éclaire du zinc (seuil dans l’ultraviolet). Des électrons sont-ils éjectés ?
+    choix:
+      - 'Oui, car elle est très intense'
+      - 'Non, quelle que soit l’intensité'
+      - 'Oui, mais après un long délai'
+      - 'Oui, mais très lents'
+    bonne: 1
+    explications:
+      - 'L’intensité augmente le nombre de photons, pas leur énergie individuelle.'
+      - 'Chaque photon rouge a $hf < \varphi$ ; il ne peut pas arracher un électron, même si l’on en envoie énormément.'
+      - 'Il n’y a pas de délai : sous le seuil, il n’y a jamais d’émission.'
+      - 'Si l’énergie du photon est insuffisante, aucun électron n’est éjecté, ni lent ni rapide.'
+  - niveau: decouverte
+    type: qcm
+    enonce: Que fait l’intensité lumineuse au-dessus du seuil ?
+    choix:
+      - 'Elle change l’énergie de chaque électron'
+      - 'Elle change le nombre d’électrons émis'
+      - 'Elle change la fréquence seuil'
+      - 'Elle ne change rien'
+    bonne: 1
+    explications:
+      - 'L’énergie par électron dépend de $f$ et de $\varphi$.'
+      - 'Plus de photons, donc plus d’électrons émis par seconde.'
+      - 'Le seuil est une propriété du métal.'
+      - 'Elle change le courant.'
+  - niveau: comprehension
+    type: qcm
+    enonce: Le travail d’extraction du sodium vaut 2,3 eV. Quelle est l’énergie cinétique maximale pour un photon de 3,1 eV ?
+    choix:
+      - '0,8 eV'
+      - '3,1 eV'
+      - '5,4 eV'
+      - '2,3 eV'
+    bonne: 0
+    explications:
+      - '$K_{\max} = 3{,}1 - 2{,}3 = 0{,}8$ eV.'
+      - 'C’est l’énergie du photon, mais il faut en retirer $\varphi$.'
+      - 'On a additionné au lieu de soustraire.'
+      - 'C’est $\varphi$, pas l’énergie cinétique.'
+  - niveau: comprehension
+    type: piege
+    enonce: Quelle courbe permet de mesurer la constante de Planck ?
+    choix:
+      - 'Le courant en fonction de l’intensité'
+      - 'Le potentiel d’arrêt en fonction de la fréquence'
+      - 'Le nombre de photons en fonction du temps'
+      - 'La température en fonction de la longueur d’onde'
+    bonne: 1
+    explications:
+      - 'Cette courbe est une droite sans lien direct avec $h$.'
+      - '$V_0 = (h/e)(f - f_0)$ : la pente vaut $h/e$.'
+      - 'Cela ne donne pas $h$.'
+      - 'Cela ne concerne pas cet effet.'
+  - niveau: approfondissement
+    type: ouverte
+    enonce: Pourquoi l’effet photoélectrique ne prouve-t-il pas à lui seul que la lumière « est » faite de particules ?
+    corrige: Il montre que les **échanges d’énergie** entre lumière et matière sont quantifiés. Un traitement où seule la matière est quantifiée et la lumière reste une onde classique peut aussi l’expliquer (modèle semi-classique). L’argument décisif en faveur des photons vient plus tard, par exemple avec les corrélations de photons (Grangier, Roger, Aspect 1986) et l’effet Compton.
+maison:
+  - titre: Fréquence ou intensité ?
+    texte: |
+      Prépare un tableau de ce qu’on attend pour un métal de seuil 4,3 eV éclairé par : une LED rouge, un laser vert, une lampe UV. Explique pourquoi la puissance de la lampe n’y change rien au seuil.
+synthese:
+  - un seuil en fréquence existe et dépend du métal
+  - l’énergie maximale des électrons ne dépend pas de l’intensité
+  - la lumière échange son énergie par quanta $E = hf$
+  - $K_{\max} = hf - \varphi$ ; la pente de $V_0(f)$ vaut $h/e$
+notes_enseignant: |
+  Attention à ne pas prétendre que l’effet photoélectrique « prouve » le photon ; voir la question ouverte. Valeurs de $\varphi$ approximatives (état de surface). L’animation du tube est illustrative (rendement exagéré), les courbes suivent le modèle d’Einstein.

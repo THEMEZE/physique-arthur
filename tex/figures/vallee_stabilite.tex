@@ -1,0 +1,11 @@
+\begin{tikzpicture}
+  \begin{axis}[width=0.8\textwidth,height=6cm,xlabel={protons $Z$},ylabel={neutrons $N$},
+    xmin=0,xmax=90,ymin=0,ymax=140,grid=both,grid style={gray!15},legend pos=north west,legend style={font=\footnotesize,draw=none}]
+    \addplot[domain=0:90,dashed,gris,thick] {x};
+    \addplot[domain=1:84,samples=60,bleu,ultra thick] {x + 0.0068*x^2};
+    \legend{$N=Z$,noyaux stables (approx.)}
+    \node[font=\scriptsize,anchor=west] at (axis cs:56,70) {$^{56}$Fe};
+    \node[font=\scriptsize,anchor=west] at (axis cs:64,108) {$^{208}$Pb};
+    \addplot[only marks,mark=*,orange] coordinates {(26,30) (82,126)};
+  \end{axis}
+\end{tikzpicture}

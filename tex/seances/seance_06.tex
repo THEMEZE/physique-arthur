@@ -1,0 +1,69 @@
+\seance{6}{L'intrication quantique}{Deux particules peuvent-elles rester liées à distance ?}
+
+\bloc{1. L'histoire des deux gants}
+Je mets un gant gauche et un gant droit dans deux boîtes identiques et je t'envoie l'une des boîtes à l'autre bout du monde, sans te dire laquelle. Quand tu ouvres ta boîte et que tu trouves le gant gauche, tu sais \emph{instantanément} que l'autre est un gant droit. Est-ce de la magie ? Non : l'information était déjà dans la boîte.
+
+\begin{center}\input{tex/figures/bell_gants}\end{center}
+
+\bloc{2. Le défi d'Einstein}
+En 1935, Einstein, Podolsky et Rosen remarquent que la physique quantique prévoit des paires de particules dont les résultats de mesure sont corrélés comme les gants. Ils en concluent que la théorie est incomplète : il doit y avoir des « variables cachées », des instructions emportées par chaque particule, comme le gant dans la boîte.
+
+\bloc{3. John Bell et l'expérience qui tranche}
+En 1964, John Bell trouve un moyen de \emph{tester} cette idée. On mesure chaque particule dans une direction choisie au hasard, et on compare les résultats. Si les particules n'emportaient que des instructions locales, les corrélations ne pourraient pas dépasser une certaine limite. Or la physique quantique prévoit davantage :
+\figpy{correlations_bell}{0.8\textwidth}
+Les expériences (Aspect en 1982, puis Clauser, Zeilinger et d'autres, prix Nobel de physique 2022) ont donné raison à la physique quantique. La nature viole les inégalités de Bell : aucune explication par « gants cachés » locaux ne fonctionne.
+
+\begin{retenir}
+Deux particules \textbf{intriquées} forment un seul système quantique : on ne peut pas décrire complètement l'une sans l'autre. Leurs résultats de mesure sont plus fortement corrélés que ce que permettrait n'importe quelle explication locale par des « instructions cachées ».
+\end{retenir}
+
+\begin{attention}
+L'intrication \textbf{ne permet pas d'envoyer un message plus vite que la lumière}. Chaque expérimentateur voit seulement une suite de résultats aléatoires ; les corrélations n'apparaissent qu'en \emph{comparant} les listes, ce qui demande un signal normal (au plus à la vitesse de la lumière).
+\end{attention}
+
+\begin{experience}[Jeu : peut-on gagner à chaque fois ?]
+Alice et Bob jouent contre une banque. Un arbitre donne à chacun, en secret, une carte \textbf{0} ou \textbf{1}. Sans se parler, chacun répond \textbf{0} ou \textbf{1}. Ils gagnent si leurs réponses sont \emph{identiques}, sauf quand les deux ont reçu la carte 1 : alors elles doivent être \emph{différentes}.
+\begin{itemize}
+  \item Avant le jeu, ils ont le droit de se mettre d'accord sur une stratégie. Essayez à deux : trouvez la meilleure !
+  \item Écrivez les 4 cas possibles (00, 01, 10, 11) et comptez dans combien de cas votre stratégie gagne.
+\end{itemize}
+Conclusion : sans triche, on gagne au plus 3 cas sur 4 ($75\,\%$). Avec des particules intriquées, on peut monter à environ $85\,\%$ !
+\end{experience}
+
+\begin{savoir}
+L'intrication est la ressource de base des \textbf{ordinateurs quantiques} et de la \textbf{cryptographie quantique}. Des satellites ont déjà distribué des photons intriqués sur plus de 1\,000 km (satellite chinois Micius, 2017).
+\end{savoir}
+
+
+\bloc{Pour réviser : le vocabulaire}
+intrication, corrélation, variable cachée, inégalité de Bell, paire EPR, cryptographie quantique.
+
+\bloc{Exercices}
+\begin{enumerate}
+  \item Dans l'histoire des gants, tu ouvres ta boîte et tu vois un gant gauche. Que sais-tu de l'autre boîte ? As-tu envoyé un signal ?
+  \item Pourquoi l'intrication ne permet-elle pas de communiquer plus vite que la lumière ?
+  \item Dans le jeu, Alice et Bob répondent toujours $0$. Dans combien des $4$ cartes gagnent-ils ?
+  \item \emph{Défi.} En quoi Bell a-t-il transformé une question de philosophie en expérience ?
+\end{enumerate}
+
+\bloc{Vrai ou faux ?}
+\begin{itemize}[label={},leftmargin=0pt]
+  \vf{Deux particules intriquées permettent d'envoyer des messages instantanés.}
+  \vf{Les expériences ont donné raison à Einstein sur les variables cachées locales.}
+  \vf{L'intrication sert aux ordinateurs quantiques.}
+  \vf{Les résultats d'Alice, pris seuls, sont aléatoires.}
+\end{itemize}
+
+\bloc{Atelier Python}
+\begin{atelier}
+Lance le programme \texttt{python/ateliers/atelier\_06.py} :
+\lstinputlisting{python/ateliers/atelier_06.py}
+\textbf{À toi :} Le programme teste les 16 stratégies classiques. Pourquoi y en a-t-il 16 ? Modifie la condition de victoire : un jeu où l'on peut gagner $4/4$ ?
+\end{atelier}
+
+\prof{%
+Durée : 10 min gants, 10 min EPR/histoire, 20 min Bell (version qualitative), 10 min no-signalling, 5 min bilan. \par
+\textbf{Jeu CHSH :} Alice et Bob reçoivent des bits $x,y$ et répondent par des bits $a,b$ ; ils gagnent si $a\oplus b=x\wedge y$. Classique : $\le 75\,\%$ ; quantique : $\cos^2(\pi/8)\approx85{,}4\,\%$. Équivalent : $S=2\sqrt2$ contre $S\le 2$. Stratégie classique optimale : tous deux répondent toujours 0 (échec seulement pour la paire 11). \par
+Éviter « communication instantanée » et « action à distance » comme explications.}
+\profreponses{Classique : 75\,\% au maximum. Quantique : $\cos^2(\pi/8)\approx85{,}4\,\%$.}
+\profreponses{\textbf{Exercices.} 1) L'autre est un gant droit ; aucun signal n'a été envoyé. 2) Chacun ne voit que des résultats aléatoires ; il faut comparer les listes par un canal normal. 3) 3 cartes sur 4 (perdu sur 11). 4) Il a donné une quantité à mesurer qui départage les deux idées. 16 = $2^4$ (deux réponses possibles pour chaque carte de chaque joueur). \textbf{V/F :} F, F, V, V.\par Déroulé conseillé d'une séance d'une heure : cours ($\approx40$ min), exercices et vrai/faux ($\approx10$ min), atelier Python ($\approx10$ min).}

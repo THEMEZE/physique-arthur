@@ -1,0 +1,17 @@
+% Niveaux d'énergie de l'hydrogène et transitions
+\begin{tikzpicture}[y=0.55cm,x=1cm]
+  \draw[-{Stealth},thick] (0,-1.3) -- (0,12.8) node[above] {énergie (eV)};
+  \foreach \n/\E/\y in {1/-13{,}6/0, 2/-3{,}4/10.2, 3/-1{,}5/11.9, 4/-0{,}85/12.5} {
+    \draw[very thick,bleu] (1,\y)--(6.5,\y);
+    \node[right,font=\footnotesize] at (6.6,\y) {$n=\n$\quad$\E$ eV};}
+  \draw[dashed,gris] (1,13.6)--(6.5,13.6) node[right,font=\footnotesize] {libre ($0$ eV)};
+  % transitions
+  \draw[-{Stealth},rouge,thick,decorate,decoration={snake,amplitude=1pt,segment length=4pt}] (2.2,11.9)--(2.2,10.2);
+  \node[rouge,font=\scriptsize,left] at (2.2,11.05) {rouge};
+  \draw[-{Stealth},vert,thick,decorate,decoration={snake,amplitude=1pt,segment length=4pt}] (3.5,12.5)--(3.5,10.2);
+  \node[vert,font=\scriptsize,left] at (3.5,11.35) {cyan};
+  \draw[-{Stealth},violet,thick,decorate,decoration={snake,amplitude=1pt,segment length=4pt}] (4.8,10.2)--(4.8,0.05);
+  \node[violet,font=\scriptsize,right] at (4.8,5.1) {ultraviolet};
+  \node[electron] at (5.8,0) {};
+  \node[etiquette,gris] at (3.4,-1.2) {Un électron ne peut occuper que ces « marches », jamais entre deux.};
+\end{tikzpicture}

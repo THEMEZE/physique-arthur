@@ -1,0 +1,120 @@
+id: s19
+numero: 19
+titre: L’effet tunnel
+question: Comment une particule peut-elle traverser une barrière qu’elle n’a pas l’énergie de franchir ?
+duree: 60
+prerequis: séances 4 et 18 (niveaux d’énergie, ondes de matière)
+apps: [schrodinger]
+objectifs:
+  - expliquer pourquoi la physique classique interdit de franchir une barrière plus haute que l’énergie
+  - décrire des preuves expérimentales de l’effet tunnel (radioactivité alpha, microscope à effet tunnel)
+  - estimer la transmission $T \approx e^{-2\kappa L}$
+etapes:
+  - type: question
+    texte: |
+      Tu lances une bille vers une colline plus haute que l’énergie dont elle dispose : elle monte, s’arrête, **redescend**. **Peut-elle parfois passer de l’autre côté ?** Et pour un électron ? Écris ce que tu prédis.
+  - type: experience
+    titre: Quatre « expériences » où une barrière est franchie
+    texte: |
+      (1) **Radioactivité alpha** : une particule alpha est emprisonnée dans le noyau par une barrière d’énergie ; pourtant elle en sort (Gamow, 1928). (2) **Microscope à effet tunnel** (Binnig et Rohrer, 1981, Nobel 1986) : un courant d’électrons passe entre une pointe très fine et une surface **sans contact**, à quelques dixièmes de nanomètre, et il varie **exponentiellement** avec la distance. (3) **Fusion dans le Soleil** (séance 15). (4) **Diodes tunnel et mémoires flash**.
+  - type: classique
+    texte: |
+      Un objet d’énergie $E$ qui rencontre une barrière de hauteur $V_0 > E$ **ne peut pas** la franchir : à son sommet l’énergie cinétique serait négative. Il est **réfléchi à 100 %**.
+  - type: observation
+    texte: |
+      Pour une barrière **mince**, on détecte des particules **de l’autre côté**, en proportion calculable. Le courant tunnel entre pointe et surface **chute d’un facteur 10** quand on éloigne la pointe de 0,1 nm. Les demi-vies alpha varient sur plus de **20 ordres de grandeur** quand l’énergie change de peu.
+  - type: probleme
+    texte: |
+      La conservation de l’énergie semble violée : la particule traverse une zone où elle devrait avoir une énergie cinétique négative. Une **bille** ne passerait jamais. Qu’est-ce qui est différent ?
+  - type: idee
+    titre: L’onde pénètre la barrière
+    texte: |
+      L’état de la particule est une **onde** $\psi$. Dans la barrière, l’équation de Schrödinger donne une solution qui **décroît exponentiellement** (elle ne s’annule pas brutalement). Si la barrière est assez mince, l’onde est **non nulle de l’autre côté** : il y a une probabilité de **détecter** la particule de l’autre côté. La particule n’« emprunte » pas d’énergie : on ne la détecte jamais **dans** la barrière avec une énergie négative ; on la détecte à gauche (réfléchie) ou à droite (transmise). Pour une barrière épaisse $T \approx e^{-2\kappa L}$ avec $\kappa = \sqrt{2m(V_0 - E)}/\hbar$ : extrêmement sensible à $L$ et à $V_0 - E$.
+    math:
+      - niveau: 3
+        titre: Transmission d’une barrière carrée
+        texte: |
+          Pour $E < V_0$ : $T = \left[1 + \dfrac{V_0^2\sinh^2(\kappa L)}{4E(V_0 - E)}\right]^{-1}$. Pour $E > V_0$ : $T = \left[1 + \dfrac{V_0^2\sin^2(k'L)}{4E(E - V_0)}\right]^{-1}$ avec $k' = \sqrt{2m(E-V_0)}/\hbar$ : oscillations, et **réflexion** même au-dessus de la barrière !
+      - niveau: 2
+        titre: Ordre de grandeur pour un électron
+        texte: |
+          Pour $V_0 - E = 4$ eV, $\kappa \approx 10^{10}\ \text{m}^{-1}$. Avec $L = 0{,}5$ nm : $T \approx e^{-10} \approx 5\times10^{-5}$ ; avec $L = 0{,}6$ nm : $e^{-12}$ : un facteur 7 en moins pour 0,1 nm de plus.
+  - type: animation
+    animation:
+      dossier: tunnel
+      n: 30
+      fps: 5
+      legende: un paquet d’onde arrive sur une barrière : une partie est réfléchie, une petite partie est transmise
+  - type: app
+    app:
+      id: schrodinger
+      hash: tab=tunnel
+      titre: Paquet d’onde et barrière
+      consigne: |
+        1) Lance le paquet avec $E < V_0$ : que voit-on après le passage ? 2) Augmente l’épaisseur : la transmission diminue-t-elle exponentiellement ? 3) Passe à $E > V_0$ : y a-t-il quand même une partie réfléchie ? 4) « Mesurer 1 particule » : répète : quelle fraction à droite ?
+  - type: comparaison
+    tableau:
+      entetes: ["Situation", "Physique classique", "Physique quantique"]
+      lignes:
+        - ["$E < V_0$", "réflexion totale", "réflexion partielle, transmission $T > 0$"]
+        - ["$E > V_0$", "transmission totale", "transmission avec oscillations, réflexion partielle"]
+        - ["Épaisseur croissante", "—", "$T$ décroît comme $e^{-2\\kappa L}$"]
+qcm:
+  - niveau: decouverte
+    type: prediction
+    justification: true
+    enonce: Une particule d’énergie 2 (unités) rencontre une barrière de hauteur 3. Que peut-on observer ?
+    choix:
+      - 'Toujours une réflexion'
+      - 'Parfois une détection de l’autre côté, avec une probabilité calculable'
+      - 'Toujours une transmission'
+      - 'La particule disparaît'
+    bonne: 1
+    explications:
+      - 'C’est la prédiction classique, contredite pour une barrière mince.'
+      - 'L’onde est non nulle de l’autre côté : $T > 0$.'
+      - 'Elle est même très rare pour une barrière épaisse.'
+      - 'Le nombre de particules est conservé.'
+  - niveau: comprehension
+    type: qcm
+    enonce: Quand on double l’épaisseur de la barrière, la transmission…
+    choix:
+      - 'est divisée par 2'
+      - 'est élevée au carré environ (décroissance exponentielle)'
+      - 'ne change pas'
+      - 'double'
+    bonne: 1
+    explications:
+      - 'La dépendance est exponentielle, pas linéaire.'
+      - '$T \approx e^{-2\kappa L}$ : doubler $L$ revient à élever $T$ au carré environ.'
+      - 'Elle dépend fortement de $L$.'
+      - 'Elle diminue.'
+  - niveau: comprehension
+    type: piege
+    enonce: « La particule emprunte de l’énergie pour monter sur la barrière. » Cette explication est…
+    choix:
+      - 'Exacte'
+      - 'Trompeuse : on ne détecte jamais la particule dans la barrière avec une énergie négative ; on décrit une onde qui y décroît'
+      - 'Exacte pour les électrons seulement'
+      - 'Exacte pour les noyaux seulement'
+    bonne: 1
+    explications:
+      - 'Aucun « emprunt » mesurable n’est observé.'
+      - 'On ne mesure que « à gauche » ou « à droite ».'
+      - 'Le raisonnement est général.'
+      - 'Idem.'
+  - niveau: approfondissement
+    type: ouverte
+    enonce: Pourquoi le courant du microscope à effet tunnel est-il si sensible à la distance pointe-surface ?
+    corrige: Le courant est proportionnel à la transmission $T \approx e^{-2\kappa d}$ avec $\kappa \approx 10^{10}\ \text{m}^{-1}$ ; 0,1 nm de variation de $d$ change l’exposant de 2, donc $T$ d’un facteur $e^2 \approx 7$. On détecte ainsi des variations de hauteur inférieures à celles d’un atome.
+maison:
+  - titre: La transmission en fonction de l’épaisseur
+    texte: |
+      Avec $T \approx e^{-2\kappa L}$ et $\kappa = 10^{10}\ \text{m}^{-1}$, calcule $T$ pour $L = 0{,}2$ ; $0{,}4$ ; $0{,}6$ nm. Trace $\ln T$ en fonction de $L$ : que trouves-tu ?
+synthese:
+  - classiquement, une barrière plus haute que l’énergie est infranchissable
+  - l’onde décroît exponentiellement dans la barrière et peut ressortir : effet tunnel
+  - transmission $T \approx e^{-2\kappa L}$ : très sensible à $L$ et à $V_0 - E$
+  - preuves : radioactivité alpha, microscope à effet tunnel, fusion, électronique
+notes_enseignant: |
+  L’application résout numériquement l’équation de Schrödinger dépendante du temps (schéma de Visscher) pour un paquet gaussien ; la transmission mesurée est comparée à la formule exacte. Le paquet n’est pas monochromatique : les valeurs sont proches de $T(E_0)$ sans être identiques. Éviter « la particule traverse sans énergie » ou « elle emprunte de l’énergie ».
