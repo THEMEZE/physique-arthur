@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.18.0 (TeX Live 2024)  (format=lualatex 2025.4.18)  31 DEC 2026 00:06
+This is LuaHBTeX, Version 1.18.0 (TeX Live 2024)  (format=lualatex 2025.4.18)  31 DEC 2026 10:11
  system commands enabled.
 **og-image.tex
 (./og-image.tex
@@ -584,41 +584,39 @@ ut line 56.
 (luatex.def)             Requested size: 91.04872pt x 67.59863pt.
 )
 LaTeX Font Info:    Trying to load font information for T1+lmss on input line 6
-7.
+8.
 
 (/usr/local/texlive/2024/texmf-dist/tex/latex/lm/t1lmss.fd
 File: t1lmss.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
-LaTeX Font Info:    Trying to load font information for OT1+lmr on input line 8
-7.
+LaTeX Font Info:    Trying to load font information for OT1+lmr on input line 9
+0.
 
 (/usr/local/texlive/2024/texmf-dist/tex/latex/lm/ot1lmr.fd
 File: ot1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
-LaTeX Font Info:    Trying to load font information for OML+lmm on input line 8
-7.
+LaTeX Font Info:    Trying to load font information for OML+lmm on input line 9
+0.
 
 (/usr/local/texlive/2024/texmf-dist/tex/latex/lm/omllmm.fd
 File: omllmm.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
 LaTeX Font Info:    Trying to load font information for OMS+lmsy on input line 
-87.
+90.
 
 (/usr/local/texlive/2024/texmf-dist/tex/latex/lm/omslmsy.fd
 File: omslmsy.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
 LaTeX Font Info:    Trying to load font information for OMX+lmex on input line 
-87.
+90.
 
 (/usr/local/texlive/2024/texmf-dist/tex/latex/lm/omxlmex.fd
 File: omxlmex.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <9> on input line 87.
+(Font)              <7> on input line 90.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <6> on input line 87.
-LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <5> on input line 87.
+(Font)              <5> on input line 90.
 
 
 [1
@@ -632,22 +630,22 @@ L3 programming layer <2025-01-18>
 )
 
 Here is how much of LuaTeX's memory you used:
- 14767 strings out of 475512
+ 14761 strings out of 475512
  100000,953878 words of node,token memory allocated
  413 words of node memory still in use:
    3 hlist, 1 vlist, 1 rule, 2 glue, 3 kern, 1 glyph, 5 attribute, 48 glue_spec,
  5 attribute_list, 2 write nodes
-   avail lists: 2:968,3:1161,4:70,5:28,6:2,7:392,8:1,9:159,11:9
- 37292 multiletter control sequences out of 65536+600000
- 31 fonts using 1904279 bytes
+   avail lists: 2:968,3:1161,4:70,5:26,6:2,7:365,8:1,9:159,11:6
+ 37286 multiletter control sequences out of 65536+600000
+ 28 fonts using 1696607 bytes
  117i,11n,114p,392b,969s stack positions out of 10000i,1000n,20000p,200000b,200000s
 {/usr/local/texlive/2024/texmf-dist/fonts/enc/dvips/lm/lm-mathsy.enc}{/usr/local
 /texlive/2024/texmf-dist/fonts/enc/dvips/lm/lm-ec.enc}</usr/local/texlive/2024/t
 exmf-dist/fonts/type1/public/lm/lmss17.pfb></usr/local/texlive/2024/texmf-dist/f
-onts/type1/public/lm/lmss9.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/p
+onts/type1/public/lm/lmss8.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/p
 ublic/lm/lmssbx10.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/public/lm/
-lmsy9.pfb>
-Output written on og-image.pdf (1 page, 56312 bytes).
+lmsy7.pfb>
+Output written on og-image.pdf (1 page, 48554 bytes).
 
 PDF statistics: 31 PDF objects out of 1000 (max. 8388607)
  21 compressed objects within 1 object stream
